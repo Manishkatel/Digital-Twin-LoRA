@@ -134,3 +134,31 @@ LipSyncLoRA/
 | [`dataset/resized_character_dataset.zip`](wan21-video-lora/dataset/resized_character_dataset.zip) | Training dataset: 13 clips + captions |
 | [`images/`](wan21-video-lora/images) | Training screenshot and workflow picture |
 | [`results/`](wan21-video-lora/results) | 6 generated videos (`.mp4`) with `.gif` previews |
+
+### Dataset
+
+13 short clips (`video_N.mp4`, 854 × 480, 30 fps) of Manish talking to the camera, each with a caption file:
+
+```
+Manish says "I made coffee for myself"
+Manish says "and I had some good coffee and bread."
+Manish says "I went to the walk and came back to my work again."
+```
+
+### Training
+
+Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
+
+| Setting | Value |
+|---|---|
+| Network | LoRA, rank 16 / alpha 16 |
+| Steps | 3,000 (batch size 1), checkpoint every 250 |
+| Learning rate | 1e-4, AdamW 8-bit |
+| Frames | 16 fps, `auto_frame_count` |
+| Buckets | 512 / 768 / 1024 |
+| Quantization | qfloat8 (model and text encoder) |
+| Samples during training | 768 × 512, 41 frames, 30 steps |
+
+Sample prompts used during training: `Manish says "Random forest is the best model."` and `Manish says "LoRA training is hard"`.
+
+![Wan 2.1 training run](wan21-video-lora/images/training_screenshot.png)
