@@ -1,0 +1,2 @@
+Template version of the anchored talking-head workflow (the file the tools started from).
+Same node chain as ltx25_anchored_talking_head_api.json; the values in it are placeholders/defaults.

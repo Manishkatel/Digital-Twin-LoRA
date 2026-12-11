@@ -1,0 +1,364 @@
+{
+ "unet": {
+  "class_type": "UNETLoader",
+  "inputs": {
+   "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+   "weight_dtype": "default"
+  }
+ },
+ "clip": {
+  "class_type": "CLIPLoader",
+  "inputs": {
+   "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+   "type": "ltxv",
+   "device": "default"
+  }
+ },
+ "vae": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+  }
+ },
+ "avae": {
+  "class_type": "VAELoader",
+  "inputs": {
+   "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+  }
+ },
+ "lora": {
+  "class_type": "LoraLoaderModelOnly",
+  "inputs": {
+   "model": [
+    "unet",
+    0
+   ],
+   "lora_name": "personal_lora.safetensors",
+   "strength_model": 1.0
+  }
+ },
+ "pos": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "clip",
+    0
+   ],
+   "text": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles, waves, then raises his eyebrows. He says \"Hey everyone, I'm Manish. And here's the fun part: this isn't really me talking.\""
+  }
+ },
+ "neg": {
+  "class_type": "CLIPTextEncode",
+  "inputs": {
+   "clip": [
+    "clip",
+    0
+   ],
+   "text": "blurry face, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, asymmetrical mouth, flickering, frozen mouth, out of sync lips, morphing face, different person, cartoon, cgi, low quality, watermark, text, subtitles"
+  }
+ },
+ "cond": {
+  "class_type": "LTXVConditioning",
+  "inputs": {
+   "positive": [
+    "pos",
+    0
+   ],
+   "negative": [
+    "neg",
+    0
+   ],
+   "frame_rate": 30.0
+  }
+ },
+ "vlat": {
+  "class_type": "EmptyLTXVLatentVideo",
+  "inputs": {
+   "width": 1280,
+   "height": 704,
+   "length": 185,
+   "batch_size": 1
+  }
+ },
+ "gAimg": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "ANCHOR_v4.png"
+  }
+ },
+ "gAsc": {
+  "class_type": "ImageScale",
+  "inputs": {
+   "image": [
+    "gAimg",
+    0
+   ],
+   "upscale_method": "lanczos",
+   "width": 1280,
+   "height": 704,
+   "crop": "center"
+  }
+ },
+ "gApre": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "gAsc",
+    0
+   ],
+   "img_compression": 18
+  }
+ },
+ "gA": {
+  "class_type": "LTXVAddGuide",
+  "inputs": {
+   "positive": [
+    "cond",
+    0
+   ],
+   "negative": [
+    "cond",
+    1
+   ],
+   "vae": [
+    "vae",
+    0
+   ],
+   "latent": [
+    "vlat",
+    0
+   ],
+   "image": [
+    "gApre",
+    0
+   ],
+   "frame_idx": 0,
+   "strength": 1.0
+  }
+ },
+ "gBimg": {
+  "class_type": "LoadImage",
+  "inputs": {
+   "image": "ANCHOR_v4.png"
+  }
+ },
+ "gBsc": {
+  "class_type": "ImageScale",
+  "inputs": {
+   "image": [
+    "gBimg",
+    0
+   ],
+   "upscale_method": "lanczos",
+   "width": 1280,
+   "height": 704,
+   "crop": "center"
+  }
+ },
+ "gBpre": {
+  "class_type": "LTXVPreprocess",
+  "inputs": {
+   "image": [
+    "gBsc",
+    0
+   ],
+   "img_compression": 18
+  }
+ },
+ "gB": {
+  "class_type": "LTXVAddGuide",
+  "inputs": {
+   "positive": [
+    "gA",
+    0
+   ],
+   "negative": [
+    "gA",
+    1
+   ],
+   "vae": [
+    "vae",
+    0
+   ],
+   "latent": [
+    "gA",
+    2
+   ],
+   "image": [
+    "gBpre",
+    0
+   ],
+   "frame_idx": -1,
+   "strength": 1.0
+  }
+ },
+ "alat": {
+  "class_type": "LTXVEmptyLatentAudio",
+  "inputs": {
+   "frames_number": 185,
+   "frame_rate": 30,
+   "batch_size": 1,
+   "audio_vae": [
+    "avae",
+    0
+   ]
+  }
+ },
+ "av": {
+  "class_type": "LTXVConcatAVLatent",
+  "inputs": {
+   "video_latent": [
+    "gB",
+    2
+   ],
+   "audio_latent": [
+    "alat",
+    0
+   ]
+  }
+ },
+ "guider": {
+  "class_type": "LTXVDualCFGGuider",
+  "inputs": {
+   "model": [
+    "lora",
+    0
+   ],
+   "positive": [
+    "gB",
+    0
+   ],
+   "negative": [
+    "gB",
+    1
+   ],
+   "video_cfg": 1,
+   "audio_cfg": 1
+  }
+ },
+ "sampler": {
+  "class_type": "KSamplerSelect",
+  "inputs": {
+   "sampler_name": "euler_ancestral"
+  }
+ },
+ "sig": {
+  "class_type": "ManualSigmas",
+  "inputs": {
+   "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+  }
+ },
+ "noise": {
+  "class_type": "RandomNoise",
+  "inputs": {
+   "noise_seed": 42
+  }
+ },
+ "s1": {
+  "class_type": "SamplerCustomAdvanced",
+  "inputs": {
+   "noise": [
+    "noise",
+    0
+   ],
+   "guider": [
+    "guider",
+    0
+   ],
+   "sampler": [
+    "sampler",
+    0
+   ],
+   "sigmas": [
+    "sig",
+    0
+   ],
+   "latent_image": [
+    "av",
+    0
+   ]
+  }
+ },
+ "sep": {
+  "class_type": "LTXVSeparateAVLatent",
+  "inputs": {
+   "av_latent": [
+    "s1",
+    0
+   ]
+  }
+ },
+ "crop": {
+  "class_type": "LTXVCropGuides",
+  "inputs": {
+   "positive": [
+    "gB",
+    0
+   ],
+   "negative": [
+    "gB",
+    1
+   ],
+   "latent": [
+    "sep",
+    0
+   ]
+  }
+ },
+ "dec": {
+  "class_type": "VAEDecodeTiled",
+  "inputs": {
+   "samples": [
+    "crop",
+    2
+   ],
+   "vae": [
+    "vae",
+    0
+   ],
+   "tile_size": 512,
+   "overlap": 64,
+   "temporal_size": 64,
+   "temporal_overlap": 16
+  }
+ },
+ "adec": {
+  "class_type": "LTXVAudioVAEDecode",
+  "inputs": {
+   "samples": [
+    "sep",
+    1
+   ],
+   "audio_vae": [
+    "avae",
+    0
+   ]
+  }
+ },
+ "vid": {
+  "class_type": "CreateVideo",
+  "inputs": {
+   "images": [
+    "dec",
+    0
+   ],
+   "audio": [
+    "adec",
+    0
+   ],
+   "fps": 30.0
+  }
+ },
+ "save": {
+  "class_type": "SaveVideo",
+  "inputs": {
+   "video": [
+    "vid",
+    0
+   ],
+   "filename_prefix": "ltxexp/L01_s42",
+   "format": "mp4",
+   "codec": "h264"
+  }
+ }
+}
