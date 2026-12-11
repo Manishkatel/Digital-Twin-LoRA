@@ -1,0 +1,332 @@
+[
+ {
+  "_defaults": true,
+  "version": "2.5",
+  "two_stage": false,
+  "dual_cfg": true,
+  "cfg": 3,
+  "audio_cfg": 1,
+  "lora": "personal_lora.safetensors",
+  "lora_strength": 1.0,
+  "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+  "fps": 30,
+  "sampler": "euler_ancestral",
+  "negative": "photorealistic, real photo, live action, realistic skin, skin pores, camera footage, webcam, film grain, blurry, low quality, deformed face, text, letters, words"
+ },
+ {
+  "name": "k01_title_s42",
+  "seed": 42,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, bright saturated colors, high quality CGI animation, comedy cartoon. Wide shot of a bright colorful toy-like cartoon construction site on a sunny morning, colorful toy bricks, a little crane and a cement mixer. A cartoon rooster stands on a stack of bricks and crows loudly. No people.",
+  "lora_strength": 0.0
+ },
+ {
+  "name": "k01_title_s7",
+  "seed": 7,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, bright saturated colors, high quality CGI animation, comedy cartoon. Wide shot of a bright colorful toy-like cartoon construction site on a sunny morning, colorful toy bricks, a little crane and a cement mixer. A cartoon rooster stands on a stack of bricks and crows loudly. No people.",
+  "lora_strength": 0.0
+ },
+ {
+  "name": "k02_hello_s42",
+  "seed": 42,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person. He skips happily onto a bright colorful toy-like cartoon construction site on a sunny morning and waves at the camera with a huge grin, framed from the waist up. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Good morning, friends! Time to build!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k02_hello_s7",
+  "seed": 7,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person. He skips happily onto a bright colorful toy-like cartoon construction site on a sunny morning and waves at the camera with a huge grin, framed from the waist up. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Good morning, friends! Time to build!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k02_hello_s123",
+  "seed": 123,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person. He skips happily onto a bright colorful toy-like cartoon construction site on a sunny morning and waves at the camera with a huge grin, framed from the waist up. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Good morning, friends! Time to build!\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k03_sign_s42",
+  "seed": 42,
+  "frames": 73,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, bright saturated colors, high quality CGI animation, comedy cartoon. Close-up of a big blank white wooden sign with a bright red border standing at the gate of a bright colorful toy-like cartoon construction site on a sunny morning. The sign is empty with no text. No people.",
+  "lora_strength": 0.0
+ },
+ {
+  "name": "k03_sign_s7",
+  "seed": 7,
+  "frames": 73,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, bright saturated colors, high quality CGI animation, comedy cartoon. Close-up of a big blank white wooden sign with a bright red border standing at the gate of a bright colorful toy-like cartoon construction site on a sunny morning. The sign is empty with no text. No people.",
+  "lora_strength": 0.0
+ },
+ {
+  "name": "k04_panic_s42",
+  "seed": 42,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, standing at the gate of a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He reads a sign, gasps with a big shocked face, and pats his pockets in panic. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Uh-oh! Where is my helmet?\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k04_panic_s7",
+  "seed": 7,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, standing at the gate of a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He reads a sign, gasps with a big shocked face, and pats his pockets in panic. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Uh-oh! Where is my helmet?\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k04_panic_s123",
+  "seed": 123,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, standing at the gate of a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He reads a sign, gasps with a big shocked face, and pats his pockets in panic. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Uh-oh! Where is my helmet?\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k05_duck_s42",
+  "seed": 42,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He looks inside a blue bucket and pulls out a yellow rubber duck, it squeaks, he holds it up to the camera with a silly face. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Nope. That's a duck!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k05_duck_s7",
+  "seed": 7,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He looks inside a blue bucket and pulls out a yellow rubber duck, it squeaks, he holds it up to the camera with a silly face. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Nope. That's a duck!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k05_duck_s123",
+  "seed": 123,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He looks inside a blue bucket and pulls out a yellow rubber duck, it squeaks, he holds it up to the camera with a silly face. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Nope. That's a duck!\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k06_puppy_s42",
+  "seed": 42,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, kneeling on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He lifts the ear of a sleeping fluffy brown puppy to peek under it; the puppy wakes up and licks his face; he giggles. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Hehe! Not you, puppy!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k06_puppy_s7",
+  "seed": 7,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, kneeling on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He lifts the ear of a sleeping fluffy brown puppy to peek under it; the puppy wakes up and licks his face; he giggles. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Hehe! Not you, puppy!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k06_puppy_s123",
+  "seed": 123,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, kneeling on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He lifts the ear of a sleeping fluffy brown puppy to peek under it; the puppy wakes up and licks his face; he giggles. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Hehe! Not you, puppy!\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k07_mixer_s42",
+  "seed": 42,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, medium shot. He sticks his head into the opening of a big round orange cement mixer drum and calls inside, his voice echoing. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet? Hellooo?\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k07_mixer_s7",
+  "seed": 7,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, medium shot. He sticks his head into the opening of a big round orange cement mixer drum and calls inside, his voice echoing. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet? Hellooo?\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k07_mixer_s123",
+  "seed": 123,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, medium shot. He sticks his head into the opening of a big round orange cement mixer drum and calls inside, his voice echoing. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet? Hellooo?\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k08_lunch_s42",
+  "seed": 42,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He opens a red lunchbox, finds a sandwich, takes a big bite and chews with puffed cheeks, then talks with his mouth full. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Mmm... also not a helmet.\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k08_lunch_s7",
+  "seed": 7,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He opens a red lunchbox, finds a sandwich, takes a big bite and chews with puffed cheeks, then talks with his mouth full. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Mmm... also not a helmet.\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k08_lunch_s123",
+  "seed": 123,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He opens a red lunchbox, finds a sandwich, takes a big bite and chews with puffed cheeks, then talks with his mouth full. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Mmm... also not a helmet.\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k09_sad_s42",
+  "seed": 42,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a stack of bricks on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He rests his chin in his hands, sad, with a big pouty lip and droopy eyes. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"I can't build without my helmet...\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k09_sad_s7",
+  "seed": 7,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a stack of bricks on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He rests his chin in his hands, sad, with a big pouty lip and droopy eyes. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"I can't build without my helmet...\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k09_sad_s123",
+  "seed": 123,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a stack of bricks on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the waist up. He rests his chin in his hands, sad, with a big pouty lip and droopy eyes. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"I can't build without my helmet...\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k10_bird_s42",
+  "seed": 42,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the chest up. A small blue cartoon bird lands on top of his yellow hard hat and pecks it, tok tok tok. He looks up with his eyes, confused. He does not speak.",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k10_bird_s7",
+  "seed": 7,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the chest up. A small blue cartoon bird lands on top of his yellow hard hat and pecks it, tok tok tok. He looks up with his eyes, confused. He does not speak.",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k10_bird_s123",
+  "seed": 123,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, sitting on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the chest up. A small blue cartoon bird lands on top of his yellow hard hat and pecks it, tok tok tok. He looks up with his eyes, confused. He does not speak.",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k11_found_s42",
+  "seed": 42,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the chest up. He slowly reaches up and touches the yellow hard hat on his head, makes a silly surprised face, then giggles. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He giggles at the end. He says \"Oh... it's on my head! Hehe!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k11_found_s7",
+  "seed": 7,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the chest up. He slowly reaches up and touches the yellow hard hat on his head, makes a silly surprised face, then giggles. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He giggles at the end. He says \"Oh... it's on my head! Hehe!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k11_found_s123",
+  "seed": 123,
+  "frames": 137,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, framed from the chest up. He slowly reaches up and touches the yellow hard hat on his head, makes a silly surprised face, then giggles. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He giggles at the end. He says \"Oh... it's on my head! Hehe!\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ },
+ {
+  "name": "k12_dance_s42",
+  "seed": 42,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, wide shot showing his whole body. He does a happy silly wiggle dance next to a fluffy brown puppy and a small blue bird, then throws his arms up. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet on! Let's build!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k12_dance_s7",
+  "seed": 7,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, wide shot showing his whole body. He does a happy silly wiggle dance next to a fluffy brown puppy and a small blue bird, then throws his arms up. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet on! Let's build!\"",
+  "lora_strength": 0.6
+ },
+ {
+  "name": "k12_dance_s123",
+  "seed": 123,
+  "frames": 121,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, wide shot showing his whole body. He does a happy silly wiggle dance next to a fluffy brown puppy and a small blue bird, then throws his arms up. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet on! Let's build!\"",
+  "lora_strength": 0.6,
+  "sampler": "euler"
+ }
+]

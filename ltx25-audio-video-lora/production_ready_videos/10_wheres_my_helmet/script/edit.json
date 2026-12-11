@@ -1,0 +1,15 @@
+{"title":"WHERE'S MY HELMET?","sub":"a silly safety cartoon","end":"HELMET ON? LET'S BUILD!","end_sub":"Always check your head first!",
+ "segments":[
+  {"clip":"takes/v11/k01_title_s42.mp4","mood":"kids","fade_in":true},
+  {"clip":"takes/v11/k02_hello_s42.mp4","mood":"kids"},
+  {"clip":"takes/v11/k03_sign_s7.mp4","mood":"kids","sign":["NO HELMET,","NO ENTRY!"],"sign_x":650,"sign_y":290,"stamp":0.6},
+  {"clip":"takes/v11/k04_panic_s7.mp4","mood":"kids","sfx":[[0.3,"boing"]]},
+  {"clip":"takes/v11/k05_duck_s123.mp4","mood":"kids","sfx":[[1.6,"squeak"],[2.2,"squeak"]]},
+  {"clip":"takes/v11/k06_puppy_s123.mp4","mood":"kids"},
+  {"clip":"takes/v11/k07_mixer_s42.mp4","mood":"kids","sfx":[[3.2,"pop"]]},
+  {"clip":"takes/v11/k08_lunch_s42.mp4","mood":"kids"},
+  {"clip":"takes/v11/k09_sad_s42.mp4","mood":"silent"},
+  {"clip":"takes/v11/k10_bird_s123.mp4","mood":"kids","sfx":[[1.2,"boing"]]},
+  {"clip":"takes/v11/k11_found_s42.mp4","mood":"kids","sfx":[[1.4,"pop"]]},
+  {"clip":"takes/v11/k12_dance_s42.mp4","mood":"kids"}
+ ]}

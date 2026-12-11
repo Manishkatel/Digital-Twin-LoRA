@@ -1,0 +1,21 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 3,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 0.6,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "negative": "photorealistic, real photo, live action, realistic skin, skin pores, camera footage, webcam, film grain, blurry, low quality, deformed face, text, letters, words",
+ "name": "k07_mixer_s42",
+ "seed": 42,
+ "frames": 121,
+ "width": 1024,
+ "height": 576,
+ "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person, on a bright colorful toy-like cartoon construction site on a sunny morning, medium shot. He sticks his head into the opening of a big round orange cement mixer drum and calls inside, his voice echoing. Comedy cartoon. He has a squeaky little baby boy voice, babbling and silly like a toddler boy in a funny kids' cartoon. He says \"Helmet? Hellooo?\"",
+ "seconds": 60.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\k07_mixer_s42_00001_.mp4"
+}
