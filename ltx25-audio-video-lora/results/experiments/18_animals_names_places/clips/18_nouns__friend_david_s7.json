@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "18_nouns__friend_david_s7",
+ "seed": 7,
+ "frames": 185,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. Manish and his friend David stand side by side on a construction site, both wearing yellow hard hats and orange hi-vis vests, sunny daylight, framed from the waist up. David is a tall bald man with a thick grey beard, standing on the right. Manish stands on the left, points at David and talks to the camera while David smiles and nods. Manish says \"This is my friend David. We work on the same site.\"",
+ "seconds": 42.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\18_nouns__friend_david_s7_00001_.mp4"
+}

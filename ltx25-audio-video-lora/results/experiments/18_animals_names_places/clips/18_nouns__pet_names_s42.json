@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "18_nouns__pet_names_s42",
+ "seed": 42,
+ "frames": 177,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. Manish kneels in a sunny backyard with green grass, wearing a plain grey T-shirt, natural daylight, framed from the chest up. Max, a black labrador, sits on his left, and Luna, a white cat, sits on his right. He puts an arm around the dog and talks to the camera. He says \"Say hi to Max and Luna, my two best friends.\"",
+ "seconds": 51.7,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\18_nouns__pet_names_s42_00001_.mp4"
+}
