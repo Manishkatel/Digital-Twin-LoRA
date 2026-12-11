@@ -5,7 +5,6 @@ Ten finished videos; every Manish clip in them was generated with the LTX 2.5 pe
 - `<name>.mp4`: the finished video
 - `<name>_script.md` (or `_script.txt`): the script that was spoken
 - `<name>_prompts.txt`: every generated clip used in the video with its full prompt
-- `script/`: the spoken lines and the edit plan the editing tool read
 - `clips/`: every generated clip used, each with a `.json` (exact settings) and a `.txt` (prompt + settings)
 
 | Video | What it is |
