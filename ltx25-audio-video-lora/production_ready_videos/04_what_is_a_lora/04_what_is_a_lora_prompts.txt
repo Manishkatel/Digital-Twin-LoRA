@@ -4,7 +4,6 @@
 Explainer "What is a LoRA?": narrator over slides, final 10k-step LoRA.
 
 Edited with compose.py with the explainer deck from slides_lora.py from the clips below.
-Edit plan: script/timeline_v4.json
 
 Every generated clip used in this video (in play order), with its full prompt
 (settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
