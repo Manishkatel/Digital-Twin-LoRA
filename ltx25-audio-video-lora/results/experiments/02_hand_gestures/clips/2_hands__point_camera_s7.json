@@ -1,0 +1,21 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "2_hands__point_camera_s7",
+ "seed": 7,
+ "frames": 113,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Webcam video. Manish sits at home in front of a plain cream wall, facing the camera, framed from the chest up. He wears a plain white T-shirt. Soft natural indoor light. Manish points his finger at the camera. He says \"Yes, you. This one is for you.\"",
+ "image": "ANCHOR_web.png",
+ "seconds": 30.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\2_hands__point_camera_s7_00001_.mp4"
+}
