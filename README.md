@@ -437,3 +437,30 @@ Each folder also has the script, the prompt of every clip and the clips themselv
 | Sampling steps | 30 | 30 | **8** |
 | Time for one ~5 s clip (RTX 4090) | — | ~2.5 min at 480p | **~25 s at 480p, ~55 s at 720p** |
 | Used for the finished videos | | | ✅ |
+
+### Evaluation: LTX 2.3 vs LTX 2.5
+
+The same personal LoRA was run on both models with the same prompt, seed and **the same anchor image on the first and
+last frame** (the setup that lets clips join seamlessly). Each video was scored automatically:
+face and mouth sharpness, flicker between frames, how much the mouth moves, and Whisper speech-to-text.
+Raw scores: [`comparison/ltx23_vs_ltx25_first_last_frame/sweep_log.txt`](comparison/ltx23_vs_ltx25_first_last_frame/sweep_log.txt).
+
+| Take (anchor A, strength 1.0) | Mouth motion ↑ | Face sharpness | Flicker | Result |
+|---|:---:|:---:|:---:|---|
+| LTX 2.3, seed 42 | **0.10** | 94.1 | 0.14 | ❌ face freezes, the mouth barely moves |
+| LTX 2.5, seed 42 | **1.98** | 73.0 | 0.38 | ✅ talks normally |
+| LTX 2.5, seed 7 | **1.98** | 76.2 | 0.39 | ✅ talks normally |
+
+**LTX 2.3**: six frames across the clip, with the mouth enlarged below. The face hardly changes:
+
+![LTX 2.3 with first + last frame anchors](comparison/ltx23_vs_ltx25_first_last_frame/f1_23_flfA_str1.0_s42_sheet.jpg)
+
+**LTX 2.5**: the same setup. The mouth opens and closes with the words:
+
+![LTX 2.5 with first + last frame anchors](comparison/ltx23_vs_ltx25_first_last_frame/f1_25_flfA_str1.0_s42_sheet.jpg)
+
+Other findings from the LTX 2.3 settings sweeps ([`comparison/`](comparison)):
+
+- LTX 2.3 skin and teeth were over-sharpened (face sharpness about 330, against about 150 for the real clips); LTX 2.5 was about 105, closer to a real webcam.
+- Both models said every test line word for word.
+- Best LTX 2.3 settings found: 1280 × 704, 30 fps, LoRA 1.0, CFG 4, 30 steps, euler.
