@@ -1,0 +1,60 @@
+ai-toolkit training log (condensed from the console output of job "personal_lora")
+================================================================================
+
+Model loading:
+  Loading LTX-2.5 model; transformer ltx-2.5-22b-dev-transformer-comfy-int8-convrot.safetensors
+  (1344 pre-quantized ConvRot layers, dequantized from convrot8 and re-quantized to qfloat8, 48 blocks)
+  Text encoder: 328 pre-quantized ConvRot layers, re-quantized to qfloat8. Connectors: 96 ConvRot layers.
+  LoRA network: rank 32 / alpha 32 (linear), conv rank 16 / alpha 16; 1632 U-Net modules, 0 text-encoder modules.
+
+Resume: the run was resumed from personal_lora_000001250.safetensors (step 1250) with its optimizer state,
+so the times below count from the restart, not from step 0.
+
+Dataset: /app/ai-toolkit/datasets/talking_dataset, 19 videos, cached at 3 resolutions:
+  384x672, 576x1024 and 768x1344; 9 frame-count buckets each (73 to 169 frames):
+  81f x1, 105f x3, 121f x1, 169f x4, 145f x4, 129f x3, 89f x1, 97f x1, 73f x1
+
+Checkpoints (saved every 250 steps; 4 kept) and the loss printed at that step.
+The loss is a single-step value, so it jumps around; look at the trend.
+Each save also rendered 2 sample videos (30 steps, ~5 min 45 s each).
+
+  step   time since resume   loss
+  -----  ------------------  ---------
+   1500               57:14  8.595e-01
+   1750             1:55:16  9.312e-01
+   2000             2:52:05  9.291e-01
+   2250             3:49:55  6.570e-01
+   2500             4:47:11  7.688e-01
+   2750             5:45:21  4.499e-01
+   3000             6:42:02  4.548e-01
+   3250             7:39:21  1.188e+00
+   3500             8:37:18  1.384e+00
+   3750             9:33:55  5.400e-01
+   4000            10:31:47  6.355e-01
+   4250            11:29:19  3.519e-01
+   4500            12:26:43  1.124e+00
+   4750            13:24:46  2.922e-01
+   5000            14:21:14  2.795e-01
+   5250            15:18:39  3.786e-01
+   5500            16:16:07  8.242e-01
+   5750            17:14:04  6.388e-01
+   6000            18:11:12  3.516e-01
+   6250            19:07:50  5.112e-01
+   6500            20:05:12  3.741e-01
+   6750            21:02:25  2.414e-01
+   7000            22:00:42  5.269e-01
+   7250            22:58:17  2.322e-01
+   7500            23:55:30  3.558e-01
+   7750            24:52:21  2.475e-01
+   8000            25:49:25  2.028e-01
+   8250            26:47:11  8.138e-01
+   8500            27:45:37  2.141e-01
+   8750            28:42:28  2.185e-01
+   9000            29:39:37  2.918e-01
+   9250            30:36:30  2.863e-01
+   9500            31:33:32  2.172e-01
+   9750            32:30:43  2.019e-01
+  10000            33:28:24  5.163e-01
+
+Final: Saved checkpoint to /app/ai-toolkit/output/personal_lora/personal_lora.safetensors (step 10000).
+Total time after resume: 33 h 28 min for steps 1250-10000 (about 13.8 s per step including sampling).
