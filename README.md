@@ -421,3 +421,19 @@ Each folder also has the script, the prompt of every clip and the clips themselv
 | [![](ltx25-audio-video-lora/images/thumbnails/04_what_is_a_lora.jpg)](ltx25-audio-video-lora/production_ready_videos/04_what_is_a_lora/04_what_is_a_lora.mp4)<br>**04 · What is a LoRA?**<br>explainer | [![](ltx25-audio-video-lora/images/thumbnails/05_hard_hat_talk_podcast.jpg)](ltx25-audio-video-lora/production_ready_videos/05_hard_hat_talk_podcast/05_hard_hat_talk_podcast.mp4)<br>**05 · Hard Hat Talk podcast**<br>two of him on a call | [![](ltx25-audio-video-lora/images/thumbnails/06_hard_hat_talk_reacts.jpg)](ltx25-audio-video-lora/production_ready_videos/06_hard_hat_talk_reacts/06_hard_hat_talk_reacts.mp4)<br>**06 · Hard Hat Talk reacts**<br>reacting to safety fails |
 | [![](ltx25-audio-video-lora/images/thumbnails/07_site_news_tonight.jpg)](ltx25-audio-video-lora/production_ready_videos/07_site_news_tonight/07_site_news_tonight.mp4)<br>**07 · Site News Tonight**<br>TV news bulletin | [![](ltx25-audio-video-lora/images/thumbnails/08_safety_walk_vlog.jpg)](ltx25-audio-video-lora/production_ready_videos/08_safety_walk_vlog/08_safety_walk_vlog.mp4)<br>**08 · Safety walk vlog**<br>walk-and-talk | [![](ltx25-audio-video-lora/images/thumbnails/09_night_before_inspection.jpg)](ltx25-audio-video-lora/production_ready_videos/09_night_before_inspection/09_night_before_inspection.mp4)<br>**09 · Night before inspection**<br>3D cartoon story |
 | [![](ltx25-audio-video-lora/images/thumbnails/10_wheres_my_helmet.jpg)](ltx25-audio-video-lora/production_ready_videos/10_wheres_my_helmet/10_wheres_my_helmet.mp4)<br>**10 · Where's my helmet?**<br>kids cartoon, baby voice | | |
+
+---
+
+## Comparison and evaluation
+
+### The three LoRAs side by side
+
+| | Wan 2.1 | LTX 2.3 | LTX 2.5 |
+|---|:---:|:---:|:---:|
+| Makes his voice | ❌ | ✅ | ✅ |
+| Words spoken correctly (Whisper) | — (no audio) | ✅ word-perfect | ✅ word-perfect |
+| Looks like a real webcam | — (not measured) | ⚠️ over-sharpened skin | ✅ |
+| Clips join without a visible cut | — (not tested) | ❌ face freezes | ✅ |
+| Sampling steps | 30 | 30 | **8** |
+| Time for one ~5 s clip (RTX 4090) | — | ~2.5 min at 480p | **~25 s at 480p, ~55 s at 720p** |
+| Used for the finished videos | | | ✅ |
