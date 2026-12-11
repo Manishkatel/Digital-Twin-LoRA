@@ -4,7 +4,6 @@
 Construction safety talk v2: as v1 with natural pauses between lines.
 
 Edited with compose.py with pause clips between lines from the clips below.
-Edit plan: script/timeline_v2.json
 
 Every generated clip used in this video (in play order), with its full prompt
 (settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
