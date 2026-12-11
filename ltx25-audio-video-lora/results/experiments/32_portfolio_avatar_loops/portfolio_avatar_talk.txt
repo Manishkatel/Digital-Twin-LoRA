@@ -1,0 +1,4 @@
+Showcase reel: Portfolio avatar loop "talk".
+Made with: loop trim (script not kept)
+The clips in this reel are in clips/, each with a .json (exact settings) and a .txt (prompt + settings).
+Note: Loop made from the take: last frame dropped and 4 frames eased back into frame 0 so it loops (per best_settings.md, Dec 7 notes); .webm is the same loop for the web page. The script that did the trimming is not in the folder.

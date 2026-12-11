@@ -1,0 +1,3 @@
+Showcase reel: Cartoon voice test 1: normal voice, pitched-up versions, prompted baby voice.
+Made with: tools/showcase.py
+The clips in this reel are in clips/, each with a .json (exact settings) and a .txt (prompt + settings).

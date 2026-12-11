@@ -1,0 +1,22 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 3,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 0.6,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "negative": "photorealistic, real photo, live action, realistic skin, skin pores, camera footage, webcam, film grain, blurry, low quality, deformed face, text, letters, words",
+ "name": "lstest_upbeat_baby",
+ "seed": 42,
+ "frames": 185,
+ "width": 1024,
+ "height": 576,
+ "prompt": "3D animated movie style for kids, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation, comedy cartoon. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head and an orange hi-vis vest over a white T-shirt. He is the only person. He sings happily into a toy microphone on a bright colorful toy-like cartoon construction site, bobbing his head to the beat, framed from the chest up, facing the camera, his mouth clearly singing every word.",
+ "audio_in": "ls_upbeat_baby.wav",
+ "seconds": 72.7,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\lstest_upbeat_baby_00001_.mp4"
+}

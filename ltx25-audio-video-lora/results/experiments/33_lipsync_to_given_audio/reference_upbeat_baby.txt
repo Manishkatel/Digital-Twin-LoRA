@@ -1,0 +1,7 @@
+Prompt and settings for reference_upbeat_baby.mp4
+================================================================================
+Type      : reference clip
+What      : Reference clip for the lip-sync test. Its soundtrack is the song that was fed in as audio_in "ls_upbeat_baby.wav" (checked: the sound matches lstest_upbeat_baby / lstest2 takes).
+Tool      : unknown
+Confidence: audio match checked; the prompt and settings that made its picture are not recorded anywhere in the folder
+Note      : PROMPT NOT RECOVERABLE for this file.

@@ -1,0 +1,9 @@
+Prompt and settings for voice_l10_pitch9.mp4
+================================================================================
+Type      : post-processed copy of a generated clip
+What      : Same picture as the source take, voice pitch-shifted +9 semitones (timing kept).
+Tool      : pitch.py +9 semitones
+Confidence: from the file name and the picks list label
+Made from :
+  - 03_experiments/07_cartoon_voice/voice_baby_l10.mp4
+      source prompt: 3D animated movie style, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, bright saturated colors, high quality CGI animation for kids. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat and an orange hi-vis vest over a white T-shirt. He is alone, on a bright colorful cartoon construction site, framed from the waist up. He waves at the camera with a big silly grin. He talks in a cute baby voice, like a little toddler, high and giggly. He says "Hi kids! Always wear your helmet, okay?"
