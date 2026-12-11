@@ -246,101 +246,6 @@ Each folder also has the script, the prompt of every clip and the clips themselv
 
 ---
 
-## 3. Wan 2.1 lip-sync LoRA
-
-This LoRA makes video only: a silent video of Manish mouthing the line. It was the first LoRA of the project.
-
-### Overview
-
-| | |
-|---|---|
-| **Base model** | Wan 2.1 T2V 1.3B (`Wan-AI/Wan2.1-T2V-1.3B-Diffusers`) |
-| **Output** | Silent video, 832x480, 16 fps |
-| **LoRA file** | `my_first_lora_v1.safetensors` (42 MB, not in the repo) |
-| **Folder** | [`wan21-video-lora/`](wan21-video-lora) |
-
-### What is in the folder
-
-| Path | What it is |
-|---|---|
-| [`comfyui/lip_sync_lora.json`](wan21-video-lora/comfyui/lip_sync_lora.json) | ComfyUI workflow (text to video) |
-| [`training/my_first_lora_v1.yaml`](wan21-video-lora/training/my_first_lora_v1.yaml) | ai-toolkit training config |
-| [`training/samples.zip`](wan21-video-lora/training/samples.zip) | Sample videos made every 250 steps during training |
-| [`dataset/resized_character_dataset.zip`](wan21-video-lora/dataset/resized_character_dataset.zip) | Training dataset: 13 clips + captions |
-| [`images/`](wan21-video-lora/images) | Training screenshot and workflow picture |
-| [`results/`](wan21-video-lora/results) | 6 generated videos (`.mp4`) with `.gif` previews |
-
-### Dataset
-
-13 short clips (`video_N.mp4`, 854x480, 30 fps) of Manish talking to the camera, each with a caption file:
-
-```
-Manish says "I made coffee for myself"
-Manish says "and I had some good coffee and bread."
-Manish says "I went to the walk and came back to my work again."
-```
-
-### Training
-
-Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
-
-| Setting | Value |
-|---|---|
-| Network | LoRA, rank 16 / alpha 16 |
-| Steps | 3,000 (batch size 1), checkpoint every 250 |
-| Learning rate | 1e-4, AdamW 8-bit |
-| Frames | 16 fps, `auto_frame_count` |
-| Buckets | 512 / 768 / 1024 |
-| Quantization | qfloat8 (model and text encoder) |
-| Samples during training | 768x512, 41 frames, 30 steps |
-
-Sample prompts used during training: `Manish says "Random forest is the best model."` and `Manish says "LoRA training is hard"`.
-
-![Wan 2.1 training run](wan21-video-lora/images/training_screenshot.png)
-
-### ComfyUI workflow
-
-![Wan 2.1 ComfyUI workflow](wan21-video-lora/images/comfyui_workflow.png)
-
-| Node | Setting |
-|---|---|
-| Diffusion model | `wan2.1_t2v_1.3B_fp16.safetensors` |
-| LoRA | `my_first_lora_v1.safetensors`, strength 1.3 |
-| Text encoder | `umt5_xxl_fp8_e4m3fn_scaled.safetensors` (type `wan`) |
-| VAE | `wan_2.1_vae.safetensors` |
-| Size | 832x480, 33 frames, 16 fps |
-| Sampler | KSampler, uni_pc / simple, 30 steps, CFG 4.5, ModelSamplingSD3 shift 8 |
-
-<details>
-<summary><b>Model files to download</b></summary>
-
-```
-models/diffusion_models/wan2.1_t2v_1.3B_fp16.safetensors
-models/loras/my_first_lora_v1.safetensors
-models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors
-models/vae/wan_2.1_vae.safetensors
-```
-
-</details>
-
-### Results
-
-Click a preview to open the video.
-
-| # | Prompt | LoRA / CFG | Preview |
-|---|---|---|---|
-| 1 | `Manish says "Welcome to my portfolio website."` | 1.0 / 6.0 | [![result 1](wan21-video-lora/results/result_1.gif)](wan21-video-lora/results/result_1.mp4) |
-| 2 | `Manish says "The cat watched the cup, and it was round"` | 1.0 / 6.0 | [![result 2](wan21-video-lora/results/result_2.gif)](wan21-video-lora/results/result_2.mp4) |
-| 3 | `Manish says "This is a beautiful world"` | 1.0 / 6.0 | [![result 3](wan21-video-lora/results/result_3.gif)](wan21-video-lora/results/result_3.mp4) |
-| 4 | `Manish says "I got a wonderful life."` | 1.3 / 6.0 | [![result 4](wan21-video-lora/results/result_4.gif)](wan21-video-lora/results/result_4.mp4) |
-| 5 | `Manish says "Video model takes lots of resources."` | 1.3 / 5.0 | [![result 5](wan21-video-lora/results/result_5.gif)](wan21-video-lora/results/result_5.mp4) |
-| 6 | `Manish says "I got lots of classes today"` | 1.3 / 4.5 | [![result 6](wan21-video-lora/results/result_6.gif)](wan21-video-lora/results/result_6.mp4) |
-
-**What we learned:** a 1.3B video-only model can learn his face, but it cannot make his voice. That led to trying a
-model that makes video and audio together: LTX.
-
----
-
 ## 2. LTX 2.3 lip-sync LoRA
 
 This LoRA makes video and voice: the model makes the video and Manish's speech together, in one pass.
@@ -437,6 +342,101 @@ Click a preview to open the video **with sound** (the GIF previews are silent).
 
 **What we learned:** the voice and the words came out right, but each clip took minutes, skin looked over-sharpened,
 and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
+
+---
+
+## 3. Wan 2.1 lip-sync LoRA
+
+This LoRA makes video only: a silent video of Manish mouthing the line. It was the first LoRA of the project.
+
+### Overview
+
+| | |
+|---|---|
+| **Base model** | Wan 2.1 T2V 1.3B (`Wan-AI/Wan2.1-T2V-1.3B-Diffusers`) |
+| **Output** | Silent video, 832x480, 16 fps |
+| **LoRA file** | `my_first_lora_v1.safetensors` (42 MB, not in the repo) |
+| **Folder** | [`wan21-video-lora/`](wan21-video-lora) |
+
+### What is in the folder
+
+| Path | What it is |
+|---|---|
+| [`comfyui/lip_sync_lora.json`](wan21-video-lora/comfyui/lip_sync_lora.json) | ComfyUI workflow (text to video) |
+| [`training/my_first_lora_v1.yaml`](wan21-video-lora/training/my_first_lora_v1.yaml) | ai-toolkit training config |
+| [`training/samples.zip`](wan21-video-lora/training/samples.zip) | Sample videos made every 250 steps during training |
+| [`dataset/resized_character_dataset.zip`](wan21-video-lora/dataset/resized_character_dataset.zip) | Training dataset: 13 clips + captions |
+| [`images/`](wan21-video-lora/images) | Training screenshot and workflow picture |
+| [`results/`](wan21-video-lora/results) | 6 generated videos (`.mp4`) with `.gif` previews |
+
+### Dataset
+
+13 short clips (`video_N.mp4`, 854x480, 30 fps) of Manish talking to the camera, each with a caption file:
+
+```
+Manish says "I made coffee for myself"
+Manish says "and I had some good coffee and bread."
+Manish says "I went to the walk and came back to my work again."
+```
+
+### Training
+
+Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
+
+| Setting | Value |
+|---|---|
+| Network | LoRA, rank 16 / alpha 16 |
+| Steps | 3,000 (batch size 1), checkpoint every 250 |
+| Learning rate | 1e-4, AdamW 8-bit |
+| Frames | 16 fps, `auto_frame_count` |
+| Buckets | 512 / 768 / 1024 |
+| Quantization | qfloat8 (model and text encoder) |
+| Samples during training | 768x512, 41 frames, 30 steps |
+
+Sample prompts used during training: `Manish says "Random forest is the best model."` and `Manish says "LoRA training is hard"`.
+
+![Wan 2.1 training run](wan21-video-lora/images/training_screenshot.png)
+
+### ComfyUI workflow
+
+![Wan 2.1 ComfyUI workflow](wan21-video-lora/images/comfyui_workflow.png)
+
+| Node | Setting |
+|---|---|
+| Diffusion model | `wan2.1_t2v_1.3B_fp16.safetensors` |
+| LoRA | `my_first_lora_v1.safetensors`, strength 1.3 |
+| Text encoder | `umt5_xxl_fp8_e4m3fn_scaled.safetensors` (type `wan`) |
+| VAE | `wan_2.1_vae.safetensors` |
+| Size | 832x480, 33 frames, 16 fps |
+| Sampler | KSampler, uni_pc / simple, 30 steps, CFG 4.5, ModelSamplingSD3 shift 8 |
+
+<details>
+<summary><b>Model files to download</b></summary>
+
+```
+models/diffusion_models/wan2.1_t2v_1.3B_fp16.safetensors
+models/loras/my_first_lora_v1.safetensors
+models/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors
+models/vae/wan_2.1_vae.safetensors
+```
+
+</details>
+
+### Results
+
+Click a preview to open the video.
+
+| # | Prompt | LoRA / CFG | Preview |
+|---|---|---|---|
+| 1 | `Manish says "Welcome to my portfolio website."` | 1.0 / 6.0 | [![result 1](wan21-video-lora/results/result_1.gif)](wan21-video-lora/results/result_1.mp4) |
+| 2 | `Manish says "The cat watched the cup, and it was round"` | 1.0 / 6.0 | [![result 2](wan21-video-lora/results/result_2.gif)](wan21-video-lora/results/result_2.mp4) |
+| 3 | `Manish says "This is a beautiful world"` | 1.0 / 6.0 | [![result 3](wan21-video-lora/results/result_3.gif)](wan21-video-lora/results/result_3.mp4) |
+| 4 | `Manish says "I got a wonderful life."` | 1.3 / 6.0 | [![result 4](wan21-video-lora/results/result_4.gif)](wan21-video-lora/results/result_4.mp4) |
+| 5 | `Manish says "Video model takes lots of resources."` | 1.3 / 5.0 | [![result 5](wan21-video-lora/results/result_5.gif)](wan21-video-lora/results/result_5.mp4) |
+| 6 | `Manish says "I got lots of classes today"` | 1.3 / 4.5 | [![result 6](wan21-video-lora/results/result_6.gif)](wan21-video-lora/results/result_6.mp4) |
+
+**What we learned:** a 1.3B video-only model can learn his face, but it cannot make his voice. That led to trying a
+model that makes video and audio together: LTX.
 
 ---
 
