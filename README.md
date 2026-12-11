@@ -146,7 +146,8 @@ This LoRA makes video and voice at production quality. It was trained for 10,000
 
 ### Dataset
 
-The same 19 clips as the LTX 2.3 LoRA, unzipped, with captions such as `Manish says "<spoken line>"`.
+19 clips recorded for the LTX 2.5 LoRA. This is a different set from the LTX 2.3 dataset. The clips are unzipped in
+[`dataset/character_lora_dataset/`](ltx25-audio-video-lora/dataset/character_lora_dataset), each with a caption such as `Manish says "<spoken line>"`.
 
 ### Training
 
