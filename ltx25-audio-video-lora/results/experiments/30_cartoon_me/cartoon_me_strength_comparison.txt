@@ -1,0 +1,3 @@
+Showcase reel: 2x2 comparison per style: same prompt at LoRA 0 / 0.6 / 0.8 / 1.0 (sound from the 1.0 panel).
+Made with: tools/grid4.py
+The clips in this reel are in clips/, each with a .json (exact settings) and a .txt (prompt + settings).
