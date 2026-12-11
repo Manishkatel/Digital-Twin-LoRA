@@ -1,0 +1,4 @@
+{"wall_s": 24.0, "exec_s": 23.4, "res": "480p", "mode": "24fps_8steps", "seed": 11, "width": 864, "height": 480, "fps": 24, "frames": 121, "clip_s": 5.04}
+{"wall_s": 22.17, "exec_s": 21.56, "res": "480p", "mode": "24fps_8steps", "seed": 22, "width": 864, "height": 480, "fps": 24, "frames": 121, "clip_s": 5.04}
+{"wall_s": 17.53, "exec_s": 16.87, "res": "480p", "mode": "24fps_4steps", "seed": 11, "width": 864, "height": 480, "fps": 24, "frames": 121, "clip_s": 5.04}
+{"wall_s": 17.34, "exec_s": 16.68, "res": "480p", "mode": "24fps_4steps", "seed": 22, "width": 864, "height": 480, "fps": 24, "frames": 121, "clip_s": 5.04}
