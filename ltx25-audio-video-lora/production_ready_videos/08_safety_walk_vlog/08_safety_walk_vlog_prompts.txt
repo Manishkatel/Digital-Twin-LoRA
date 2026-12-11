@@ -1,0 +1,55 @@
+08_safety_walk_vlog
+===================
+
+"Safety Walk" vlog: walk-and-talk selfie clips with cutaways.
+
+Edited with vlog.py from the clips below.
+Edit plan: script/plan_v9.json
+
+Every generated clip used in this video (in the order the edit plan first names them), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  L01_s7.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him is a site entrance gate with a chain-link fence and a safety sign. Manish smiles and waves at the camera. He says "Good morning! Welcome to the site. Today I'm taking you on a little safety walk."
+
+02  L02_s7.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him are site trailers and stacked materials. Manish counts on his fingers as he talks. He says "First rule before you step in: hard hat, vest, glasses, boots. Every single time."
+
+03  C1_s7.mp4
+    Handheld smartphone video, A rack at a construction site entrance holding rows of yellow and white hard hats, orange hi-vis vests on hooks and a box of safety glasses. Sunny day, realistic, construction site ambience sounds, no speech.
+
+04  L03_s7.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him is a pedestrian walkway lined with yellow barriers, an excavator further back. Manish points down at the path. He says "See these marked walkways? Stay on them. That's where it's safe to walk."
+
+05  C2_s7.mp4
+    Handheld smartphone video, A fenced pedestrian walkway lined with yellow plastic barriers on a construction site, an excavator digging on the other side of the barrier. Sunny day, realistic, construction site ambience sounds, no speech.
+
+06  L04_s42.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him is a steel building frame with guardrails along the upper floors. Manish points up behind him. He says "Up there, every open edge has a guardrail. No rail, no work. Simple."
+
+07  C3_s42.mp4
+    Handheld smartphone video, Construction workers in hard hats and harnesses on the second floor of a steel building frame, their harness lanyards clipped to a steel lifeline, guardrails along the edge. Sunny day, realistic, construction site ambience sounds, no speech.
+
+08  L05_s123.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him is a concrete wall with an aluminum extension ladder leaning against it. Manish gestures toward the ladder. He says "This ladder is tied off at the top and sticks out three feet above the edge. That's how it should look."
+
+09  C4_s42.mp4
+    Handheld smartphone video, Close-up of the top of an aluminum extension ladder tied to a scaffold with rope, the ladder rails extending above the landing. Sunny day, realistic, construction site ambience sounds, no speech.
+
+10  L06_s7.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him a tall tower crane is lifting a load in the distance. Manish glances up, then back at the camera, serious. He says "The crane is lifting right now, so we stay out from under the load. Always walk around."
+
+11  C5_s7.mp4
+    Handheld smartphone video, A tall tower crane lifting a bundle of steel beams on a construction site, the area below fenced off with red and white barricade tape. Sunny day, realistic, construction site ambience sounds, no speech.
+
+12  L07_s42.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him is a shaded canopy with a large orange water cooler. Manish smiles, relaxed. He says "And this is my favorite spot. Shade, cold water. On hot days, drink before you're thirsty."
+
+13  C6_s7.mp4
+    Handheld smartphone video, A large orange water cooler and a stack of paper cups on a table under a shade canopy on a construction site, a worker's gloved hand filling a cup. Sunny day, realistic, construction site ambience sounds, no speech.
+
+14  L08_s7.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him the site is busy with workers and machines. Manish talks warmly, sincere. He says "That's the safety walk. Look around, look up, and look out for each other."
+
+15  L09_s42.mp4
+    Selfie vlog video filmed on a phone held at arm's length, the camera moving backward in front of Manish as he walks through an active construction site on a sunny morning. Manish wears a yellow hard hat with safety glasses resting on its brim, and an orange hi-vis safety vest over a dark grey T-shirt, framed from the chest up. Handheld, natural daylight, construction site sounds in the background. Behind him is the site entrance gate. Manish smiles big and waves goodbye at the camera. He says "See you on the next one. Stay safe out there!"

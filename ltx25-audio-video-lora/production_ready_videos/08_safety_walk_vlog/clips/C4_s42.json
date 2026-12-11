@@ -1,0 +1,21 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 0.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1024,
+ "height": 576,
+ "fps": 30,
+ "name": "C4_s42",
+ "seed": 42,
+ "sampler": "euler_ancestral",
+ "frames": 97,
+ "negative": "blurry, low quality, watermark, text, subtitles, logo, cartoon, cgi, gore, blood, injury, deformed hands, distorted face",
+ "prompt": "Handheld smartphone video, Close-up of the top of an aluminum extension ladder tied to a scaffold with rope, the ladder rails extending above the landing. Sunny day, realistic, construction site ambience sounds, no speech.",
+ "seconds": 33.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\C4_s42_00001_.mp4"
+}
