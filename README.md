@@ -607,21 +607,6 @@ ffmpeg -f concat -safe 0 -i list.txt -c:v libx264 -crf 18 -c:a aac out.mp4
 
 ## Citation
 
-**Digital Instructor LoRA: An Audio-Video Diffusion Adapter for Realistic Construction Safety Training Videos**
-
-Manish Katel<sup>1</sup>; Mirsalar Kamari, Ph.D.<sup>2</sup>
-
-<sup>1</sup> Undergraduate Student, School of Computing Sciences and Computer Engineering, Bobby Chain Technology Center,
-University of Southern Mississippi, 118 College Dr., Hattiesburg, MS 39406. Email: Manish.Katel@usm.edu
-
-<sup>2</sup> Assistant Professor, School of Construction and Design, Bobby Chain Technology Center, University of Southern
-Mississippi, 118 College Dr., Hattiesburg, MS 39406. (corresponding author) Email: mirsalar.kamari@usm.edu
-
-If you use this work, please cite:
-
-Katel, M., and Kamari, M. (2026). Digital Instructor LoRA: An Audio-Video Diffusion Adapter for Realistic Construction
-Safety Training Videos. GitHub repository, https://github.com/Manishkatel/Digital-Twin-LoRA
-
 ```bibtex
 @misc{katel2026digitalinstructor,
   author       = {Katel, Manish and Kamari, Mirsalar},
