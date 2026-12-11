@@ -1,0 +1,52 @@
+07_site_news_tonight
+====================
+
+"Site News Tonight": TV news bulletin with an anchor and a field reporter, both Manish.
+
+Edited with news.py from the clips below.
+Edit plan: script/plan_v8.json
+
+Every generated clip used in this video (in the order the edit plan first names them), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  L01_s42.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish gives a small polite nod, hands folded on the desk, formal news anchor voice. He says "Good evening, and welcome to Site News Tonight. I'm Manish."
+
+02  L02_s42.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish looks serious and leans forward slightly, formal news anchor voice. He says "Our top story: a heat wave is hitting construction sites across the region."
+
+03  L03_s42.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish turns his head slightly and gestures to the side with one hand, formal news anchor voice. He says "Our reporter is live on site with the details."
+
+04  L04_s123.mp4
+    A live TV news report from a construction site in daylight. Manish is a field reporter, facing the camera, framed from the chest up. He wears a yellow hard hat and an orange hi-vis safety vest over a dark polo shirt, and holds a black handheld news microphone near his chest. Tower cranes behind him. Manish holds the microphone and gestures behind him with his free hand, clear energetic reporter voice. He says "Thanks, Manish. It's already ninety-five degrees here, and work is still going on."
+
+05  L05_s7.mp4
+    A live TV news report from a construction site in daylight. Manish is a field reporter, facing the camera, framed from the chest up. He wears a yellow hard hat and an orange hi-vis safety vest over a dark polo shirt, and holds a black handheld news microphone near his chest. Tower cranes behind him. Manish nods and points to the side with his free hand, clear reporter voice. He says "Crews are taking water breaks every hour and working in the shade when they can."
+
+06  L06_s42.mp4
+    A live TV news report from a construction site in daylight. Manish is a field reporter, facing the camera, framed from the chest up. He wears a yellow hard hat and an orange hi-vis safety vest over a dark polo shirt, and holds a black handheld news microphone near his chest. Tower cranes behind him. Manish counts on the fingers of his free hand, clear reporter voice. He says "The message from safety officers is simple: drink water, rest, and watch your crew."
+
+07  L07_s42.mp4
+    A live TV news report from a construction site in daylight. Manish is a field reporter, facing the camera, framed from the chest up. He wears a yellow hard hat and an orange hi-vis safety vest over a dark polo shirt, and holds a black handheld news microphone near his chest. Tower cranes behind him. Manish gives a small nod, clear reporter voice. He says "Back to you in the studio."
+
+08  L08_s7.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish looks serious and urgent, formal news anchor voice. He says "We're getting breaking news. A high wind warning is now in effect for tonight."
+
+09  L09_s7.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish looks straight at the camera, firm and serious, formal news anchor voice. He says "All crane work is being stopped until the winds drop."
+
+10  L10b_s7.mp4
+    A live TV news report from a construction site in daylight. Manish is a field reporter, facing the camera, framed from the chest up. He wears a yellow hard hat and an orange hi-vis safety vest over a dark polo shirt, and holds a black handheld news microphone near his chest. Tower cranes behind him. Manish squints slightly in the wind and glances up behind him, clear reporter voice. He says "I'm right here on site, and you can already feel the wind picking up."
+
+11  L11_s42.mp4
+    A live TV news report from a construction site in daylight. Manish is a field reporter, facing the camera, framed from the chest up. He wears a yellow hard hat and an orange hi-vis safety vest over a dark polo shirt, and holds a black handheld news microphone near his chest. Tower cranes behind him. Manish gestures upward with his free hand, clear reporter voice. He says "Operators are lowering loads and securing everything before they leave tonight."
+
+12  L12_s42.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish looks neutral and calm, formal news anchor voice. He says "In other news, fall protection inspections start next week at sites across the city."
+
+13  L13_s42.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish gives a small nod, formal news anchor voice. He says "And a reminder: hard hats are required on every site, every day."
+
+14  L14_s42.mp4
+    A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish gives a calm smile and nods, formal news anchor voice. He says "That's Site News Tonight. Work safe, and we'll see you tomorrow."

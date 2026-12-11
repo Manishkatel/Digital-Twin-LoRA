@@ -1,0 +1,23 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1024,
+ "height": 576,
+ "fps": 30,
+ "flf_strength": 1.0,
+ "flf_end_strength": 1.0,
+ "name": "L09_s7",
+ "seed": 7,
+ "sampler": "euler_ancestral",
+ "frames": 137,
+ "flf": "ANCHOR_news_desk.png",
+ "prompt": "A professional TV news studio. Manish is a news anchor sitting behind a glossy news desk, facing the camera, framed from the chest up. He wears a dark navy suit, a white shirt and a dark blue tie. Blue studio background with screens, bright studio lighting. Manish looks straight at the camera, firm and serious, formal news anchor voice. He says \"All crane work is being stopped until the winds drop.\"",
+ "seconds": 36.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\L09_s7_00002_.mp4"
+}

@@ -1,0 +1,82 @@
+{
+ "segments": [
+  {
+   "clip": "takes/v8/L01_s42.mp4",
+   "who": "anchor",
+   "name_bar": true
+  },
+  {
+   "clip": "takes/v8/L02_s42.mp4",
+   "who": "anchor",
+   "headline": "HEAT WAVE HITS CONSTRUCTION SITES"
+  },
+  {
+   "clip": "takes/v8/L03_s42.mp4",
+   "who": "anchor",
+   "headline": "HEAT WAVE HITS CONSTRUCTION SITES",
+   "anim_head": false
+  },
+  {
+   "clip": "takes/v8/L04_s123.mp4",
+   "who": "field",
+   "name_bar": true
+  },
+  {
+   "clip": "takes/v8/L05_s7.mp4",
+   "who": "field",
+   "headline": "HEAT WAVE: WATER BREAKS EVERY HOUR"
+  },
+  {
+   "clip": "takes/v8/L06_s42.mp4",
+   "who": "field",
+   "headline": "DRINK WATER  \u00b7  REST  \u00b7  WATCH YOUR CREW"
+  },
+  {
+   "clip": "takes/v8/L07_s42.mp4",
+   "who": "field",
+   "headline": "DRINK WATER  \u00b7  REST  \u00b7  WATCH YOUR CREW",
+   "anim_head": false
+  },
+  {
+   "clip": "takes/v8/L08_s7.mp4",
+   "who": "anchor",
+   "headline": "HIGH WIND WARNING FOR CRANE OPERATIONS",
+   "breaking": true,
+   "breaking_sting": true
+  },
+  {
+   "clip": "takes/v8/L09_s7.mp4",
+   "who": "anchor",
+   "headline": "HIGH WIND WARNING FOR CRANE OPERATIONS",
+   "breaking": true,
+   "anim_head": false
+  },
+  {
+   "clip": "takes/v8/L10b_s7.mp4",
+   "who": "field",
+   "headline": "CRANE WORK HALTED AS WINDS RISE"
+  },
+  {
+   "clip": "takes/v8/L11_s42.mp4",
+   "who": "field",
+   "headline": "CRANE WORK HALTED AS WINDS RISE",
+   "anim_head": false
+  },
+  {
+   "clip": "takes/v8/L12_s42.mp4",
+   "who": "anchor",
+   "headline": "FALL PROTECTION INSPECTIONS NEXT WEEK",
+   "ots": "FALL PROTECTION|Inspections start next week|CITYWIDE"
+  },
+  {
+   "clip": "takes/v8/L13_s42.mp4",
+   "who": "anchor",
+   "headline": "HARD HATS REQUIRED ON EVERY SITE",
+   "ots": "HARD HATS|Required every site, every day|REMINDER"
+  },
+  {
+   "clip": "takes/v8/L14_s42.mp4",
+   "who": "anchor"
+  }
+ ]
+}
