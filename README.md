@@ -1,18 +1,6 @@
-<div align="center">
-
 # Manish Digital-Twin-LoRAs
 
-**Three character LoRAs that turn a line of text into a video of Manish saying it.**
-
-Wan 2.1 &nbsp;·&nbsp; LTX-Video 2.3 &nbsp;·&nbsp; LTX-Video 2.5
-
-![Wan 2.1](https://img.shields.io/badge/Wan_2.1-video_only-6c757d)
-![LTX 2.3](https://img.shields.io/badge/LTX_2.3-video_+_voice-1f6feb)
-![LTX 2.5](https://img.shields.io/badge/LTX_2.5-video_+_voice-2ea043)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-core_nodes_only-f0883e)
-![ai-toolkit](https://img.shields.io/badge/trained_with-ai--toolkit-8250df)
-
-</div>
+Three character LoRAs (Wan 2.1, LTX-Video 2.3 and LTX-Video 2.5) that turn a line of text into a video of Manish saying it.
 
 ---
 
