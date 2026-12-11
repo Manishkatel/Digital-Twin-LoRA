@@ -464,3 +464,23 @@ Other findings from the LTX 2.3 settings sweeps ([`comparison/`](comparison)):
 - LTX 2.3 skin and teeth were over-sharpened (face sharpness about 330, against about 150 for the real clips); LTX 2.5 was about 105, closer to a real webcam.
 - Both models said every test line word for word.
 - Best LTX 2.3 settings found: 1280 × 704, 30 fps, LoRA 1.0, CFG 4, 30 steps, euler.
+
+### Speed: LTX 2.5 render time
+
+One ~5 s sentence, LoRA 1.0, 8 steps, on an RTX 4090. Whisper heard the sentence word for word at every setting.
+Details: [benchmarks README](ltx25-audio-video-lora/results/benchmarks/README.md).
+
+| Resolution | 16 fps | 24 fps | 30 fps |
+|---|:---:|:---:|:---:|
+| 480p (864 × 480) | 17 s | 22 s | 25 s |
+| 576p (1024 × 576) | 21 s | 29 s | 36 s |
+| 720p (1280 × 704) | 30 s | 43 s | 55 s |
+| 1080p (1920 × 1088) | 78 s | 125 s | 167 s |
+| 1440p (2560 × 1440) | 174 s | 297 s | 432 s |
+
+### Conclusion
+
+**LTX 2.5 is the model to use.** It makes the voice, needs 8 steps instead of 30, looks more like a real webcam, and is
+the only one that keeps talking naturally when the first and last frames are pinned. That last point is what made the
+10 finished videos possible: every narrator clip starts and ends on the same pose, so the clips cut together into one
+smooth video.
