@@ -484,3 +484,12 @@ Details: [benchmarks README](ltx25-audio-video-lora/results/benchmarks/README.md
 the only one that keeps talking naturally when the first and last frames are pinned. That last point is what made the
 10 finished videos possible: every narrator clip starts and ends on the same pose, so the clips cut together into one
 smooth video.
+
+---
+
+## Notes
+
+- **LoRA weights are not included**: GitHub allows at most 100 MB per file.
+- **Every generated video has its recipe next to it**: a `.txt` (and usually a `.json`) with the exact prompt, seed and settings.
+- **Hardware**: generation was done on an NVIDIA RTX 4090 (24 GB) with ComfyUI 0.42.5. The LTX 2.3 LoRA was trained on an NVIDIA A100 80 GB.
+- **Training tool**: [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) for all three LoRAs.
