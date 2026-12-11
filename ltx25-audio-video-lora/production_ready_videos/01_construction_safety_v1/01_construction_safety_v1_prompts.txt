@@ -4,7 +4,6 @@
 Construction safety talk v1: narrator (LTX 2.5 + LoRA, same anchor at start and end of every clip) over slides.
 
 Edited with compose.py from the clips below.
-Edit plan: script/timeline_final.json
 
 Every generated clip used in this video (in play order), with its full prompt
 (settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
