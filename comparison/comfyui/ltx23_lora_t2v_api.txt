@@ -1,0 +1,5 @@
+LTX 2.3 text-to-video + audio with the LoRA (ComfyUI API format)
+============================================================
+
+Used for the LTX 2.3 settings sweeps (r1-r3) and the first production test before moving to LTX 2.5.
+Model: ltx-2.3-22b-dev (fp8_e4m3fn) + Gemma 3 12B text encoder, LTXVScheduler (30 steps by default), CFGGuider.

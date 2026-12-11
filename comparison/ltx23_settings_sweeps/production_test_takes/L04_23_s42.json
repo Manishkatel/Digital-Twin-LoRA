@@ -1,0 +1,16 @@
+{
+ "version": "2.3",
+ "cfg": 4,
+ "steps": 30,
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "lora_strength": 1.0,
+ "negative": "blurry face, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, asymmetrical mouth, flickering, frozen mouth, out of sync lips, morphing face, different person, cartoon, cgi, low quality, watermark, text, subtitles, goatee, chin beard, short neat hair, lipstick, pink glossy lips, hands covering face, motion blur",
+ "name": "L04_23_s42",
+ "seed": 42,
+ "frames": 169,
+ "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Add safety glasses and gloves whenever you cut, grind or handle materials.\"",
+ "seconds": 387.4,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\L04_23_s42_00001_.mp4"
+}

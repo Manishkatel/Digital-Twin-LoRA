@@ -10,6 +10,7 @@ Manish says "I am doing my assignment today."
 |---|---|---|---|
 | [1. LTX 2.3 lip-sync LoRA](#1-ltx-23-lip-sync-lora-video--audio) | LTX-Video 2.3 22B dev | Video **with his voice** | [`ltx23-audio-video-lora/`](ltx23-audio-video-lora) |
 | [2. Wan 2.1 lip-sync LoRA](#2-wan-21-lip-sync-lora-video-only) | Wan 2.1 T2V 1.3B | Video only (no audio) | [`wan21-video-lora/`](wan21-video-lora) |
+| [3. LTX 2.5 personal LoRA](#3-ltx-25-personal-lora-video--audio) | LTX-Video 2.5 22B | Video **with his voice**, 33 experiments, 10 finished videos | [`ltx25-audio-video-lora/`](ltx25-audio-video-lora) |
 
 ---
 
@@ -202,3 +203,28 @@ Six clips generated with the workflow above (click a preview to open the MP4):
 | 4 | `Manish says "I got a wonderful life."` | 1.3 / 6.0 | [![result 4](wan21-video-lora/results/result_4.gif)](wan21-video-lora/results/result_4.mp4) |
 | 5 | `Manish says "Video model takes lots of resources."` | 1.3 / 5.0 | [![result 5](wan21-video-lora/results/result_5.gif)](wan21-video-lora/results/result_5.mp4) |
 | 6 | `Manish says "I got lots of classes today"` | 1.3 / 4.5 | [![result 6](wan21-video-lora/results/result_6.gif)](wan21-video-lora/results/result_6.mp4) |
+
+---
+
+## 3. LTX 2.5 personal LoRA (video + audio)
+
+Trained for 10,000 steps on LTX-2.5 with ai-toolkit (LoRA rank 32), run in ComfyUI with LTX 2.5 distilled at 8 steps.
+The same anchor image on the first and last frame lets separate clips join with no visible cut, which made full
+narrated videos possible. Full details: [`ltx25-audio-video-lora/README.md`](ltx25-audio-video-lora/README.md).
+
+![Training loss](ltx25-audio-video-lora/images/training_loss.png)
+
+| Path | What it is |
+|---|---|
+| [`ltx25-audio-video-lora/results/experiments`](ltx25-audio-video-lora/results/experiments) | 33 experiments, every clip with its prompt and settings |
+| [`ltx25-audio-video-lora/production_ready_videos`](ltx25-audio-video-lora/production_ready_videos) | 10 finished videos with scripts, prompts and the clips they were cut from |
+| [`ltx25-audio-video-lora/results/benchmarks`](ltx25-audio-video-lora/results/benchmarks) | Render time: a 5 s clip takes 17 s at 480p and 55 s at 720p on an RTX 4090 |
+| [`ltx25-audio-video-lora/comfyui`](ltx25-audio-video-lora/comfyui) | The 4 LTX 2.5 ComfyUI workflows, each with a description |
+| [`ltx25-audio-video-lora/training`](ltx25-audio-video-lora/training) | ai-toolkit config and training log |
+
+---
+
+## Model comparison
+
+[`comparison/`](comparison): the same LoRA on LTX 2.3 vs LTX 2.5. LTX 2.5 is several times faster per clip, looks more
+like a real webcam, and is the only one whose mouth keeps moving with first + last frame anchors.

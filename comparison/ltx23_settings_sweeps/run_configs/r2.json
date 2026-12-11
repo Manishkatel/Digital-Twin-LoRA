@@ -1,0 +1,61 @@
+[
+ {
+  "_defaults": true,
+  "cfg": 4,
+  "steps": 30,
+  "width": 864,
+  "height": 480,
+  "frames": 121,
+  "fps": 25
+ },
+ {
+  "name": "r2_desc2_lora1.0_cfg4_s42",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "lora_strength": 1.0,
+  "seed": 42
+ },
+ {
+  "name": "r2_desc2_lora1.0_cfg4_s7",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "lora_strength": 1.0,
+  "seed": 7
+ },
+ {
+  "name": "r2_desc2_lora1.2_cfg4_s42",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "lora_strength": 1.2,
+  "seed": 42
+ },
+ {
+  "name": "r2_desc2_lora1.2_cfg4_s7",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "lora_strength": 1.2,
+  "seed": 7
+ },
+ {
+  "name": "r2_desc2g_lora1.2_cfg4_s42",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\" with hand gestures.",
+  "lora_strength": 1.2,
+  "seed": 42
+ },
+ {
+  "name": "r2_desc2g_lora1.2_cfg4_s7",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\" with hand gestures.",
+  "lora_strength": 1.2,
+  "seed": 7
+ },
+ {
+  "name": "r2_desc2_lora1.2_cfg3.0_s42",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "lora_strength": 1.2,
+  "seed": 42,
+  "cfg": 3.0
+ },
+ {
+  "name": "r2_desc2_lora1.2_cfg5.5_s42",
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "lora_strength": 1.2,
+  "seed": 42,
+  "cfg": 5.5
+ }
+]

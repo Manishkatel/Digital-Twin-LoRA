@@ -1,0 +1,10 @@
+{
+ "name": "t000_baseline",
+ "prompt": "Manish says \"Hi everyone, welcome to todays safety briefing.\" with hand gestures.",
+ "cfg": 4,
+ "steps": 30,
+ "lora_strength": 1.0,
+ "seed": 42,
+ "seconds": 147.2,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\t000_baseline_00001_.mp4"
+}

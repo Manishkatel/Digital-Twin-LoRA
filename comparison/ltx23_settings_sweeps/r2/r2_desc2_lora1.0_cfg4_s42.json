@@ -1,0 +1,14 @@
+{
+ "cfg": 4,
+ "steps": 30,
+ "width": 864,
+ "height": 480,
+ "frames": 121,
+ "fps": 25,
+ "name": "r2_desc2_lora1.0_cfg4_s42",
+ "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+ "lora_strength": 1.0,
+ "seed": 42,
+ "seconds": 135.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\r2_desc2_lora1.0_cfg4_s42_00001_.mp4"
+}

@@ -1,0 +1,14 @@
+{
+ "cfg": 4,
+ "steps": 30,
+ "width": 864,
+ "height": 480,
+ "frames": 121,
+ "fps": 25,
+ "name": "r1_plain_lora1.3_s42",
+ "prompt": "Manish says \"Wear your hard hat every single time you step on site.\" with hand gestures.",
+ "lora_strength": 1.3,
+ "seed": 42,
+ "seconds": 117.2,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\r1_plain_lora1.3_s42_00001_.mp4"
+}

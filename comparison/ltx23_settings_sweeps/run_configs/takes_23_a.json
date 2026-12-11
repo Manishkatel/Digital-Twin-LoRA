@@ -1,0 +1,97 @@
+[
+ {
+  "_defaults": true,
+  "version": "2.3",
+  "cfg": 4,
+  "steps": 30,
+  "width": 1280,
+  "height": 704,
+  "fps": 30,
+  "lora_strength": 1.0,
+  "negative": "blurry face, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, asymmetrical mouth, flickering, frozen mouth, out of sync lips, morphing face, different person, cartoon, cgi, low quality, watermark, text, subtitles, goatee, chin beard, short neat hair, lipstick, pink glossy lips, hands covering face, motion blur"
+ },
+ {
+  "name": "L01_23_s42",
+  "seed": 42,
+  "frames": 201,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Hi everyone, I'm Manish, and today we're talking about staying safe on a construction site.\""
+ },
+ {
+  "name": "L02_23_s42",
+  "seed": 42,
+  "frames": 177,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Most site injuries are preventable, and it starts with a few simple habits.\""
+ },
+ {
+  "name": "L03_23_s42",
+  "seed": 42,
+  "frames": 177,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"First, always wear your hard hat, safety boots and a high visibility vest.\""
+ },
+ {
+  "name": "L04_23_s42",
+  "seed": 42,
+  "frames": 169,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Add safety glasses and gloves whenever you cut, grind or handle materials.\""
+ },
+ {
+  "name": "L05_23_s42",
+  "seed": 42,
+  "frames": 161,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Falls are the leading cause of serious injuries on construction sites.\""
+ },
+ {
+  "name": "L06_23_s42",
+  "seed": 42,
+  "frames": 177,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Above six feet, use guardrails or a harness that is properly tied off.\""
+ },
+ {
+  "name": "L07_23_s42",
+  "seed": 42,
+  "frames": 169,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Inspect every ladder before you climb, and keep three points of contact.\""
+ },
+ {
+  "name": "L08_23_s42",
+  "seed": 42,
+  "frames": 193,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Never use a scaffold that hasn't been checked and tagged by a competent person.\""
+ },
+ {
+  "name": "L09_23_s42",
+  "seed": 42,
+  "frames": 177,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Check power tools and cords for damage, and never remove a safety guard.\""
+ },
+ {
+  "name": "L10_23_s42",
+  "seed": 42,
+  "frames": 177,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Stay well clear of overhead power lines and moving equipment at all times.\""
+ },
+ {
+  "name": "L11_23_s42",
+  "seed": 42,
+  "frames": 161,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Keep walkways clear, because trips and slips can happen in seconds.\""
+ },
+ {
+  "name": "L12_23_s42",
+  "seed": 42,
+  "frames": 193,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"If you see a hazard, stop, report it, and make sure it gets fixed.\""
+ },
+ {
+  "name": "L13_23_s42",
+  "seed": 42,
+  "frames": 169,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Safety is everyone's job, so look out for yourself and your team.\""
+ },
+ {
+  "name": "L14_23_s42",
+  "seed": 42,
+  "frames": 169,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Thanks for watching, and let's make sure everyone goes home safe today.\""
+ }
+]
