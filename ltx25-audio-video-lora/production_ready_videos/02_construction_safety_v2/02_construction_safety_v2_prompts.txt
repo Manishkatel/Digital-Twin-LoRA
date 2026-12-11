@@ -1,0 +1,70 @@
+02_construction_safety_v2
+=========================
+
+Construction safety talk v2: as v1 with natural pauses between lines.
+
+Edited with compose.py with pause clips between lines from the clips below.
+Edit plan: script/timeline_v2.json
+
+Every generated clip used in this video (in play order), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  01_L01_v2_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles warmly and gives a small wave with one hand, then says "Hi everyone, I'm Manish, and today we're talking about staying safe on a construction site." Manish nods while talking.
+
+02  02_L02_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish nods with a friendly expression and says "Most site injuries are preventable, and it starts with a few simple habits." with open-palm hand gestures.
+
+03  03_P1_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, smiles slightly and gives a small nod. No speech, quiet room.
+
+04  04_L03_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish leans in slightly and says "First, always wear your hard hat, safety boots and a high visibility vest." with hand gestures, counting the items with his hands.
+
+05  05_L04_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish says "Add safety glasses and gloves whenever you cut, grind or handle materials." with hand gestures, then gives a small nod.
+
+06  06_P2_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, glances down briefly and looks back at the camera. No speech, quiet room.
+
+07  07_L05_v2_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish's expression turns serious and he says "Falls are the leading cause of serious injuries on construction sites." shaking his head slightly.
+
+08  08_L06_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish raises one hand to shoulder height and says "Above six feet, use guardrails or a harness that is properly tied off." with hand gestures, tilting his head slightly.
+
+09  09_P3_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, takes a breath and adjusts his posture slightly. No speech, quiet room.
+
+10  10_L07_v2_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish says "Inspect every ladder before you climb, and keep three points of contact." with hand gestures, holding up three fingers near the end.
+
+11  11_L08_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish shakes his head firmly and says "Never use a scaffold that hasn't been checked and tagged by a competent person." with a serious expression and hand gestures.
+
+12  12_P4_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small friendly smile and tilts his head. No speech, quiet room.
+
+13  13_L09_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish says "Check power tools and cords for damage, and never remove a safety guard." with hand gestures, then nods.
+
+14  14_L10_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish raises his eyebrows, gestures to the side with one hand and says "Stay well clear of overhead power lines and moving equipment at all times." with a serious expression.
+
+15  15_P5_v2_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, nods once and blinks. No speech, quiet room.
+
+16  16_L11_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish says "Keep walkways clear, because trips and slips can happen in seconds." with hand gestures and a small smile.
+
+17  17_L12_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish leans toward the camera and says "If you see a hazard, stop, report it, and make sure it gets fixed." with hand gestures, nodding on each step.
+
+18  18_P6_v2_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, smiles and relaxes his shoulders. No speech, quiet room.
+
+19  19_L13_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles, puts a hand on his chest and says "Safety is everyone's job, so look out for yourself and your team." then gestures toward the camera.
+
+20  20_L14_v2_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles warmly and says "Thanks for watching, and let's make sure everyone goes home safe today." then gives a small wave goodbye and nods.
