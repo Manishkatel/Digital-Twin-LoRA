@@ -94,7 +94,8 @@ LipSyncLoRA/
 │   │   ├── experiments/          33 capability tests (LTX 2.5 only)
 │   │   ├── benchmarks/           render-time measurements (LTX 2.5 only)
 │   │   └── settings_sweeps/      how the final settings were picked (LTX 2.5 only)
-│   └── production_ready_videos/  10 finished videos (LTX 2.5 only)
+│   ├── production_ready_videos/  10 finished videos (LTX 2.5 only)
+│   └── anchor_images/            the start / end pictures pinned to clips (LTX 2.5 only)
 │
 └── comparison/                   LTX 2.3 vs LTX 2.5 measurements
 ```
@@ -107,6 +108,7 @@ LipSyncLoRA/
 | `*/images/` | Pictures used in this README | — |
 | `*/results/` | Generated videos; each video has a `.txt` with its prompt and settings | the result tables below |
 | [`ltx25-audio-video-lora/production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | Finished videos with their script, prompts and every clip used | [its README](ltx25-audio-video-lora/production_ready_videos/README.md) |
+| [`ltx25-audio-video-lora/anchor_images/`](ltx25-audio-video-lora/anchor_images) | The 14 anchor pictures pinned to the first / last frame of clips, and what each was used for | [its README](ltx25-audio-video-lora/anchor_images/README.md) |
 | [`comparison/`](comparison) | Settings records, contact sheets and scores comparing LTX 2.3 and LTX 2.5 | [its README](comparison/README.md) |
 
 ---
@@ -325,6 +327,7 @@ and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
 | [`comfyui/`](ltx25-audio-video-lora/comfyui) | 4 workflows, each as a ready-to-open UI `.json`, an API `.json` and a `.txt` explaining it |
 | [`dataset/character_lora_dataset/`](ltx25-audio-video-lora/dataset/character_lora_dataset) | Training dataset: 19 clips + captions |
 | [`training/`](ltx25-audio-video-lora/training) | ai-toolkit config and the training log (loss every 250 steps) |
+| [`anchor_images/`](ltx25-audio-video-lora/anchor_images) | The 14 anchor pictures pinned to clips, with what each was used for |
 | [`images/`](ltx25-audio-video-lora/images) | Loss graph, workflow screenshots, video thumbnails |
 | [`results/experiments/`](ltx25-audio-video-lora/results/experiments) | 33 experiments: what the LoRA can and cannot do |
 | [`results/benchmarks/`](ltx25-audio-video-lora/results/benchmarks) | Render time by resolution, frame rate and steps |
@@ -394,6 +397,30 @@ Open the plain `.json` (UI format) in ComfyUI to get exactly the layout shown.
 **Final recipe:** LoRA 1.0 · 1280 × 704 · 30 fps · 8 steps · CFG 1 / 1 · the same anchor at both ends (strength 1.0) ·
 3 takes per line (seeds 42 and 7 with euler_ancestral, 123 with euler), best take picked by speech-to-text word
 errors and sharpness / mouth-motion scores.
+
+### Anchor images
+
+An anchor image is a still picture pinned to the **first and last frame** of a clip, so every clip starts and ends on the
+same pose and separate clips join with no visible cut. These are the pictures used. Full table with every use and the
+original file names: [anchor images README](ltx25-audio-video-lora/anchor_images/README.md).
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| <img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v1.png" width="160"><br><sub>safety talk v1</sub> | <img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v2.png" width="160"><br><sub>safety talk v2</sub> | <img src="ltx25-audio-video-lora/anchor_images/narrator_quiz_and_explainer.png" width="160"><br><sub>quiz, LoRA explainer, benchmarks</sub> | <img src="ltx25-audio-video-lora/anchor_images/webcam_room_experiments.png" width="160"><br><sub>experiments 1–8, 11</sub> |
+| <img src="ltx25-audio-video-lora/anchor_images/podcast_host.png" width="110"><br><sub>podcast / reacts host</sub> | <img src="ltx25-audio-video-lora/anchor_images/podcast_site_guest.png" width="110"><br><sub>podcast site guest</sub> | <img src="ltx25-audio-video-lora/anchor_images/news_desk_anchor.png" width="160"><br><sub>news anchor</sub> | <img src="ltx25-audio-video-lora/anchor_images/news_field_reporter.png" width="160"><br><sub>news field reporter</sub> |
+| <img src="ltx25-audio-video-lora/anchor_images/flf_test_real_frame.png" width="160"><br><sub>LTX 2.3 vs 2.5 test (A)</sub> | <img src="ltx25-audio-video-lora/anchor_images/flf_test_ltx23_generated_frame.png" width="160"><br><sub>LTX 2.3 vs 2.5 test (B)</sub> | <img src="ltx25-audio-video-lora/anchor_images/webcam_room_guide_strength_test.png" width="160"><br><sub>guide strength sweep</sub> | <img src="ltx25-audio-video-lora/anchor_images/cartoon_avatar_square.png" width="110"><br><sub>website avatar loops</sub> |
+
+| Anchor | Used for |
+|---|---|
+| `narrator_construction_safety_v1` | Video 01 |
+| `narrator_construction_safety_v2` | Video 02, sweep h1 |
+| `narrator_quiz_and_explainer` | Videos 03 and 04, all benchmarks, sweeps h1 and k1, the anchored talking-head workflow |
+| `webcam_room_experiments` | Experiments 01–08 and 11, the image-to-video workflow |
+| `webcam_room_guide_strength_test` | Sweep g1 |
+| `podcast_host`, `podcast_site_guest` | Videos 05 and 06 (host), video 05 (site guest) |
+| `news_desk_anchor`, `news_field_reporter` | Video 07 |
+| `flf_test_real_frame`, `flf_test_ltx23_generated_frame` | The LTX 2.3 vs 2.5 first + last frame test, sweep i1 |
+| `cartoon_avatar_square`, `cartoon_avatar_wide`, `cartoon_avatar_blue_background` | Experiment 32 (website avatar loops) |
 
 ### Results: 33 experiments
 
