@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "11_framing__portrait_call_s7",
+ "seed": 7,
+ "frames": 153,
+ "width": 576,
+ "height": 1024,
+ "prompt": "Vertical front-camera phone video call. Manish holds his phone at arm's length, his face and shoulders in view, plain cream wall, white T-shirt, soft indoor light. Manish talks to the camera like on a phone video call. He says \"This is how I look from a different camera angle.\"",
+ "seconds": 33.3,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\11_framing__portrait_call_s7_00001_.mp4"
+}
