@@ -19,6 +19,7 @@ Manish sits in the middle of the webcam frame, facing the camera, head and shoul
 | `results/benchmarks/` | Render time by resolution, frame rate and steps on an RTX 4090 |
 | `results/settings_sweeps/` | The sweeps that chose the final settings (records and contact sheets) |
 | `production_ready_videos/` | 10 finished videos, each with its script, prompts and the clips it was cut from |
+| [`anchor_images/`](anchor_images) | The 14 anchor pictures pinned to the first / last frame of clips, renamed, with what each was used for |
 
 ## Training
 
