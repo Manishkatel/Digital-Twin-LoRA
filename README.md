@@ -45,9 +45,9 @@ LTX 2.5 was chosen for the finished videos.
 
 - [How to use these LoRAs](#how-to-use-these-loras)
 - [Repository guide](#repository-guide)
-- [1. Wan 2.1 lip-sync LoRA](#1-wan-21-lip-sync-lora)
+- [1. LTX 2.5 personal LoRA](#1-ltx-25-personal-lora)
 - [2. LTX 2.3 lip-sync LoRA](#2-ltx-23-lip-sync-lora)
-- [3. LTX 2.5 personal LoRA](#3-ltx-25-personal-lora)
+- [3. Wan 2.1 lip-sync LoRA](#3-wan-21-lip-sync-lora)
 - [Comparison and evaluation](#comparison-and-evaluation)
 - [Notes](#notes)
 
@@ -72,9 +72,7 @@ Every LoRA folder follows the same layout, so once you know one you know them al
 LipSyncLoRA/
 ├── README.md                     # you are here
 │
-├── wan21-video-lora/             # 1. Wan 2.1 LoRA (video only)
-├── ltx23-audio-video-lora/       # 2. LTX 2.3 LoRA (video + voice)
-├── ltx25-audio-video-lora/       # 3. LTX 2.5 LoRA (video + voice)
+├── ltx25-audio-video-lora/       # 1. LTX 2.5 LoRA (video + voice, main result)
 │   ├── comfyui/                  ComfyUI workflows (+ a .txt explaining each one)
 │   ├── dataset/                  the training clips and their captions
 │   ├── images/                   training screenshots, loss graph, workflow screenshots
@@ -85,6 +83,8 @@ LipSyncLoRA/
 │   │   └── settings_sweeps/      how the final settings were picked (LTX 2.5 only)
 │   ├── production_ready_videos/  10 finished videos (LTX 2.5 only)
 │   └── anchor_images/            the start / end pictures pinned to clips (LTX 2.5 only)
+├── ltx23-audio-video-lora/       # 2. LTX 2.3 LoRA (video + voice)
+├── wan21-video-lora/             # 3. Wan 2.1 LoRA (video only)
 │
 └── comparison/                   LTX 2.3 vs LTX 2.5 measurements
 ```
