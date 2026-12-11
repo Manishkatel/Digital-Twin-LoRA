@@ -60,3 +60,17 @@ LTX 2.5 was chosen for the finished videos.
 - [3. LTX 2.5 personal LoRA](#3-ltx-25-personal-lora)
 - [Comparison and evaluation](#comparison-and-evaluation)
 - [Notes](#notes)
+
+## How to use these LoRAs
+
+Everything runs in [ComfyUI](https://github.com/comfyanonymous/ComfyUI) with **core nodes only** (no custom nodes to install).
+
+1. **Install ComfyUI.** Everything here was tested on ComfyUI 0.42.5 with an NVIDIA RTX 4090 (24 GB).
+2. **Download the base model files** listed in the LoRA's section below and put them in ComfyUI's `models/` folders.
+3. **Put the LoRA file** in `models/loras/`. The LoRA weights are not in this repository (GitHub allows at most 100 MB per file).
+4. **Open the workflow**: drag the LoRA's `.json` file from its `comfyui/` folder into the ComfyUI window.
+5. **Write the line** Manish should say, in the form `Manish says "<your words>"`, and press **Run**.
+
+> [!TIP]
+> Every LoRA was trained on captions written as `Manish says "<spoken line>"`. Keeping that exact form in your prompt
+> gives the best likeness and lip sync.
