@@ -203,3 +203,57 @@ Click a preview to open the video.
 
 **What we learned:** a 1.3B video-only model can learn his face, but it cannot make his voice. That led to trying a
 model that makes video and audio together: LTX.
+
+---
+
+## 2. LTX 2.3 lip-sync LoRA
+
+> **Video + voice.** The model makes the video and Manish's speech together, in one pass.
+
+### Overview
+
+| | |
+|---|---|
+| **Base model** | LTX-Video 2.3 22B dev |
+| **Output** | Video with his voice, 864 × 480, 81 frames, 16 fps (MP4 with audio) |
+| **LoRA file** | `lip_sync_lora.safetensors` (643 MB, not in the repo) |
+| **Folder** | [`ltx23-audio-video-lora/`](ltx23-audio-video-lora) |
+
+### What is in the folder
+
+| Path | What it is |
+|---|---|
+| [`comfyui/ltx23_lipsync_lora.json`](ltx23-audio-video-lora/comfyui/ltx23_lipsync_lora.json) | ComfyUI workflow (text → video + audio) |
+| [`training/lip_sync_lora.yaml`](ltx23-audio-video-lora/training/lip_sync_lora.yaml) | ai-toolkit training config |
+| [`training/samples.zip`](ltx23-audio-video-lora/training/samples.zip) | Sample videos made every 250 steps during training |
+| [`dataset/character_lora_dataset.zip`](ltx23-audio-video-lora/dataset/character_lora_dataset.zip) | Training dataset: 19 clips + captions |
+| [`images/`](ltx23-audio-video-lora/images) | Training screenshot and workflow picture |
+| [`results/`](ltx23-audio-video-lora/results) | 6 generated videos (`.mp4` with audio) with `.gif` previews |
+
+### Dataset
+
+19 short clips (`video_N.mp4`) of Manish talking to the camera, each with a caption file:
+
+```
+Manish says "Hello guys, I am Manish Katel"
+Manish says "I made coffee for myself"
+Manish says "I went to the walk and came back to my work again."
+```
+
+### Training
+
+Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) v0.13.43 on one **NVIDIA A100-SXM4-80GB**.
+
+| Setting | Value |
+|---|---|
+| Network | LoRA, rank 32 / alpha 32 |
+| Steps | 3,000 (batch size 1) |
+| Learning rate | 1e-4, AdamW 8-bit |
+| Frames | 81 frames at 16 fps |
+| Audio | trained together with the video (`do_audio: true`) |
+| Samples during training | 853 × 480 |
+
+Sample prompts used during training: `Manish says "I am doing my assignment today."`,
+`Manish says "I am tired right now."` and `Manish says "Training LoRA is hard."`
+
+![LTX 2.3 training run](ltx23-audio-video-lora/images/training_screenshot.png)
