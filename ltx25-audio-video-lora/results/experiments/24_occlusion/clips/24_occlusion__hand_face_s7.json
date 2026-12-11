@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "24_occlusion__hand_face_s7",
+ "seed": 7,
+ "frames": 129,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. Manish covers his face with both hands, peeks through his fingers, then lowers his hands, wearing a plain white T-shirt, sitting in a bright room, framed from the chest up, and talks to the camera. He says \"Don't look at me, I'm embarrassed.\"",
+ "seconds": 30.5,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\24_occlusion__hand_face_s7_00001_.mp4"
+}
