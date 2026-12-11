@@ -341,13 +341,13 @@ Click a preview to open the video **with sound** (the GIF previews are silent).
 | 6 | "Thank you so much for watching, see you next time." | [![result 6](ltx23-audio-video-lora/results/result_6.gif)](ltx23-audio-video-lora/results/result_6.mp4) |
 
 **What we learned:** the voice and the words came out right, but each clip took minutes, skin looked over-sharpened,
-and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
+and clips could not be joined smoothly into a longer video. LTX 2.5 fixed all three, which is why it replaced LTX 2.3.
 
 ---
 
 ## 3. Wan 2.1 lip-sync LoRA
 
-This LoRA makes video only: a silent video of Manish mouthing the line. It was the first LoRA of the project.
+This LoRA makes video only: a silent video of Manish mouthing the line. It was the first LoRA of the project, where the work began.
 
 ### Overview
 
@@ -435,8 +435,8 @@ Click a preview to open the video.
 | 5 | `Manish says "Video model takes lots of resources."` | 1.3 / 5.0 | [![result 5](wan21-video-lora/results/result_5.gif)](wan21-video-lora/results/result_5.mp4) |
 | 6 | `Manish says "I got lots of classes today"` | 1.3 / 4.5 | [![result 6](wan21-video-lora/results/result_6.gif)](wan21-video-lora/results/result_6.mp4) |
 
-**What we learned:** a 1.3B video-only model can learn his face, but it cannot make his voice. That led to trying a
-model that makes video and audio together: LTX.
+**What we learned:** a 1.3B video-only model can learn his face, but it cannot make his voice. This is why the
+project moved on to LTX, which makes video and audio together.
 
 ---
 
