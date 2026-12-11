@@ -1,6 +1,6 @@
 <div align="center">
 
-# Manish Lip-Sync LoRAs
+# Manish Digital-Twin-LoRAs
 
 **Three character LoRAs that turn a line of text into a video of Manish saying it.**
 
