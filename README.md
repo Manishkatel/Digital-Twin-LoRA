@@ -257,3 +257,48 @@ Sample prompts used during training: `Manish says "I am doing my assignment toda
 `Manish says "I am tired right now."` and `Manish says "Training LoRA is hard."`
 
 ![LTX 2.3 training run](ltx23-audio-video-lora/images/training_screenshot.png)
+
+### ComfyUI workflow
+
+![LTX 2.3 ComfyUI workflow](ltx23-audio-video-lora/images/comfyui_workflow.png)
+
+In the **SPOKEN LINE** box type only the words (no quotes); the workflow turns them into `Manish says "<your words>"`.
+About 2 minutes per clip on an RTX 4090.
+
+| Node | Setting |
+|---|---|
+| Diffusion model | `ltx-2.3-22b-dev.safetensors`, loaded as fp8_e4m3fn |
+| LoRA | `lip_sync_lora.safetensors`, strength 1.0 |
+| Text encoder | Gemma 3 12B |
+| VAE | LTX 2.3 video VAE, LTX audio VAE |
+| Size | 864 × 480, 81 frames, 16 fps |
+| Sampler | Euler, 30 steps, LTXVScheduler, CFG 4 |
+
+<details>
+<summary><b>Model files to download</b></summary>
+
+```
+models/diffusion_models/ltx-2.3-22b-dev.safetensors
+models/checkpoints/ltx-2.3-22b-dev.safetensors        (same file, used by the audio VAE / text encoder loaders)
+models/loras/lip_sync_lora.safetensors
+models/text_encoders/gemma_3_12B_it_bf16.safetensors
+models/vae/ltx-2.3_video_vae_bf16.safetensors
+```
+
+</details>
+
+### Results
+
+Click a preview to open the video **with sound** (the GIF previews are silent).
+
+| # | Spoken line | Preview |
+|---|---|---|
+| 1 | "I got lots of classes today, so I will see you all in the evening." | [![result 1](ltx23-audio-video-lora/results/result_1.gif)](ltx23-audio-video-lora/results/result_1.mp4) |
+| 2 | "I am tired right now." | [![result 2](ltx23-audio-video-lora/results/result_2.gif)](ltx23-audio-video-lora/results/result_2.mp4) |
+| 3 | "Welcome to my LinkedIn guys." | [![result 3](ltx23-audio-video-lora/results/result_3.gif)](ltx23-audio-video-lora/results/result_3.mp4) |
+| 4 | "Hello guys, I am Manish Katel" | [![result 4](ltx23-audio-video-lora/results/result_4.gif)](ltx23-audio-video-lora/results/result_4.mp4) |
+| 5 | "Today I am going to show you my new project." | [![result 5](ltx23-audio-video-lora/results/result_5.gif)](ltx23-audio-video-lora/results/result_5.mp4) |
+| 6 | "Thank you so much for watching, see you next time." | [![result 6](ltx23-audio-video-lora/results/result_6.gif)](ltx23-audio-video-lora/results/result_6.mp4) |
+
+**What we learned:** the voice and the words came out right, but each clip took minutes, skin looked over-sharpened,
+and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
