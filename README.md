@@ -353,3 +353,44 @@ Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
 
 The overall loss falls from about 1.0 to about 0.4 and the audio loss from about 0.7 to about 0.15 over the 10,000
 steps, so the voice was still improving near the end.
+
+### ComfyUI workflows
+
+All four use LTX 2.5 distilled (int8), the Gemma 4 12B text encoder, 8-step distilled sigmas and CFG 1 / 1.
+Open the plain `.json` (UI format) in ComfyUI to get exactly the layout shown.
+
+| Workflow | Used for |
+|---|---|
+| [`ltx25_anchored_talking_head`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json) | **Main one.** The same anchor image on the first AND last frame, so separate clips join with no visible cut. All narrators in the finished videos. |
+| [`ltx25_text_to_video`](ltx25-audio-video-lora/comfyui/ltx25_text_to_video.json) | Plain text-to-video with speech: most experiments, vlog and story clips |
+| [`ltx25_image_to_video`](ltx25-audio-video-lora/comfyui/ltx25_image_to_video.json) | First frame pinned to an image |
+| [`ltx25_lipsync_to_audio`](ltx25-audio-video-lora/comfyui/ltx25_lipsync_to_audio.json) | Lip sync to a given audio file: the audio is kept, only the picture is made |
+
+**Anchored talking head**
+
+![Anchored talking-head workflow](ltx25-audio-video-lora/images/ltx25_anchored_talking_head.png)
+
+<details>
+<summary><b>Text to video</b></summary>
+
+![Text-to-video workflow](ltx25-audio-video-lora/images/ltx25_text_to_video.png)
+
+</details>
+
+<details>
+<summary><b>Image to video</b></summary>
+
+![Image-to-video workflow](ltx25-audio-video-lora/images/ltx25_image_to_video.png)
+
+</details>
+
+<details>
+<summary><b>Lip sync to a given audio</b></summary>
+
+![Lip-sync-to-audio workflow](ltx25-audio-video-lora/images/ltx25_lipsync_to_audio.png)
+
+</details>
+
+**Final recipe:** LoRA 1.0 · 1280 × 704 · 30 fps · 8 steps · CFG 1 / 1 · the same anchor at both ends (strength 1.0) ·
+3 takes per line (seeds 42 and 7 with euler_ancestral, 123 with euler), best take picked by speech-to-text word
+errors and sharpness / mouth-motion scores.
