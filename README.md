@@ -36,3 +36,17 @@ The project was done in three steps, each one building on what the last one taug
 
 At the end, the [comparison](#comparison-and-evaluation) shows how the models were measured against each other and why
 LTX 2.5 was chosen for the finished videos.
+
+## The three LoRAs at a glance
+
+| | [1. Wan 2.1](#1-wan-21-lip-sync-lora) | [2. LTX 2.3](#2-ltx-23-lip-sync-lora) | [3. LTX 2.5](#3-ltx-25-personal-lora) |
+|---|---|---|---|
+| **Base model** | Wan 2.1 T2V 1.3B | LTX-Video 2.3 22B dev | LTX-Video 2.5 22B (trained on dev, run on distilled) |
+| **Output** | Video only (silent) | Video **+ voice** | Video **+ voice** |
+| **LoRA rank** | 16 | 32 | 32 |
+| **Training steps** | 3,000 | 3,000 | 10,000 |
+| **Dataset** | 13 clips | 19 clips | 19 clips |
+| **Sampling** | 30 steps, CFG 4.5 | 30 steps, CFG 4 | 8 steps, CFG 1 / 1 |
+| **Typical output** | 832 × 480, 33 frames, 16 fps | 864 × 480, 81 frames, 16 fps | 1280 × 704, 30 fps, up to 20 s |
+| **What came out of it** | 6 sample clips | 6 sample clips | 33 experiments, 10 finished videos |
+| **Folder** | [`wan21-video-lora/`](wan21-video-lora) | [`ltx23-audio-video-lora/`](ltx23-audio-video-lora) | [`ltx25-audio-video-lora/`](ltx25-audio-video-lora) |
