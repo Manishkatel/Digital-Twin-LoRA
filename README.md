@@ -50,3 +50,13 @@ LTX 2.5 was chosen for the finished videos.
 | **Typical output** | 832 × 480, 33 frames, 16 fps | 864 × 480, 81 frames, 16 fps | 1280 × 704, 30 fps, up to 20 s |
 | **What came out of it** | 6 sample clips | 6 sample clips | 33 experiments, 10 finished videos |
 | **Folder** | [`wan21-video-lora/`](wan21-video-lora) | [`ltx23-audio-video-lora/`](ltx23-audio-video-lora) | [`ltx25-audio-video-lora/`](ltx25-audio-video-lora) |
+
+## Contents
+
+- [How to use these LoRAs](#how-to-use-these-loras)
+- [Repository guide](#repository-guide)
+- [1. Wan 2.1 lip-sync LoRA](#1-wan-21-lip-sync-lora)
+- [2. LTX 2.3 lip-sync LoRA](#2-ltx-23-lip-sync-lora)
+- [3. LTX 2.5 personal LoRA](#3-ltx-25-personal-lora)
+- [Comparison and evaluation](#comparison-and-evaluation)
+- [Notes](#notes)
