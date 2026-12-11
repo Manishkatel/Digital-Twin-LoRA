@@ -1,11 +1,11 @@
-# "Safety Walk" — a construction site vlog (about 1:45)
+# "Safety Walk": a construction site vlog (about 1:45)
 
 **Concept:** You film yourself selfie-style on a phone (front camera, arm's length) as you walk around an active construction site on a sunny morning. You wear a yellow hard hat, an orange hi-vis vest over a dark T-shirt, and safety glasses pushed up on the hard hat. It's casual and friendly, like a real vlogger giving a tour, and each stop teaches one safety habit.
 
 **How it looks:**
 - **Vlog shots (you, LoRA):** walk-and-talk, camera moving backward in front of you, the site passing behind you. Handheld, slightly bouncy, natural daylight and site sounds.
 - **"Look at this" cutaways (no LoRA, about 3 s each):** when you point at something, cut to a quick phone-style shot of it, like a real vlogger flipping the camera.
-- **Edit:** vlog-style captions, a small "📍 stop" label for each stop, quick jump cuts, a light music bed under the voice.
+- **Edit:** vlog-style captions, a small "stop" label with a location pin for each stop, quick jump cuts, a light music bed under the voice.
 
 ---
 
