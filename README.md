@@ -394,3 +394,18 @@ Open the plain `.json` (UI format) in ComfyUI to get exactly the layout shown.
 **Final recipe:** LoRA 1.0 · 1280 × 704 · 30 fps · 8 steps · CFG 1 / 1 · the same anchor at both ends (strength 1.0) ·
 3 takes per line (seeds 42 and 7 with euler_ancestral, 123 with euler), best take picked by speech-to-text word
 errors and sharpness / mouth-motion scores.
+
+### Results: 33 experiments
+
+Every experiment is a folder with a showcase video and every take, each with its exact prompt and settings.
+Every spoken line was checked with Whisper speech-to-text. Full list: [experiments README](ltx25-audio-video-lora/results/experiments/README.md).
+
+| ✅ Works well | ⚠️ Works with care | ❌ Does not work |
+|---|---|---|
+| Head movement, hand gestures, 12 facial expressions | Lighting changes (drop "webcam / cream wall" from the prompt) | Other people in the shot take his face |
+| Whisper / loud voice, slow / fast speech, emotions in the voice | Cartoon versions (needs a balanced LoRA strength and a detailed style prompt) | Art styles (anime, oil, clay) at full LoRA strength turn back into real video |
+| English and Spanish exact, Hindi close, Nepali close | Dancing blurs the face | Child and old-age versions |
+| Backgrounds, clothing, framing, weather, time of day | True side profile becomes a 3/4 view | |
+| Props, eating, drinking, guitar, walking, two of him in one frame | Shop-window reflection adds a second person | |
+| Singing, long takes up to 20 s, close-ups, his name written on signs | | |
+| Lip sync to a given song, looping website avatars | | |
