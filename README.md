@@ -74,3 +74,37 @@ Everything runs in [ComfyUI](https://github.com/comfyanonymous/ComfyUI) with **c
 > [!TIP]
 > Every LoRA was trained on captions written as `Manish says "<spoken line>"`. Keeping that exact form in your prompt
 > gives the best likeness and lip sync.
+
+## Repository guide
+
+Every LoRA folder follows the same layout, so once you know one you know them all.
+
+```
+LipSyncLoRA/
+├── README.md                     ← you are here
+│
+├── wan21-video-lora/             ← 1. Wan 2.1 LoRA (video only)
+├── ltx23-audio-video-lora/       ← 2. LTX 2.3 LoRA (video + voice)
+├── ltx25-audio-video-lora/       ← 3. LTX 2.5 LoRA (video + voice)
+│   ├── comfyui/                  ComfyUI workflows (+ a .txt explaining each one)
+│   ├── dataset/                  the training clips and their captions
+│   ├── images/                   training screenshots, loss graph, workflow screenshots
+│   ├── training/                 ai-toolkit training config (+ log / samples)
+│   ├── results/                  videos made with the LoRA
+│   │   ├── experiments/          33 capability tests (LTX 2.5 only)
+│   │   ├── benchmarks/           render-time measurements (LTX 2.5 only)
+│   │   └── settings_sweeps/      how the final settings were picked (LTX 2.5 only)
+│   └── production_ready_videos/  10 finished videos (LTX 2.5 only)
+│
+└── comparison/                   LTX 2.3 vs LTX 2.5 measurements
+```
+
+| Folder | What you will find | Start with |
+|---|---|---|
+| `*/comfyui/` | The ComfyUI workflow(s) for that LoRA | drag the `.json` into ComfyUI |
+| `*/dataset/` | The talking clips the LoRA learned from, each with a caption `.txt` | the caption examples in this README |
+| `*/training/` | The exact ai-toolkit config used to train | `*.yaml` / `*.json` |
+| `*/images/` | Pictures used in this README | — |
+| `*/results/` | Generated videos; each video has a `.txt` with its prompt and settings | the result tables below |
+| [`ltx25-audio-video-lora/production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | Finished videos with their script, prompts and every clip used | [its README](ltx25-audio-video-lora/production_ready_videos/README.md) |
+| [`comparison/`](comparison) | Settings records, contact sheets and scores comparing LTX 2.3 and LTX 2.5 | [its README](comparison/README.md) |
