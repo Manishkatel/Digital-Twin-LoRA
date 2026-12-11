@@ -4,7 +4,6 @@
 "Hard Hat Talk Reacts": host reacts to AI-made safety "fail" scenes (scenes made with no LoRA).
 
 Edited with react.py from the clips below.
-Edit plan: script/plan_v7.json
 
 Every generated clip used in this video (in the order the edit plan first names them), with its full prompt
 (settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
