@@ -1,0 +1,21 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "4_speaking__story_s42",
+ "seed": 42,
+ "frames": 177,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Webcam video. Manish sits at home in front of a plain cream wall, facing the camera, framed from the chest up. He wears a plain white T-shirt. Soft natural indoor light. Manish tells a story, leaning in, engaged. He says \"So there I was, late at night, and the power went out.\"",
+ "image": "ANCHOR_web.png",
+ "seconds": 54.2,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\4_speaking__story_s42_00001_.mp4"
+}
