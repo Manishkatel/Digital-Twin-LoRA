@@ -4,7 +4,6 @@
 "Safety Walk" vlog: walk-and-talk selfie clips with cutaways.
 
 Edited with vlog.py from the clips below.
-Edit plan: script/plan_v9.json
 
 Every generated clip used in this video (in the order the edit plan first names them), with its full prompt
 (settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
