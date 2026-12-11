@@ -1,0 +1,103 @@
+05_hard_hat_talk_podcast
+========================
+
+"Hard Hat Talk" podcast: two Manish characters (host and site guy) on a split-screen video call.
+
+Edited with podcast.py from the clips below.
+Edit plan: script/plan_v5.json
+
+Every generated clip used in this video (in the order the edit plan first names them), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  R_host2_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, nods along slowly while listening, mouth closed. No speech, quiet room.
+
+02  R_host2_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, nods along slowly while listening, mouth closed. No speech, quiet room.
+
+03  R_host3_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, makes a guilty face and looks away for a moment, mouth closed. No speech, quiet room.
+
+04  R_site3_s42.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, crosses his arms and nods slowly, mouth closed. No speech, quiet room.
+
+05  R_site1_s7.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, gives a slow deadpan blink, mouth closed. No speech, quiet room.
+
+06  R_site3_s7.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, crosses his arms and nods slowly, mouth closed. No speech, quiet room.
+
+07  L01_s123.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish smiles, leans toward the microphone and waves. He says "Welcome back to Hard Hat Talk. Today I've got a real safety guy on the call."
+
+08  R_site4_s42.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, gives a small closed-mouth smirk, mouth closed. No speech, quiet room.
+
+09  L02_s42.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish gives a deadpan look and a small smirk. He says "Hey. I see you're still not wearing a helmet at your desk."
+
+10  R_host4_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, rolls his eyes playfully, mouth closed. No speech, quiet room.
+
+11  L03_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish laughs and lifts one hand casually. He says "It's a podcast, man. The most dangerous thing here is my coffee."
+
+12  R_site1_s42.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, gives a slow deadpan blink, mouth closed. No speech, quiet room.
+
+13  R_site4_s7.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, gives a small closed-mouth smirk, mouth closed. No speech, quiet room.
+
+14  L04c_s123.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish keeps his hands down and still at first, smiling. Only at the very end of the sentence he raises one hand and runs it through his hair, grinning. He says "Okay, first question. Do I really need the hard hat? It ruins my hair."
+
+15  L05_s123.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish taps his hard hat twice with one finger, serious. He says "Your hair won't matter much if a wrench falls from the third floor."
+
+16  R_host3_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, makes a guilty face and looks away for a moment, mouth closed. No speech, quiet room.
+
+17  L06_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish holds one hand up at shoulder height and shrugs. He says "But I'm only going up like six feet. That's basically a big step."
+
+18  R_site2_s42.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, puts his hand on his forehead in a face-palm, mouth closed. No speech, quiet room.
+
+19  L07_s42.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish holds up one finger and nods firmly. He says "Six feet is exactly where the rule starts. Clip in. Every time."
+
+20  L08_s123.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish wobbles one hand side to side and smiles hopefully. He says "My ladder is a little wobbly. That's fine, right?"
+
+21  R_site2_s7.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish listens silently, puts his hand on his forehead in a face-palm, mouth closed. No speech, quiet room.
+
+22  L09_s7.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish shakes his head slowly, hands flat. He says "No. A wobbly ladder is how people fall. Fix it or get a new one."
+
+23  L10_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish mimes wrapping tape and raises his eyebrows. He says "What about the extension cord with the tape on it? Tape fixes everything, right?"
+
+24  L11b_s7.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish points at the camera, firm. He says "No. If a cable is damaged, stop using it and get a new one."
+
+25  R_host1_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, gives a silent closed-mouth chuckle, shoulders shaking a little, mouth closed. No speech, quiet room.
+
+26  L12_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish holds up two fingers with a pleading face. He says "Last one. It's a two-minute job. Do I really need to set up barricades?"
+
+27  L13b_s123.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish crosses his arms, serious. He says "Yes. It only takes one second for someone to get hurt."
+
+28  L14_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish slumps back and laughs. He says "So basically everything I do is wrong."
+
+29  L15_s123.mp4
+    Manish sits in a construction site office, facing the camera, head and shoulders in view. He wears a yellow hard hat and an orange hi-vis safety vest over a white T-shirt. Manish gives a small smile and nods. He says "Not everything. You did call the safety guy. That's a start."
+
+30  R_host1_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish listens silently, gives a silent closed-mouth chuckle, shoulders shaking a little, mouth closed. No speech, quiet room.
+
+31  L16b_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish grins and waves goodbye. He says "That's it for Hard Hat Talk. Stay safe out there, and see you next time."

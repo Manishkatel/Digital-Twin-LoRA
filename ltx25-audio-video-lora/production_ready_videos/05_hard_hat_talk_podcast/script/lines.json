@@ -1,0 +1,146 @@
+[
+ {
+  "id": 1,
+  "who": "host",
+  "line": "Welcome back to Hard Hat Talk. Today I've got a real safety guy on the call.",
+  "direction": "Manish smiles, leans toward the microphone and waves",
+  "words": 16,
+  "frames30": 209,
+  "sec": 6.97
+ },
+ {
+  "id": 2,
+  "who": "site",
+  "line": "Hey. I see you're still not wearing a helmet at your desk.",
+  "direction": "Manish gives a deadpan look and a small smirk",
+  "words": 12,
+  "frames30": 161,
+  "sec": 5.37
+ },
+ {
+  "id": 3,
+  "who": "host",
+  "line": "It's a podcast, man. The most dangerous thing here is my coffee.",
+  "direction": "Manish laughs and lifts one hand casually",
+  "words": 12,
+  "frames30": 161,
+  "sec": 5.37
+ },
+ {
+  "id": 4,
+  "who": "host",
+  "line": "Okay, first question. Do I really need the hard hat? It ruins my hair.",
+  "direction": "Manish runs a hand through his hair and grins",
+  "words": 14,
+  "frames30": 185,
+  "sec": 6.17
+ },
+ {
+  "id": 5,
+  "who": "site",
+  "line": "Your hair won't matter much if a wrench falls from the third floor.",
+  "direction": "Manish taps his hard hat twice with one finger, serious",
+  "words": 13,
+  "frames30": 169,
+  "sec": 5.63
+ },
+ {
+  "id": 6,
+  "who": "host",
+  "line": "But I'm only going up like six feet. That's basically a big step.",
+  "direction": "Manish holds one hand up at shoulder height and shrugs",
+  "words": 13,
+  "frames30": 169,
+  "sec": 5.63
+ },
+ {
+  "id": 7,
+  "who": "site",
+  "line": "Six feet is exactly where the rule starts. Clip in. Every time.",
+  "direction": "Manish holds up one finger and nods firmly",
+  "words": 12,
+  "frames30": 161,
+  "sec": 5.37
+ },
+ {
+  "id": 8,
+  "who": "host",
+  "line": "My ladder is a little wobbly. That's fine, right?",
+  "direction": "Manish wobbles one hand side to side and smiles hopefully",
+  "words": 9,
+  "frames30": 121,
+  "sec": 4.03
+ },
+ {
+  "id": 9,
+  "who": "site",
+  "line": "No. A wobbly ladder is how people fall. Fix it or get a new one.",
+  "direction": "Manish shakes his head slowly, hands flat",
+  "words": 15,
+  "frames30": 193,
+  "sec": 6.43
+ },
+ {
+  "id": 10,
+  "who": "host",
+  "line": "What about the extension cord with the tape on it? Tape fixes everything, right?",
+  "direction": "Manish mimes wrapping tape and raises his eyebrows",
+  "words": 14,
+  "frames30": 185,
+  "sec": 6.17
+ },
+ {
+  "id": 11,
+  "who": "site",
+  "line": "No. If a cable is damaged, stop using it and get a new one.",
+  "direction": "Manish points at the camera, firm",
+  "words": 14,
+  "frames30": 185,
+  "sec": 6.17
+ },
+ {
+  "id": 12,
+  "who": "host",
+  "line": "Last one. It's a two-minute job. Do I really need to set up barricades?",
+  "direction": "Manish holds up two fingers with a pleading face",
+  "words": 14,
+  "frames30": 185,
+  "sec": 6.17
+ },
+ {
+  "id": 13,
+  "who": "site",
+  "line": "Yes. It only takes one second for someone to get hurt.",
+  "direction": "Manish crosses his arms, serious",
+  "words": 11,
+  "frames30": 145,
+  "sec": 4.83
+ },
+ {
+  "id": 14,
+  "who": "host",
+  "line": "So basically everything I do is wrong.",
+  "direction": "Manish slumps back and laughs",
+  "words": 7,
+  "frames30": 97,
+  "sec": 3.23
+ },
+ {
+  "id": 15,
+  "who": "site",
+  "line": "Not everything. You did call the safety guy. That's a start.",
+  "direction": "Manish gives a small smile and nods",
+  "words": 11,
+  "frames30": 145,
+  "sec": 4.83
+ },
+ {
+  "id": 16,
+  "who": "host",
+  "line": "That's it for Hard Hat Talk. Stay safe out there, and see you next time.",
+  "direction": "Manish grins and waves goodbye",
+  "words": 15,
+  "frames30": 193,
+  "sec": 6.43
+ }
+]
