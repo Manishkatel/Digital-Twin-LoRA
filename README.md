@@ -102,7 +102,151 @@ LipSyncLoRA/
 
 ---
 
-## 1. Wan 2.1 lip-sync LoRA
+## 1. LTX 2.5 personal LoRA
+
+This LoRA makes video and voice at production quality. It was trained for 10,000 steps and used to make 10 finished videos.
+
+### Overview
+
+| | |
+|---|---|
+| **Base model** | LTX-Video 2.5 22B: trained on the dev model, run on the 8-step distilled model (int8) |
+| **Output** | Video with his voice, 1280x704, 30 fps |
+| **LoRA file** | `personal_lora.safetensors` (10,000 steps, not in the repo) |
+| **Folder** | [`ltx25-audio-video-lora/`](ltx25-audio-video-lora), full details in [its README](ltx25-audio-video-lora/README.md) |
+
+### What is in the folder
+
+| Path | What it is |
+|---|---|
+| [`comfyui/`](ltx25-audio-video-lora/comfyui) | 4 workflows, each as a ready-to-open UI `.json`, an API `.json` and a `.txt` explaining it |
+| [`dataset/character_lora_dataset/`](ltx25-audio-video-lora/dataset/character_lora_dataset) | Training dataset: 19 clips + captions |
+| [`training/`](ltx25-audio-video-lora/training) | ai-toolkit config and the training log (loss every 250 steps) |
+| [`anchor_images/`](ltx25-audio-video-lora/anchor_images) | The 14 anchor pictures pinned to clips, with what each was used for |
+| [`images/`](ltx25-audio-video-lora/images) | Loss graph, workflow screenshots, video thumbnails |
+| [`results/experiments/`](ltx25-audio-video-lora/results/experiments) | 33 experiments: what the LoRA can and cannot do |
+| [`results/benchmarks/`](ltx25-audio-video-lora/results/benchmarks) | Render time by resolution, frame rate and steps |
+| [`results/settings_sweeps/`](ltx25-audio-video-lora/results/settings_sweeps) | The tests that picked the final settings |
+| [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | 10 finished videos with scripts, prompts and every clip |
+
+### Dataset
+
+The same 19 clips as the LTX 2.3 LoRA, unzipped, with captions such as `Manish says "<spoken line>"`.
+
+### Training
+
+Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
+
+| Setting | Value |
+|---|---|
+| Network | LoRA, rank 32 / alpha 32, conv 16 / 16 |
+| Steps | 10,000 (batch size 1), checkpoint every 250 |
+| Learning rate | 1e-4, AdamW 8-bit, weight decay 1e-4 |
+| Quantization | qfloat8 (model and text encoder) |
+| Buckets | 512 / 768 / 1024, 24 fps, 73 to 169 frames |
+| Caption dropout | 0.05 |
+| Audio | trained together with the video (`do_audio: true`) |
+
+![LTX 2.5 training loss](ltx25-audio-video-lora/images/training_loss.png)
+
+The overall loss falls from about 1.0 to about 0.4 and the audio loss from about 0.7 to about 0.15 over the 10,000
+steps, so the voice was still improving near the end.
+
+### ComfyUI workflows
+
+All four use LTX 2.5 distilled (int8), the Gemma 4 12B text encoder, 8-step distilled sigmas and CFG 1 / 1.
+Open the plain `.json` (UI format) in ComfyUI to get exactly the layout shown.
+
+| Workflow | Used for |
+|---|---|
+| [`ltx25_anchored_talking_head`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json) | **Main one.** The same anchor image on the first AND last frame, so separate clips join with no visible cut. All narrators in the finished videos. |
+| [`ltx25_text_to_video`](ltx25-audio-video-lora/comfyui/ltx25_text_to_video.json) | Plain text-to-video with speech: most experiments, vlog and story clips |
+| [`ltx25_image_to_video`](ltx25-audio-video-lora/comfyui/ltx25_image_to_video.json) | First frame pinned to an image |
+| [`ltx25_lipsync_to_audio`](ltx25-audio-video-lora/comfyui/ltx25_lipsync_to_audio.json) | Lip sync to a given audio file: the audio is kept, only the picture is made |
+
+**Anchored talking head**
+
+![Anchored talking-head workflow](ltx25-audio-video-lora/images/ltx25_anchored_talking_head.png)
+
+<details>
+<summary><b>Text to video</b></summary>
+
+![Text-to-video workflow](ltx25-audio-video-lora/images/ltx25_text_to_video.png)
+
+</details>
+
+<details>
+<summary><b>Image to video</b></summary>
+
+![Image-to-video workflow](ltx25-audio-video-lora/images/ltx25_image_to_video.png)
+
+</details>
+
+<details>
+<summary><b>Lip sync to a given audio</b></summary>
+
+![Lip-sync-to-audio workflow](ltx25-audio-video-lora/images/ltx25_lipsync_to_audio.png)
+
+</details>
+
+**Final recipe:** LoRA 1.0, 1280x704, 30 fps, 8 steps, CFG 1 / 1, the same anchor at both ends (strength 1.0),
+3 takes per line (seeds 42 and 7 with euler_ancestral, 123 with euler), best take picked by speech-to-text word
+errors and sharpness / mouth-motion scores.
+
+### Anchor images
+
+An anchor image is a still picture pinned to the **first and last frame** of a clip, so every clip starts and ends on the
+same pose and separate clips join with no visible cut. These are the pictures used. Full table with every use and the
+original file names: [anchor images README](ltx25-audio-video-lora/anchor_images/README.md).
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| <img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v1.png" width="160"><br><sub>safety talk v1</sub> | <img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v2.png" width="160"><br><sub>safety talk v2</sub> | <img src="ltx25-audio-video-lora/anchor_images/narrator_quiz_and_explainer.png" width="160"><br><sub>quiz, LoRA explainer, benchmarks</sub> | <img src="ltx25-audio-video-lora/anchor_images/webcam_room_experiments.png" width="160"><br><sub>experiments 1-8, 11</sub> |
+| <img src="ltx25-audio-video-lora/anchor_images/podcast_host.png" width="110"><br><sub>podcast / reacts host</sub> | <img src="ltx25-audio-video-lora/anchor_images/podcast_site_guest.png" width="110"><br><sub>podcast site guest</sub> | <img src="ltx25-audio-video-lora/anchor_images/news_desk_anchor.png" width="160"><br><sub>news anchor</sub> | <img src="ltx25-audio-video-lora/anchor_images/news_field_reporter.png" width="160"><br><sub>news field reporter</sub> |
+| <img src="ltx25-audio-video-lora/anchor_images/flf_test_real_frame.png" width="160"><br><sub>LTX 2.3 vs 2.5 test (A)</sub> | <img src="ltx25-audio-video-lora/anchor_images/flf_test_ltx23_generated_frame.png" width="160"><br><sub>LTX 2.3 vs 2.5 test (B)</sub> | <img src="ltx25-audio-video-lora/anchor_images/webcam_room_guide_strength_test.png" width="160"><br><sub>guide strength sweep</sub> | <img src="ltx25-audio-video-lora/anchor_images/cartoon_avatar_square.png" width="110"><br><sub>website avatar loops</sub> |
+
+| Anchor | Used for |
+|---|---|
+| `narrator_construction_safety_v1` | Video 01 |
+| `narrator_construction_safety_v2` | Video 02, sweep h1 |
+| `narrator_quiz_and_explainer` | Videos 03 and 04, all benchmarks, sweeps h1 and k1, the anchored talking-head workflow |
+| `webcam_room_experiments` | Experiments 01-08 and 11, the image-to-video workflow |
+| `webcam_room_guide_strength_test` | Sweep g1 |
+| `podcast_host`, `podcast_site_guest` | Videos 05 and 06 (host), video 05 (site guest) |
+| `news_desk_anchor`, `news_field_reporter` | Video 07 |
+| `flf_test_real_frame`, `flf_test_ltx23_generated_frame` | The LTX 2.3 vs 2.5 first + last frame test, sweep i1 |
+| `cartoon_avatar_square`, `cartoon_avatar_wide`, `cartoon_avatar_blue_background` | Experiment 32 (website avatar loops) |
+
+### Results: 33 experiments
+
+Every experiment is a folder with a showcase video and every take, each with its exact prompt and settings.
+Every spoken line was checked with Whisper speech-to-text. Full list: [experiments README](ltx25-audio-video-lora/results/experiments/README.md).
+
+| Works well | Works with care | Does not work |
+|---|---|---|
+| Head movement, hand gestures, 12 facial expressions | Lighting changes (drop "webcam / cream wall" from the prompt) | Other people in the shot take his face |
+| Whisper / loud voice, slow / fast speech, emotions in the voice | Cartoon versions (needs a balanced LoRA strength and a detailed style prompt) | Art styles (anime, oil, clay) at full LoRA strength turn back into real video |
+| English and Spanish exact, Hindi close, Nepali close | Dancing blurs the face | Child and old-age versions |
+| Backgrounds, clothing, framing, weather, time of day | True side profile becomes a 3/4 view | |
+| Props, eating, drinking, guitar, walking, two of him in one frame | Shop-window reflection adds a second person | |
+| Singing, long takes up to 20 s, close-ups, his name written on signs | | |
+| Lip sync to a given song, looping website avatars | | |
+
+### Results: 10 finished videos
+
+Every Manish clip in these videos was made with the LTX 2.5 LoRA. Click a picture to open the video.
+Each folder also has the script, the prompt of every clip and the clips themselves.
+
+| | | |
+|:---:|:---:|:---:|
+| [![](ltx25-audio-video-lora/images/thumbnails/01_construction_safety_v1.jpg)](ltx25-audio-video-lora/production_ready_videos/01_construction_safety_v1/01_construction_safety_v1.mp4)<br>**01. Construction safety talk**<br>narrator over slides | [![](ltx25-audio-video-lora/images/thumbnails/02_construction_safety_v2.jpg)](ltx25-audio-video-lora/production_ready_videos/02_construction_safety_v2/02_construction_safety_v2.mp4)<br>**02. Construction safety v2**<br>with natural pauses | [![](ltx25-audio-video-lora/images/thumbnails/03_safety_quiz.jpg)](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/03_safety_quiz.mp4)<br>**03. Safety quiz**<br>"Spot the Safe Choice" |
+| [![](ltx25-audio-video-lora/images/thumbnails/04_what_is_a_lora.jpg)](ltx25-audio-video-lora/production_ready_videos/04_what_is_a_lora/04_what_is_a_lora.mp4)<br>**04. What is a LoRA?**<br>explainer | [![](ltx25-audio-video-lora/images/thumbnails/05_hard_hat_talk_podcast.jpg)](ltx25-audio-video-lora/production_ready_videos/05_hard_hat_talk_podcast/05_hard_hat_talk_podcast.mp4)<br>**05. Hard Hat Talk podcast**<br>two of him on a call | [![](ltx25-audio-video-lora/images/thumbnails/06_hard_hat_talk_reacts.jpg)](ltx25-audio-video-lora/production_ready_videos/06_hard_hat_talk_reacts/06_hard_hat_talk_reacts.mp4)<br>**06. Hard Hat Talk reacts**<br>reacting to safety fails |
+| [![](ltx25-audio-video-lora/images/thumbnails/07_site_news_tonight.jpg)](ltx25-audio-video-lora/production_ready_videos/07_site_news_tonight/07_site_news_tonight.mp4)<br>**07. Site News Tonight**<br>TV news bulletin | [![](ltx25-audio-video-lora/images/thumbnails/08_safety_walk_vlog.jpg)](ltx25-audio-video-lora/production_ready_videos/08_safety_walk_vlog/08_safety_walk_vlog.mp4)<br>**08. Safety walk vlog**<br>walk-and-talk | [![](ltx25-audio-video-lora/images/thumbnails/09_night_before_inspection.jpg)](ltx25-audio-video-lora/production_ready_videos/09_night_before_inspection/09_night_before_inspection.mp4)<br>**09. Night before inspection**<br>3D cartoon story |
+| [![](ltx25-audio-video-lora/images/thumbnails/10_wheres_my_helmet.jpg)](ltx25-audio-video-lora/production_ready_videos/10_wheres_my_helmet/10_wheres_my_helmet.mp4)<br>**10. Where's my helmet?**<br>kids cartoon, baby voice | | |
+
+---
+
+## 3. Wan 2.1 lip-sync LoRA
 
 This LoRA makes video only: a silent video of Manish mouthing the line. It was the first LoRA of the project.
 
@@ -293,150 +437,6 @@ Click a preview to open the video **with sound** (the GIF previews are silent).
 
 **What we learned:** the voice and the words came out right, but each clip took minutes, skin looked over-sharpened,
 and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
-
----
-
-## 3. LTX 2.5 personal LoRA
-
-This LoRA makes video and voice at production quality. It was trained for 10,000 steps and used to make 10 finished videos.
-
-### Overview
-
-| | |
-|---|---|
-| **Base model** | LTX-Video 2.5 22B: trained on the dev model, run on the 8-step distilled model (int8) |
-| **Output** | Video with his voice, 1280x704, 30 fps |
-| **LoRA file** | `personal_lora.safetensors` (10,000 steps, not in the repo) |
-| **Folder** | [`ltx25-audio-video-lora/`](ltx25-audio-video-lora), full details in [its README](ltx25-audio-video-lora/README.md) |
-
-### What is in the folder
-
-| Path | What it is |
-|---|---|
-| [`comfyui/`](ltx25-audio-video-lora/comfyui) | 4 workflows, each as a ready-to-open UI `.json`, an API `.json` and a `.txt` explaining it |
-| [`dataset/character_lora_dataset/`](ltx25-audio-video-lora/dataset/character_lora_dataset) | Training dataset: 19 clips + captions |
-| [`training/`](ltx25-audio-video-lora/training) | ai-toolkit config and the training log (loss every 250 steps) |
-| [`anchor_images/`](ltx25-audio-video-lora/anchor_images) | The 14 anchor pictures pinned to clips, with what each was used for |
-| [`images/`](ltx25-audio-video-lora/images) | Loss graph, workflow screenshots, video thumbnails |
-| [`results/experiments/`](ltx25-audio-video-lora/results/experiments) | 33 experiments: what the LoRA can and cannot do |
-| [`results/benchmarks/`](ltx25-audio-video-lora/results/benchmarks) | Render time by resolution, frame rate and steps |
-| [`results/settings_sweeps/`](ltx25-audio-video-lora/results/settings_sweeps) | The tests that picked the final settings |
-| [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | 10 finished videos with scripts, prompts and every clip |
-
-### Dataset
-
-The same 19 clips as the LTX 2.3 LoRA, unzipped, with captions such as `Manish says "<spoken line>"`.
-
-### Training
-
-Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
-
-| Setting | Value |
-|---|---|
-| Network | LoRA, rank 32 / alpha 32, conv 16 / 16 |
-| Steps | 10,000 (batch size 1), checkpoint every 250 |
-| Learning rate | 1e-4, AdamW 8-bit, weight decay 1e-4 |
-| Quantization | qfloat8 (model and text encoder) |
-| Buckets | 512 / 768 / 1024, 24 fps, 73 to 169 frames |
-| Caption dropout | 0.05 |
-| Audio | trained together with the video (`do_audio: true`) |
-
-![LTX 2.5 training loss](ltx25-audio-video-lora/images/training_loss.png)
-
-The overall loss falls from about 1.0 to about 0.4 and the audio loss from about 0.7 to about 0.15 over the 10,000
-steps, so the voice was still improving near the end.
-
-### ComfyUI workflows
-
-All four use LTX 2.5 distilled (int8), the Gemma 4 12B text encoder, 8-step distilled sigmas and CFG 1 / 1.
-Open the plain `.json` (UI format) in ComfyUI to get exactly the layout shown.
-
-| Workflow | Used for |
-|---|---|
-| [`ltx25_anchored_talking_head`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json) | **Main one.** The same anchor image on the first AND last frame, so separate clips join with no visible cut. All narrators in the finished videos. |
-| [`ltx25_text_to_video`](ltx25-audio-video-lora/comfyui/ltx25_text_to_video.json) | Plain text-to-video with speech: most experiments, vlog and story clips |
-| [`ltx25_image_to_video`](ltx25-audio-video-lora/comfyui/ltx25_image_to_video.json) | First frame pinned to an image |
-| [`ltx25_lipsync_to_audio`](ltx25-audio-video-lora/comfyui/ltx25_lipsync_to_audio.json) | Lip sync to a given audio file: the audio is kept, only the picture is made |
-
-**Anchored talking head**
-
-![Anchored talking-head workflow](ltx25-audio-video-lora/images/ltx25_anchored_talking_head.png)
-
-<details>
-<summary><b>Text to video</b></summary>
-
-![Text-to-video workflow](ltx25-audio-video-lora/images/ltx25_text_to_video.png)
-
-</details>
-
-<details>
-<summary><b>Image to video</b></summary>
-
-![Image-to-video workflow](ltx25-audio-video-lora/images/ltx25_image_to_video.png)
-
-</details>
-
-<details>
-<summary><b>Lip sync to a given audio</b></summary>
-
-![Lip-sync-to-audio workflow](ltx25-audio-video-lora/images/ltx25_lipsync_to_audio.png)
-
-</details>
-
-**Final recipe:** LoRA 1.0, 1280x704, 30 fps, 8 steps, CFG 1 / 1, the same anchor at both ends (strength 1.0),
-3 takes per line (seeds 42 and 7 with euler_ancestral, 123 with euler), best take picked by speech-to-text word
-errors and sharpness / mouth-motion scores.
-
-### Anchor images
-
-An anchor image is a still picture pinned to the **first and last frame** of a clip, so every clip starts and ends on the
-same pose and separate clips join with no visible cut. These are the pictures used. Full table with every use and the
-original file names: [anchor images README](ltx25-audio-video-lora/anchor_images/README.md).
-
-| | | | |
-|:---:|:---:|:---:|:---:|
-| <img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v1.png" width="160"><br><sub>safety talk v1</sub> | <img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v2.png" width="160"><br><sub>safety talk v2</sub> | <img src="ltx25-audio-video-lora/anchor_images/narrator_quiz_and_explainer.png" width="160"><br><sub>quiz, LoRA explainer, benchmarks</sub> | <img src="ltx25-audio-video-lora/anchor_images/webcam_room_experiments.png" width="160"><br><sub>experiments 1-8, 11</sub> |
-| <img src="ltx25-audio-video-lora/anchor_images/podcast_host.png" width="110"><br><sub>podcast / reacts host</sub> | <img src="ltx25-audio-video-lora/anchor_images/podcast_site_guest.png" width="110"><br><sub>podcast site guest</sub> | <img src="ltx25-audio-video-lora/anchor_images/news_desk_anchor.png" width="160"><br><sub>news anchor</sub> | <img src="ltx25-audio-video-lora/anchor_images/news_field_reporter.png" width="160"><br><sub>news field reporter</sub> |
-| <img src="ltx25-audio-video-lora/anchor_images/flf_test_real_frame.png" width="160"><br><sub>LTX 2.3 vs 2.5 test (A)</sub> | <img src="ltx25-audio-video-lora/anchor_images/flf_test_ltx23_generated_frame.png" width="160"><br><sub>LTX 2.3 vs 2.5 test (B)</sub> | <img src="ltx25-audio-video-lora/anchor_images/webcam_room_guide_strength_test.png" width="160"><br><sub>guide strength sweep</sub> | <img src="ltx25-audio-video-lora/anchor_images/cartoon_avatar_square.png" width="110"><br><sub>website avatar loops</sub> |
-
-| Anchor | Used for |
-|---|---|
-| `narrator_construction_safety_v1` | Video 01 |
-| `narrator_construction_safety_v2` | Video 02, sweep h1 |
-| `narrator_quiz_and_explainer` | Videos 03 and 04, all benchmarks, sweeps h1 and k1, the anchored talking-head workflow |
-| `webcam_room_experiments` | Experiments 01-08 and 11, the image-to-video workflow |
-| `webcam_room_guide_strength_test` | Sweep g1 |
-| `podcast_host`, `podcast_site_guest` | Videos 05 and 06 (host), video 05 (site guest) |
-| `news_desk_anchor`, `news_field_reporter` | Video 07 |
-| `flf_test_real_frame`, `flf_test_ltx23_generated_frame` | The LTX 2.3 vs 2.5 first + last frame test, sweep i1 |
-| `cartoon_avatar_square`, `cartoon_avatar_wide`, `cartoon_avatar_blue_background` | Experiment 32 (website avatar loops) |
-
-### Results: 33 experiments
-
-Every experiment is a folder with a showcase video and every take, each with its exact prompt and settings.
-Every spoken line was checked with Whisper speech-to-text. Full list: [experiments README](ltx25-audio-video-lora/results/experiments/README.md).
-
-| Works well | Works with care | Does not work |
-|---|---|---|
-| Head movement, hand gestures, 12 facial expressions | Lighting changes (drop "webcam / cream wall" from the prompt) | Other people in the shot take his face |
-| Whisper / loud voice, slow / fast speech, emotions in the voice | Cartoon versions (needs a balanced LoRA strength and a detailed style prompt) | Art styles (anime, oil, clay) at full LoRA strength turn back into real video |
-| English and Spanish exact, Hindi close, Nepali close | Dancing blurs the face | Child and old-age versions |
-| Backgrounds, clothing, framing, weather, time of day | True side profile becomes a 3/4 view | |
-| Props, eating, drinking, guitar, walking, two of him in one frame | Shop-window reflection adds a second person | |
-| Singing, long takes up to 20 s, close-ups, his name written on signs | | |
-| Lip sync to a given song, looping website avatars | | |
-
-### Results: 10 finished videos
-
-Every Manish clip in these videos was made with the LTX 2.5 LoRA. Click a picture to open the video.
-Each folder also has the script, the prompt of every clip and the clips themselves.
-
-| | | |
-|:---:|:---:|:---:|
-| [![](ltx25-audio-video-lora/images/thumbnails/01_construction_safety_v1.jpg)](ltx25-audio-video-lora/production_ready_videos/01_construction_safety_v1/01_construction_safety_v1.mp4)<br>**01. Construction safety talk**<br>narrator over slides | [![](ltx25-audio-video-lora/images/thumbnails/02_construction_safety_v2.jpg)](ltx25-audio-video-lora/production_ready_videos/02_construction_safety_v2/02_construction_safety_v2.mp4)<br>**02. Construction safety v2**<br>with natural pauses | [![](ltx25-audio-video-lora/images/thumbnails/03_safety_quiz.jpg)](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/03_safety_quiz.mp4)<br>**03. Safety quiz**<br>"Spot the Safe Choice" |
-| [![](ltx25-audio-video-lora/images/thumbnails/04_what_is_a_lora.jpg)](ltx25-audio-video-lora/production_ready_videos/04_what_is_a_lora/04_what_is_a_lora.mp4)<br>**04. What is a LoRA?**<br>explainer | [![](ltx25-audio-video-lora/images/thumbnails/05_hard_hat_talk_podcast.jpg)](ltx25-audio-video-lora/production_ready_videos/05_hard_hat_talk_podcast/05_hard_hat_talk_podcast.mp4)<br>**05. Hard Hat Talk podcast**<br>two of him on a call | [![](ltx25-audio-video-lora/images/thumbnails/06_hard_hat_talk_reacts.jpg)](ltx25-audio-video-lora/production_ready_videos/06_hard_hat_talk_reacts/06_hard_hat_talk_reacts.mp4)<br>**06. Hard Hat Talk reacts**<br>reacting to safety fails |
-| [![](ltx25-audio-video-lora/images/thumbnails/07_site_news_tonight.jpg)](ltx25-audio-video-lora/production_ready_videos/07_site_news_tonight/07_site_news_tonight.mp4)<br>**07. Site News Tonight**<br>TV news bulletin | [![](ltx25-audio-video-lora/images/thumbnails/08_safety_walk_vlog.jpg)](ltx25-audio-video-lora/production_ready_videos/08_safety_walk_vlog/08_safety_walk_vlog.mp4)<br>**08. Safety walk vlog**<br>walk-and-talk | [![](ltx25-audio-video-lora/images/thumbnails/09_night_before_inspection.jpg)](ltx25-audio-video-lora/production_ready_videos/09_night_before_inspection/09_night_before_inspection.mp4)<br>**09. Night before inspection**<br>3D cartoon story |
-| [![](ltx25-audio-video-lora/images/thumbnails/10_wheres_my_helmet.jpg)](ltx25-audio-video-lora/production_ready_videos/10_wheres_my_helmet/10_wheres_my_helmet.mp4)<br>**10. Where's my helmet?**<br>kids cartoon, baby voice | | |
 
 ---
 
