@@ -1,0 +1,71 @@
+[
+ {
+  "_defaults": true,
+  "version": "2.5",
+  "two_stage": true,
+  "dual_cfg": true,
+  "cfg": 1,
+  "audio_cfg": 1,
+  "sampler": "euler_ancestral",
+  "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+  "width": 1280,
+  "height": 704,
+  "fps": 30,
+  "frames": 145,
+  "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair, a thin mustache and a clean-shaven chin, wearing a black quilted puffer jacket zipped up, sitting close to the camera in front of a plain beige wall, soft indoor light. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+  "negative": "blurry face, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, asymmetrical mouth, flickering, frozen mouth, out of sync lips, morphing face, different person, cartoon, cgi, low quality, watermark, text, subtitles, goatee, chin beard, short neat hair, lipstick, pink glossy lips, hands covering face, motion blur",
+  "lora_strength": 1.0
+ },
+ {
+  "name": "d2_dist_lora0.8_s42",
+  "lora_strength": 0.8,
+  "seed": 42
+ },
+ {
+  "name": "d2_dist_lora0.8_s7",
+  "lora_strength": 0.8,
+  "seed": 7
+ },
+ {
+  "name": "d2_dist_lora1.2_s42",
+  "lora_strength": 1.2,
+  "seed": 42
+ },
+ {
+  "name": "d2_dist_lora1.2_s7",
+  "lora_strength": 1.2,
+  "seed": 7
+ },
+ {
+  "name": "d2_dist_euler_s42",
+  "sampler": "euler",
+  "seed": 42
+ },
+ {
+  "name": "d2_dist_euler_s7",
+  "sampler": "euler",
+  "seed": 7
+ },
+ {
+  "name": "d2_dev_cfg3.0_s42",
+  "unet": "ltx-2.5-22b-dev-transformer-comfy-int8-convrot.safetensors",
+  "two_stage": false,
+  "sigmas": null,
+  "steps": 30,
+  "sampler": "euler",
+  "cfg": 3.0,
+  "audio_cfg": 7,
+  "seed": 42
+ },
+ {
+  "name": "d2_dev_cfg4.0_s42",
+  "unet": "ltx-2.5-22b-dev-transformer-comfy-int8-convrot.safetensors",
+  "two_stage": false,
+  "sigmas": null,
+  "steps": 30,
+  "sampler": "euler",
+  "cfg": 4.0,
+  "audio_cfg": 7,
+  "seed": 42
+ }
+]

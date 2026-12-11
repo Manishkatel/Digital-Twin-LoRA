@@ -1,0 +1,35 @@
+[
+ {
+  "_defaults": true,
+  "version": "2.5",
+  "two_stage": false,
+  "dual_cfg": true,
+  "cfg": 1,
+  "audio_cfg": 1,
+  "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+  "width": 1280,
+  "height": 704,
+  "fps": 30,
+  "lora": "personal_lora_000008750.safetensors",
+  "lora_strength": 1.0,
+  "flf": "ANCHOR_v4.png",
+  "flf_strength": 1.0,
+  "flf_end_strength": 1.0
+ },
+ {
+  "name": "a4_8750_L04_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 169,
+  "lora": "personal_lora_000008750.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish frowns, shakes his head firmly and waves one hand dismissively, saying \"Not this one, and definitely not this one. That's a big no.\" Manish keeps shaking his head."
+ },
+ {
+  "name": "a4_8750_L07_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 169,
+  "lora": "personal_lora_000008750.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up one finger, then two fingers, shakes his head, then holds up three fingers and nods, saying \"One? Two? No. The answer is three points of contact, every time.\" Manish smiles at the end."
+ }
+]

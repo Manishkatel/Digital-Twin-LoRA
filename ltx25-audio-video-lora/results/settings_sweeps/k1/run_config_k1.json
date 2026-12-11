@@ -1,0 +1,76 @@
+[
+ {
+  "_defaults": true,
+  "version": "2.5",
+  "two_stage": false,
+  "dual_cfg": true,
+  "cfg": 1,
+  "audio_cfg": 1,
+  "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+  "width": 1280,
+  "height": 704,
+  "fps": 30,
+  "lora": "personal_lora_000008750.safetensors",
+  "lora_strength": 1.0,
+  "flf": "ANCHOR_v4.png",
+  "flf_strength": 1.0,
+  "flf_end_strength": 1.0
+ },
+ {
+  "name": "k_10k_L03_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 209,
+  "lora": "personal_lora.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish points at the camera, smiles He says \"The secret behind it is something called a LoRA. Let me show you how it works.\""
+ },
+ {
+  "name": "k_8750_L03_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 209,
+  "lora": "personal_lora_000008750.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish points at the camera, smiles He says \"The secret behind it is something called a LoRA. Let me show you how it works.\""
+ },
+ {
+  "name": "k_10k_L08_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 177,
+  "lora": "personal_lora.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish counts on fingers, then shrugs and smiles He says \"LoRA stands for Low-Rank Adaptation. That sounds complicated, but the idea is simple.\""
+ },
+ {
+  "name": "k_8750_L08_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 177,
+  "lora": "personal_lora_000008750.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish counts on fingers, then shrugs and smiles He says \"LoRA stands for Low-Rank Adaptation. That sounds complicated, but the idea is simple.\""
+ },
+ {
+  "name": "k_10k_L14_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 201,
+  "lora": "personal_lora.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish touches his cheek, then his throat, nods He says \"Step by step, it learns my face, my hair, my expressions, and even my voice.\""
+ },
+ {
+  "name": "k_8750_L14_s42",
+  "seed": 42,
+  "sampler": "euler_ancestral",
+  "frames": 201,
+  "lora": "personal_lora_000008750.safetensors",
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish touches his cheek, then his throat, nods He says \"Step by step, it learns my face, my hair, my expressions, and even my voice.\""
+ },
+ {
+  "name": "k_10k_t2v_s7",
+  "seed": 7,
+  "sampler": "euler_ancestral",
+  "frames": 97,
+  "lora": "personal_lora.safetensors",
+  "flf": null,
+  "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles slightly and says \"Hey, welcome back. Let's get started.\" Manish sits still, mouth closed at the end."
+ }
+]

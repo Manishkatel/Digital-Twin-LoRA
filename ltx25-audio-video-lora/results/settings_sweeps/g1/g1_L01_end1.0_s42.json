@@ -1,0 +1,23 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "sampler": "euler_ancestral",
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "lora": "personal_lora_000007250.safetensors",
+ "lora_strength": 1.0,
+ "flf": "ANCHOR_v2.png",
+ "name": "g1_L01_end1.0_s42",
+ "frames": 201,
+ "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles warmly, gives a small wave with one hand and says \"Hi everyone, I'm Manish, and today we're talking about staying safe on a construction site.\" Manish nods his head while talking.",
+ "flf_strength": 1.0,
+ "flf_end_strength": 1.0,
+ "seed": 42,
+ "seconds": 90.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\g1_L01_end1.0_s42_00001_.mp4"
+}

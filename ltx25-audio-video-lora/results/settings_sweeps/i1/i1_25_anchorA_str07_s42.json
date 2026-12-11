@@ -1,0 +1,22 @@
+{
+ "version": "2.5",
+ "two_stage": true,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "sampler": "euler_ancestral",
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "frames": 145,
+ "prompt": "Webcam video of Manish, a young South Asian man with big messy voluminous wavy black hair and a thin mustache, wearing a black quilted puffer jacket zipped up, sitting still in the same chair close to the camera in front of a plain beige wall, soft indoor light, static camera. Manish looks into the camera and says \"Wear your hard hat every single time you step on site.\"",
+ "negative": "blurry face, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, asymmetrical mouth, flickering, frozen mouth, out of sync lips, morphing face, different person, cartoon, cgi, low quality, watermark, text, subtitles, goatee, chin beard, short neat hair, lipstick, pink glossy lips, hands covering face, motion blur, camera movement, zoom",
+ "lora_strength": 1.0,
+ "name": "i1_25_anchorA_str07_s42",
+ "image": "A_real_v16_f2.png",
+ "seed": 42,
+ "i2v_strength": 0.7,
+ "seconds": 99.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\i1_25_anchorA_str07_s42_00001_.mp4"
+}

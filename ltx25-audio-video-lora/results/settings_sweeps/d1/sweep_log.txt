@@ -1,0 +1,4 @@
+d1_distilled_lora1.0_s42.mp4 {"face_rate": 1.0, "face_sharp": 111.9, "mouth_sharp": 19.6, "flicker": 2.01, "flicker_p95": 3.47, "mouth_motion": 4.28, "face_frac": 0.16, "n": 145, "audio_rms": 0.0886}
+d1_distilled_lora1.0_s7.mp4 {"face_rate": 1.0, "face_sharp": 104.3, "mouth_sharp": 20.3, "flicker": 1.44, "flicker_p95": 2.74, "mouth_motion": 3.03, "face_frac": 0.186, "n": 145, "audio_rms": 0.097}
+d1_distilled_lora0.0_s42.mp4 {"face_rate": 1.0, "face_sharp": 22.8, "mouth_sharp": 28.0, "flicker": 2.24, "flicker_p95": 3.51, "mouth_motion": 11.37, "face_frac": 0.139, "n": 145, "audio_rms": 0.1422}
+d1_distilled_lora0.0_s7.mp4 {"face_rate": 1.0, "face_sharp": 11.2, "mouth_sharp": 12.5, "flicker": 1.09, "flicker_p95": 1.7, "mouth_motion": 6.33, "face_frac": 0.244, "n": 145, "audio_rms": 0.2158}

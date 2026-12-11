@@ -1,0 +1,8 @@
+e1_5250_expr_s42.mp4 {"face_rate": 1.0, "face_sharp": 84.7, "mouth_sharp": 21.6, "flicker": 1.54, "flicker_p95": 2.51, "mouth_motion": 4.11, "face_frac": 0.173, "n": 201, "audio_rms": 0.1052}
+e1_5250_expr_s7.mp4 {"face_rate": 1.0, "face_sharp": 84.4, "mouth_sharp": 24.2, "flicker": 1.58, "flicker_p95": 2.83, "mouth_motion": 4.1, "face_frac": 0.129, "n": 201, "audio_rms": 0.097}
+e1_5250_calm_s42.mp4 {"face_rate": 1.0, "face_sharp": 90.6, "mouth_sharp": 24.0, "flicker": 1.28, "flicker_p95": 2.01, "mouth_motion": 3.37, "face_frac": 0.189, "n": 201, "audio_rms": 0.107}
+e1_5250_calm_s7.mp4 {"face_rate": 1.0, "face_sharp": 103.3, "mouth_sharp": 25.2, "flicker": 1.22, "flicker_p95": 2.39, "mouth_motion": 3.7, "face_frac": 0.164, "n": 201, "audio_rms": 0.1005}
+e1_7250_expr_s42.mp4 {"face_rate": 1.0, "face_sharp": 91.3, "mouth_sharp": 26.9, "flicker": 1.15, "flicker_p95": 2.04, "mouth_motion": 3.23, "face_frac": 0.158, "n": 201, "audio_rms": 0.09}
+e1_7250_expr_s7.mp4 {"face_rate": 1.0, "face_sharp": 99.2, "mouth_sharp": 31.3, "flicker": 1.17, "flicker_p95": 2.42, "mouth_motion": 2.98, "face_frac": 0.122, "n": 201, "audio_rms": 0.0774}
+e1_7250_calm_s42.mp4 {"face_rate": 1.0, "face_sharp": 97.3, "mouth_sharp": 31.2, "flicker": 1.03, "flicker_p95": 2.04, "mouth_motion": 2.79, "face_frac": 0.162, "n": 201, "audio_rms": 0.0841}
+e1_7250_calm_s7.mp4 {"face_rate": 1.0, "face_sharp": 115.3, "mouth_sharp": 31.8, "flicker": 0.9, "flicker_p95": 1.97, "mouth_motion": 2.62, "face_frac": 0.122, "n": 201, "audio_rms": 0.0801}

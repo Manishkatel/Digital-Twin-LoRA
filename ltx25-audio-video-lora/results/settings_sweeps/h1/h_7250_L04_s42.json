@@ -1,0 +1,23 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "lora": "personal_lora_000007250.safetensors",
+ "lora_strength": 1.0,
+ "flf": "ANCHOR_v3.png",
+ "flf_strength": 1.0,
+ "flf_end_strength": 1.0,
+ "name": "h_7250_L04_s42",
+ "seed": 42,
+ "sampler": "euler_ancestral",
+ "frames": 169,
+ "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish frowns, shakes his head firmly and waves one hand dismissively, saying \"Not this one, and definitely not this one. That's a big no.\" Manish keeps shaking his head.",
+ "seconds": 81.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\h_7250_L04_s42_00001_.mp4"
+}

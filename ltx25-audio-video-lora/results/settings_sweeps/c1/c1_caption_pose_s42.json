@@ -1,0 +1,19 @@
+{
+ "version": "2.5",
+ "two_stage": true,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "sampler": "euler",
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "frames": 145,
+ "lora_strength": 1.0,
+ "name": "c1_caption_pose_s42",
+ "seed": 42,
+ "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says \"Wear your hard hat every single time you step on site.\"",
+ "seconds": 417.7,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\c1_caption_pose_s42_00001_.mp4"
+}
