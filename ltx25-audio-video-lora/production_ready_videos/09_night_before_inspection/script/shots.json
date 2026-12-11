@@ -1,0 +1,104 @@
+[
+ {
+  "key": "s01_site",
+  "lora": 0,
+  "line": "",
+  "frames": 121
+ },
+ {
+  "key": "s02_phone",
+  "lora": 0,
+  "line": "",
+  "frames": 97
+ },
+ {
+  "key": "s03_shock",
+  "lora": 1,
+  "line": "Seven AM?!",
+  "frames": 97
+ },
+ {
+  "key": "s04_ready",
+  "lora": 1,
+  "line": "",
+  "frames": 121
+ },
+ {
+  "key": "s05_ladder",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ },
+ {
+  "key": "s06_planks",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ },
+ {
+  "key": "s07_rain",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ },
+ {
+  "key": "s08_dark",
+  "lora": 1,
+  "line": "",
+  "frames": 121
+ },
+ {
+  "key": "s09_edge",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ },
+ {
+  "key": "s10_cover",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ },
+ {
+  "key": "s11_rail",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ },
+ {
+  "key": "s12_car",
+  "lora": 0,
+  "line": "",
+  "frames": 97
+ },
+ {
+  "key": "s13_rush",
+  "lora": 1,
+  "line": "",
+  "frames": 121
+ },
+ {
+  "key": "s14_inspector",
+  "lora": 0,
+  "line": "",
+  "frames": 121
+ },
+ {
+  "key": "s15_sweat",
+  "lora": 1,
+  "line": "",
+  "frames": 97
+ },
+ {
+  "key": "s16_passed",
+  "lora": 0,
+  "line": "",
+  "frames": 97
+ },
+ {
+  "key": "s17_sleep",
+  "lora": 1,
+  "line": "",
+  "frames": 145
+ }
+]

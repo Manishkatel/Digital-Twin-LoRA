@@ -1,0 +1,21 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 3,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "negative": "photorealistic, real photo, live action, realistic skin, skin pores, camera footage, webcam, film grain, blurry, low quality, deformed face, text artifacts",
+ "name": "s13_rush_s7",
+ "seed": 7,
+ "frames": 121,
+ "width": 1024,
+ "height": 576,
+ "prompt": "3D animated movie style, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, high quality CGI animation, cinematic lighting. Medium wide shot. Manish, a young South Asian man with messy short black hair, a thin black mustache and a small chin beard, as a single 3D cartoon character, wearing a yellow hard hat on his head with a small headlamp on its front, and an orange hi-vis vest over a white T-shirt. He is alone, on a cartoon construction site at dawn. He sprints to a loose ladder by the gate and ties it to the wall with a rope as fast as he can, panting, then turns around. He does not speak; only ambient sound.",
+ "seconds": 36.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\s13_rush_s7_00001_.mp4"
+}

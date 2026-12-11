@@ -1,0 +1,43 @@
+[
+ {
+  "_defaults": true,
+  "version": "2.5",
+  "two_stage": false,
+  "dual_cfg": true,
+  "cfg": 3,
+  "audio_cfg": 1,
+  "lora": "personal_lora.safetensors",
+  "lora_strength": 1.0,
+  "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+  "fps": 30,
+  "sampler": "euler_ancestral",
+  "negative": "photorealistic, real photo, live action, realistic skin, skin pores, camera footage, webcam, film grain, blurry, low quality, deformed face, text artifacts"
+ },
+ {
+  "name": "s02b_phone_s42",
+  "seed": 42,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style, high quality CGI animation, cinematic lighting, an empty room with no characters and no faces. Close-up of a smartphone lying on a wooden desk in a dark site office at night. The phone screen lights up and buzzes with a new message notification that reads INSPECTION 7 AM. A round wall clock behind it shows 11 o'clock. Buzzing sound.",
+  "lora_strength": 0.0
+ },
+ {
+  "name": "s02b_phone_s7",
+  "seed": 7,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style, high quality CGI animation, cinematic lighting, an empty room with no characters and no faces. Close-up of a smartphone lying on a wooden desk in a dark site office at night. The phone screen lights up and buzzes with a new message notification that reads INSPECTION 7 AM. A round wall clock behind it shows 11 o'clock. Buzzing sound.",
+  "lora_strength": 0.0
+ },
+ {
+  "name": "s02b_phone_s123",
+  "seed": 123,
+  "frames": 97,
+  "width": 1024,
+  "height": 576,
+  "prompt": "3D animated movie style, high quality CGI animation, cinematic lighting, an empty room with no characters and no faces. Close-up of a smartphone lying on a wooden desk in a dark site office at night. The phone screen lights up and buzzes with a new message notification that reads INSPECTION 7 AM. A round wall clock behind it shows 11 o'clock. Buzzing sound.",
+  "lora_strength": 0.0
+ }
+]

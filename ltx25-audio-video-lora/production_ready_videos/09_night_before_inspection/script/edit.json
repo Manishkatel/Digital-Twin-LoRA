@@ -1,0 +1,20 @@
+{"title":"THE NIGHT BEFORE INSPECTION","sub":"a construction safety short","end":"CLEAN SITE. SAFE SITE.","end_sub":"Ladders tied  •  Materials stacked  •  Holes covered  •  Guardrails up",
+ "segments":[
+  {"clip":"takes/v10/s01_site_s42.mp4","mood":"calm","fade_in":true},
+  {"clip":"takes/v10/s02b_phone_s123.mp4","mood":"calm","clock":"11:00 PM","notify":"Inspection moved to 7 AM TOMORROW"},
+  {"clip":"takes/v10/s03_shock_s42.mp4","mood":"silent"},
+  {"clip":"takes/v10/s04_ready_s42.mp4","mood":"tense"},
+  {"clip":"takes/v10/s05_ladder_s123.mp4","mood":"tense","tick":"Ladder tied off"},
+  {"clip":"takes/v10/s06_planks_s42.mp4","mood":"tense","tick":"Materials stacked"},
+  {"clip":"takes/v10/s07_rain_s123.mp4","mood":"tense","clock":"1:00 AM"},
+  {"clip":"takes/v10/s08_dark_s42.mp4","mood":"silent"},
+  {"clip":"takes/v10/s09_edge_s7.mp4","mood":"silent"},
+  {"clip":"takes/v10/s10_cover_s7.mp4","mood":"tense","tick":"Hole covered"},
+  {"clip":"takes/v10/s11_rail_s7.mp4","mood":"tense","tick":"Guardrail fixed"},
+  {"clip":"takes/v10/s12_car_s42.mp4","mood":"tense","clock":"6:55 AM"},
+  {"clip":"takes/v10/s13_rush_s7.mp4","mood":"tense","tick":"Gate ladder tied"},
+  {"clip":"takes/v10/s14_inspector_s42.mp4","mood":"silent"},
+  {"clip":"takes/v10/s15_sweat_s123.mp4","mood":"silent"},
+  {"clip":"takes/v10/s16_passed_s42.mp4","mood":"bright","stamp":2.4},
+  {"clip":"takes/v10/s17_sleep_s42.mp4","mood":"bright"}
+ ]}

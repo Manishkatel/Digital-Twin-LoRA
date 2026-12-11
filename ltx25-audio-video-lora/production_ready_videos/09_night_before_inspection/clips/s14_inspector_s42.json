@@ -1,0 +1,21 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 3,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 0.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "negative": "photorealistic, real photo, live action, realistic skin, skin pores, camera footage, webcam, film grain, blurry, low quality, deformed face, text artifacts",
+ "name": "s14_inspector_s42",
+ "seed": 42,
+ "frames": 121,
+ "width": 1024,
+ "height": 576,
+ "prompt": "3D animated movie style, stylized cartoon character with big expressive eyes, smooth simplified skin, soft rounded features, high quality CGI animation, cinematic lighting. Medium shot on a cartoon construction site in the morning sun. A 3D cartoon woman inspector with a dark bun, round glasses and a white hard hat walks slowly holding a clipboard, looking around carefully with a stern frown, writing on the clipboard. Footsteps, otherwise silence.",
+ "seconds": 51.4,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\s14_inspector_s42_00001_.mp4"
+}
