@@ -36,3 +36,4 @@ Models needed (ComfyUI/models/):
 Anchor / guide images go in ComfyUI/input/.
 To change what is said, edit the text of the "pos" CLIPTextEncode node: Manish ... says "<your line>".
 Picture of the graph: ../images/ltx25_anchored_talking_head.png
+Ready-to-open workflow with the layout shown in the picture: ltx25_anchored_talking_head.json
