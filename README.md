@@ -444,15 +444,15 @@ project moved on to LTX, which makes video and audio together.
 
 ### The three LoRAs side by side
 
-| | Wan 2.1 | LTX 2.3 | LTX 2.5 |
+| | LTX 2.5 | LTX 2.3 | Wan 2.1 |
 |---|:---:|:---:|:---:|
-| Makes his voice | No | Yes | Yes |
-| Words spoken correctly (Whisper) | No audio | Yes, word-perfect | Yes, word-perfect |
-| Looks like a real webcam | Not measured | Partly, over-sharpened skin | Yes |
-| Clips join without a visible cut | Not tested | No, the face freezes | Yes |
-| Sampling steps | 30 | 30 | **8** |
-| Time for one ~5 s clip (RTX 4090) | Not measured | ~2.5 min at 480p | **~25 s at 480p, ~55 s at 720p** |
-| Used for the finished videos | No | No | Yes |
+| Makes his voice | Yes | Yes | No |
+| Words spoken correctly (Whisper) | Yes, word-perfect | Yes, word-perfect | No audio |
+| Looks like a real webcam | Yes | Partly, over-sharpened skin | Not measured |
+| Clips join without a visible cut | Yes | No, the face freezes | Not tested |
+| Sampling steps | **8** | 30 | 30 |
+| Time for one ~5 s clip (RTX 4090) | **~25 s at 480p, ~55 s at 720p** | ~2.5 min at 480p | Not measured |
+| Used for the finished videos | Yes | No | No |
 
 ### Evaluation: LTX 2.3 vs LTX 2.5
 
