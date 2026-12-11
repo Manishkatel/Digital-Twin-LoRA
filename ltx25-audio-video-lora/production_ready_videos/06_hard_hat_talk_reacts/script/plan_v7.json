@@ -1,0 +1,68 @@
+{
+ "intro": "takes/v7/host/L01_s123.mp4",
+ "intro_line": "Welcome back to Hard Hat Talk. Today we're reacting to some very questionable work.",
+ "outro": "takes/v7/host/L08_s7.mp4",
+ "outro_line": "If you saw yourself in any of these, fix it today. Stay safe out there.",
+ "scenes": [
+  {
+   "title": "LADDER ON A BUCKET",
+   "scene": "takes/v7/S1_s7.mp4",
+   "react": [
+    "takes/v7/host/R2_s42.mp4",
+    "takes/v7/host/R1_s7.mp4"
+   ],
+   "comment": "takes/v7/host/L02_s7.mp4",
+   "line": "A ladder on a bucket. That's not a ladder, that's a magic trick."
+  },
+  {
+   "title": "NO HARNESS ON THE ROOF",
+   "scene": "takes/v7/S2_s7.mp4",
+   "react": [
+    "takes/v7/host/R1_s7.mp4",
+    "takes/v7/host/R3_s42.mp4"
+   ],
+   "comment": "takes/v7/host/L03_s7.mp4",
+   "line": "No harness, on a roof. He's walking around like it's a park."
+  },
+  {
+   "title": "FLIP-FLOPS ON SITE",
+   "scene": "takes/v7/S3_s7.mp4",
+   "react": [
+    "takes/v7/host/R1_s42.mp4",
+    "takes/v7/host/R4_s7.mp4"
+   ],
+   "comment": "takes/v7/host/L04_s7.mp4",
+   "line": "Flip-flops. On a construction site. Bro thinks he's on vacation."
+  },
+  {
+   "title": "THE TAPED-UP CABLE",
+   "scene": "takes/v7/S4_s42.mp4",
+   "react": [
+    "takes/v7/host/R3_s7.mp4",
+    "takes/v7/host/R2_s42.mp4"
+   ],
+   "comment": "takes/v7/host/L05b_s42.mp4",
+   "line": "That cable has more tape than wire. Please just buy a new one."
+  },
+  {
+   "title": "LUNCH UNDER THE LOAD",
+   "scene": "takes/v7/S5_s7.mp4",
+   "react": [
+    "takes/v7/host/R1_s7.mp4",
+    "takes/v7/host/R4_s42.mp4"
+   ],
+   "comment": "takes/v7/host/L06_s42.mp4",
+   "line": "Lunch under a hanging steel beam. Worst restaurant in town."
+  },
+  {
+   "title": "TEXTING BY THE TRENCH",
+   "scene": "takes/v7/S6_s42.mp4",
+   "react": [
+    "takes/v7/host/R2_s42.mp4",
+    "takes/v7/host/R3_s42.mp4"
+   ],
+   "comment": "takes/v7/host/L07_s123.mp4",
+   "line": "Walking backwards next to a trench, eyes on his phone. Absolutely not."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+06_hard_hat_talk_reacts
+=======================
+
+"Hard Hat Talk Reacts": host reacts to AI-made safety "fail" scenes (scenes made with no LoRA).
+
+Edited with react.py from the clips below.
+Edit plan: script/plan_v7.json
+
+Every generated clip used in this video (in the order the edit plan first names them), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  L01_s123.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish smiles and leans toward the microphone. He says "Welcome back to Hard Hat Talk. Today we're reacting to some very questionable work."
+
+02  L08_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish nods, then smiles and waves goodbye. He says "If you saw yourself in any of these, fix it today. Stay safe out there."
+
+03  S1_s7.mp4
+    Inside an unfinished building, a construction worker in a hi-vis vest and hard hat stands on a short aluminum stepladder that is balanced on top of an upturned orange plastic bucket. He reaches up to the ceiling with a drill while the ladder wobbles slightly. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.
+
+04  R2_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, he puts both hands on his head in disbelief, mouth closed. No speech, quiet room.
+
+05  R1_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, his eyes go wide in shock and he covers his mouth with one hand, mouth closed. No speech, quiet room.
+
+06  L02_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish holds both hands up in disbelief, then laughs. He says "A ladder on a bucket. That's not a ladder, that's a magic trick."
+
+07  S2_s7.mp4
+    A construction worker in a t-shirt and jeans with no safety harness casually walks along the edge of a house roof, carrying a stack of roof shingles on his shoulder, relaxed, as if strolling in a park. Blue sky. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.
+
+08  R3_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, he leans toward the screen and squints, shaking his head slightly, mouth closed. No speech, quiet room.
+
+09  L03_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish shakes his head slowly and gestures with one hand. He says "No harness, on a roof. He's walking around like it's a park."
+
+10  S3_s7.mp4
+    Close-up of a construction worker's feet wearing flip-flops stepping through mud and loose rebar on a construction site, then the camera tilts up to show him carrying bricks and smiling. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.
+
+11  R1_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, his eyes go wide in shock and he covers his mouth with one hand, mouth closed. No speech, quiet room.
+
+12  R4_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, he face-palms with one hand, mouth closed. No speech, quiet room.
+
+13  L04_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish laughs and shakes his head. He says "Flip-flops. On a construction site. Bro thinks he's on vacation."
+
+14  S4_s42.mp4
+    Close-up of a yellow extension cord wrapped in many layers of silver duct tape, plugged into a circular saw on a workbench at a construction site. The worker looks at the cord and shrugs. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.
+
+15  R3_s7.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, he leans toward the screen and squints, shaking his head slightly, mouth closed. No speech, quiet room.
+
+16  L05b_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish grimaces and shakes his head, one hand raised. He says "That cable has more tape than wire. Please just buy a new one."
+
+17  S5_s7.mp4
+    A construction worker with no hard hat sits on an upturned bucket eating a sandwich, directly underneath a steel beam hanging from a crane cable above him, completely relaxed. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.
+
+18  R4_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish watches a video on his screen silently, he face-palms with one hand, mouth closed. No speech, quiet room.
+
+19  L06_s42.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish raises his eyebrows and smirks. He says "Lunch under a hanging steel beam. Worst restaurant in town."
+
+20  S6_s42.mp4
+    A construction worker in a hi-vis vest walks slowly backwards along the edge of an open dirt trench on a construction site, looking down at his phone and texting, not paying attention. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.
+
+21  L07_s123.mp4
+    Manish sits at his desk at home recording a podcast, facing the camera, head and shoulders in view. A large black studio microphone is in front of him, and he wears black over-ear headphones and a white T-shirt. Manish waves one hand no, firm and serious. He says "Walking backwards next to a trench, eyes on his phone. Absolutely not."

@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora_strength": 0.0,
+ "sampler": "euler_ancestral",
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "frames": 153,
+ "negative": "blurry, low quality, watermark, text, subtitles, logo, cartoon, cgi, gore, blood, injury, deformed hands, distorted face",
+ "name": "S1_s7",
+ "seed": 7,
+ "prompt": "Inside an unfinished building, a construction worker in a hi-vis vest and hard hat stands on a short aluminum stepladder that is balanced on top of an upturned orange plastic bucket. He reaches up to the ceiling with a drill while the ladder wobbles slightly. Realistic handheld smartphone video, natural daylight, construction site ambience sounds, no speech.",
+ "seconds": 105.6,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\S1_s7_00001_.mp4"
+}
