@@ -1,0 +1,3 @@
+Showcase reel: Showcase reel for capability test 26 (26_closeup): title card, then each picked take full screen with a label.
+Made with: tools/showcase.py
+The clips in this reel are in clips/, each with a .json (exact settings) and a .txt (prompt + settings).
