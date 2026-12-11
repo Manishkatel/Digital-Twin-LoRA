@@ -1,6 +1,6 @@
 # Manish Digital-Twin-LoRAs
 
-Three character LoRAs (Wan 2.1, LTX-Video 2.3 and LTX-Video 2.5) that turn a line of text into a video of Manish saying it.
+Three character LoRAs (LTX-Video 2.5, LTX-Video 2.3 and Wan 2.1) that turn a line of text into a video of Manish saying it.
 
 ---
 
@@ -15,12 +15,14 @@ You write the line he should say, and the model makes the video:
 Manish says "I am doing my assignment today."
 ```
 
-The project was done in three steps, each one building on what the last one taught:
+The project has three LoRAs. LTX 2.5 is the main result. The project began with Wan 2.1 and moved on to LTX 2.3
+before reaching it:
 
-1. **Wan 2.1 LoRA**: the first try. A small 1.3B model, silent video of Manish mouthing the words.
-2. **LTX 2.3 LoRA**: a 22B model that makes the **video and his voice together** in one pass.
-3. **LTX 2.5 LoRA**: the same idea on LTX 2.5, trained much longer. It is faster, looks more like a real webcam,
-   and was good enough to make **10 finished videos** (talks, a quiz, a podcast, a news show, cartoons).
+1. **LTX 2.5 LoRA**: the main result. A 22B model that makes the video and his voice together, trained for 10,000 steps.
+   It is fast, looks like a real webcam, and was good enough to make **10 finished videos** (talks, a quiz, a podcast,
+   a news show, cartoons).
+2. **LTX 2.3 LoRA**: the second try. The same kind of 22B model, making the **video and his voice together** in one pass.
+3. **Wan 2.1 LoRA**: where the project began. A small 1.3B model, silent video of Manish mouthing the words.
 
 At the end, the [comparison](#comparison-and-evaluation) shows how the models were measured against each other and why
 LTX 2.5 was chosen for the finished videos.
