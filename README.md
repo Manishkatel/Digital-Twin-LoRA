@@ -302,3 +302,54 @@ Click a preview to open the video **with sound** (the GIF previews are silent).
 
 **What we learned:** the voice and the words came out right, but each clip took minutes, skin looked over-sharpened,
 and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
+
+---
+
+## 3. LTX 2.5 personal LoRA
+
+> **Video + voice, production quality.** Trained for 10,000 steps and used to make 10 finished videos.
+
+### Overview
+
+| | |
+|---|---|
+| **Base model** | LTX-Video 2.5 22B: trained on the dev model, run on the 8-step distilled model (int8) |
+| **Output** | Video with his voice, 1280 × 704, 30 fps |
+| **LoRA file** | `personal_lora.safetensors` (10,000 steps, not in the repo) |
+| **Folder** | [`ltx25-audio-video-lora/`](ltx25-audio-video-lora) · full details in [its README](ltx25-audio-video-lora/README.md) |
+
+### What is in the folder
+
+| Path | What it is |
+|---|---|
+| [`comfyui/`](ltx25-audio-video-lora/comfyui) | 4 workflows, each as a ready-to-open UI `.json`, an API `.json` and a `.txt` explaining it |
+| [`dataset/character_lora_dataset/`](ltx25-audio-video-lora/dataset/character_lora_dataset) | Training dataset: 19 clips + captions |
+| [`training/`](ltx25-audio-video-lora/training) | ai-toolkit config and the training log (loss every 250 steps) |
+| [`images/`](ltx25-audio-video-lora/images) | Loss graph, workflow screenshots, video thumbnails |
+| [`results/experiments/`](ltx25-audio-video-lora/results/experiments) | 33 experiments: what the LoRA can and cannot do |
+| [`results/benchmarks/`](ltx25-audio-video-lora/results/benchmarks) | Render time by resolution, frame rate and steps |
+| [`results/settings_sweeps/`](ltx25-audio-video-lora/results/settings_sweeps) | The tests that picked the final settings |
+| [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | 10 finished videos with scripts, prompts and every clip |
+
+### Dataset
+
+The same 19 clips as the LTX 2.3 LoRA, unzipped, with captions such as `Manish says "<spoken line>"`.
+
+### Training
+
+Trained with [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit).
+
+| Setting | Value |
+|---|---|
+| Network | LoRA, rank 32 / alpha 32, conv 16 / 16 |
+| Steps | 10,000 (batch size 1), checkpoint every 250 |
+| Learning rate | 1e-4, AdamW 8-bit, weight decay 1e-4 |
+| Quantization | qfloat8 (model and text encoder) |
+| Buckets | 512 / 768 / 1024, 24 fps, 73 to 169 frames |
+| Caption dropout | 0.05 |
+| Audio | trained together with the video (`do_audio: true`) |
+
+![LTX 2.5 training loss](ltx25-audio-video-lora/images/training_loss.png)
+
+The overall loss falls from about 1.0 to about 0.4 and the audio loss from about 0.7 to about 0.15 over the 10,000
+steps, so the voice was still improving near the end.
