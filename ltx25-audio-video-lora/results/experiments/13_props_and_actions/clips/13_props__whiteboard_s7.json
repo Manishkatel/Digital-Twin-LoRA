@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "13_props__whiteboard_s7",
+ "seed": 7,
+ "frames": 129,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. Manish stands next to a large whiteboard in a bright room, wearing a plain white T-shirt, framed from the waist up. He writes on the whiteboard with a blue marker, then turns to the camera and points at it. He says \"So this is step one. Simple, right?\"",
+ "seconds": 30.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\13_props__whiteboard_s7_00001_.mp4"
+}

@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "14_body__stand_up_s123",
+ "seed": 123,
+ "frames": 145,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Wide video of a living room with a plain cream wall, the camera far back so Manish's whole body is in view. Manish, wearing a plain white T-shirt and blue jeans, sits on a wooden chair in the middle of the room. He puts his hands on his knees, pushes up and stands up from the chair, then stands tall and looks at the camera. He says \"Alright, let's get started.\"",
+ "seconds": 45.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\14_body__stand_up_s123_00001_.mp4"
+}
