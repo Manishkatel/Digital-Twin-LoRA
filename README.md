@@ -69,7 +69,7 @@ gives the best likeness and lip sync.
 Every LoRA folder follows the same layout, so once you know one you know them all.
 
 ```
-LipSyncLoRA/
+Digital-Twin-LoRA/
 ├── README.md                     # you are here
 │
 ├── ltx25-audio-video-lora/       # 1. LTX 2.5 LoRA (video + voice, main result)
@@ -83,6 +83,7 @@ LipSyncLoRA/
 │   │   └── settings_sweeps/      how the final settings were picked (LTX 2.5 only)
 │   ├── production_ready_videos/  10 finished videos (LTX 2.5 only)
 │   └── anchor_images/            the start / end pictures pinned to clips (LTX 2.5 only)
+│
 ├── ltx23-audio-video-lora/       # 2. LTX 2.3 LoRA (video + voice)
 ├── wan21-video-lora/             # 3. Wan 2.1 LoRA (video only)
 │
