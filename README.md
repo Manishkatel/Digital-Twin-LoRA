@@ -108,3 +108,29 @@ LipSyncLoRA/
 | `*/results/` | Generated videos; each video has a `.txt` with its prompt and settings | the result tables below |
 | [`ltx25-audio-video-lora/production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | Finished videos with their script, prompts and every clip used | [its README](ltx25-audio-video-lora/production_ready_videos/README.md) |
 | [`comparison/`](comparison) | Settings records, contact sheets and scores comparing LTX 2.3 and LTX 2.5 | [its README](comparison/README.md) |
+
+---
+
+## 1. Wan 2.1 lip-sync LoRA
+
+> **Video only.** The model makes a silent video of Manish mouthing the line. This was the first LoRA of the project.
+
+### Overview
+
+| | |
+|---|---|
+| **Base model** | Wan 2.1 T2V 1.3B (`Wan-AI/Wan2.1-T2V-1.3B-Diffusers`) |
+| **Output** | Silent video, 832 × 480, 16 fps |
+| **LoRA file** | `my_first_lora_v1.safetensors` (42 MB, not in the repo) |
+| **Folder** | [`wan21-video-lora/`](wan21-video-lora) |
+
+### What is in the folder
+
+| Path | What it is |
+|---|---|
+| [`comfyui/lip_sync_lora.json`](wan21-video-lora/comfyui/lip_sync_lora.json) | ComfyUI workflow (text → video) |
+| [`training/my_first_lora_v1.yaml`](wan21-video-lora/training/my_first_lora_v1.yaml) | ai-toolkit training config |
+| [`training/samples.zip`](wan21-video-lora/training/samples.zip) | Sample videos made every 250 steps during training |
+| [`dataset/resized_character_dataset.zip`](wan21-video-lora/dataset/resized_character_dataset.zip) | Training dataset: 13 clips + captions |
+| [`images/`](wan21-video-lora/images) | Training screenshot and workflow picture |
+| [`results/`](wan21-video-lora/results) | 6 generated videos (`.mp4`) with `.gif` previews |
