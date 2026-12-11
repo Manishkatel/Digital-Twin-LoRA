@@ -50,6 +50,7 @@ LTX 2.5 was chosen for the finished videos.
 - [3. Wan 2.1 lip-sync LoRA](#3-wan-21-lip-sync-lora)
 - [Comparison and evaluation](#comparison-and-evaluation)
 - [Notes](#notes)
+- [Reproducing the long videos](#reproducing-the-long-videos)
 
 ## How to use these LoRAs
 
@@ -510,3 +511,40 @@ smooth video.
 - **Every generated video has its recipe next to it**: a `.txt` (and usually a `.json`) with the exact prompt, seed and settings.
 - **Hardware**: generation was done on an NVIDIA RTX 4090 (24 GB) with ComfyUI 0.42.5. The LTX 2.3 LoRA was trained on an NVIDIA A100 80 GB.
 - **Training tool**: [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) for all three LoRAs.
+
+---
+
+## Reproducing the long videos
+
+The finished videos are 50 seconds to 3 minutes long, but the model can only make a few seconds at a time. So none of
+them is a single render. Each one is many short clips, one spoken line each (about 4 to 11 seconds), generated
+separately and then joined.
+
+The key to making the joins invisible is the **anchor image**: one still picture of Manish pinned to the **first and
+the last frame** of every clip. Every clip starts on that picture, talks and moves freely in the middle, and comes back
+to the same picture at the end. When the clips are placed back to back, the last frame of one clip and the first frame
+of the next are the same image, so there is no visible cut. The anchors used are in
+[`anchor_images/`](ltx25-audio-video-lora/anchor_images), with a table of which video used which.
+
+### What you need
+
+- ComfyUI with LTX 2.5 distilled (int8), the Gemma 4 12B text encoder and the LTX 2.5 video and audio VAEs, as in the
+  [LTX 2.5 section](#1-ltx-25-personal-lora).
+- The personal LoRA in `models/loras/` (not included in this repository).
+- The anchor image for the video, copied into `ComfyUI/input/`.
+- The workflow [`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json).
+
+### The workflow, part by part
+
+| Part | What it does | Setting used |
+|---|---|---|
+| Load LTX 2.5 + Personal LoRA | Loads the video model and adds Manish's face, movement and voice | LTX 2.5 22B distilled int8, LoRA 1.0 |
+| Text encoder, Prompt, Negative prompt | Turns the prompt into conditioning for the model | Gemma 4 12B |
+| Conditioning | Tells the model the frame rate so mouth and speech move at the right speed | 30 fps |
+| Video size / length, Audio latent | The empty video and soundtrack to be filled in; the voice is generated with the picture | 1280x704, 8k+1 frames |
+| Anchor image, Resize, Preprocess | Loads the anchor and prepares it like a video frame | lanczos, compression 18 |
+| Pin first frame, Pin last frame | Pins the anchor at frame 0 and at the last frame | strength 1.0 at both ends |
+| Join video + audio latents | Generates picture and sound together, which keeps the lips in sync | |
+| Guider, Sampler, Sigmas, Seed | How strongly the prompt is followed, the sampler and the 8 distilled steps | CFG 1 / 1, 8 steps |
+| Sample, Split video / audio, Remove guide frames | Runs the generation, then separates picture and sound and drops the helper frames | |
+| Decode video (tiled), Decode audio, Create video, Save Video | Turns the result into an MP4 with sound | 30 fps, H.264 |
