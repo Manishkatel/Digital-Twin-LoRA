@@ -1,0 +1,1 @@
+Manish says "So we are gonna go through the video, take out some scenes and simultaneously make the dataset."
