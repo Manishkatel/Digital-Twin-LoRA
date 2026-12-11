@@ -489,7 +489,7 @@ smooth video.
 
 ## Notes
 
-- **LoRA weights are not included**: GitHub allows at most 100 MB per file.
+- **LoRA weights are not included due to privacy concerns**.
 - **Every generated video has its recipe next to it**: a `.txt` (and usually a `.json`) with the exact prompt, seed and settings.
 - **Hardware**: generation was done on an NVIDIA RTX 4090 (24 GB) with ComfyUI 0.42.5. The LTX 2.3 LoRA was trained on an NVIDIA A100 80 GB.
 - **Training tool**: [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) for all three LoRAs.
