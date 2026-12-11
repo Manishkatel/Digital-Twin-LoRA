@@ -59,9 +59,8 @@ Everything runs in [ComfyUI](https://github.com/comfyanonymous/ComfyUI) with **c
 4. **Open the workflow**: drag the LoRA's `.json` file from its `comfyui/` folder into the ComfyUI window.
 5. **Write the line** Manish should say, in the form `Manish says "<your words>"`, and press **Run**.
 
-> [!TIP]
-> Every LoRA was trained on captions written as `Manish says "<spoken line>"`. Keeping that exact form in your prompt
-> gives the best likeness and lip sync.
+Note: every LoRA was trained on captions written as `Manish says "<spoken line>"`. Keeping that exact form in your prompt
+gives the best likeness and lip sync.
 
 ## Repository guide
 
@@ -103,7 +102,7 @@ LipSyncLoRA/
 
 ## 1. Wan 2.1 lip-sync LoRA
 
-> **Video only.** The model makes a silent video of Manish mouthing the line. This was the first LoRA of the project.
+This LoRA makes video only: a silent video of Manish mouthing the line. It was the first LoRA of the project.
 
 ### Overview
 
@@ -198,7 +197,7 @@ model that makes video and audio together: LTX.
 
 ## 2. LTX 2.3 lip-sync LoRA
 
-> **Video + voice.** The model makes the video and Manish's speech together, in one pass.
+This LoRA makes video and voice: the model makes the video and Manish's speech together, in one pass.
 
 ### Overview
 
@@ -297,7 +296,7 @@ and clips could not be joined smoothly into a longer video. That led to LTX 2.5.
 
 ## 3. LTX 2.5 personal LoRA
 
-> **Video + voice, production quality.** Trained for 10,000 steps and used to make 10 finished videos.
+This LoRA makes video and voice at production quality. It was trained for 10,000 steps and used to make 10 finished videos.
 
 ### Overview
 
