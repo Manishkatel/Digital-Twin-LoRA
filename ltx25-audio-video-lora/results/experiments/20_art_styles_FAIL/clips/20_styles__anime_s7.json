@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "20_styles__anime_s7",
+ "seed": 7,
+ "frames": 113,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. Japanese anime style 2D animation, cel shading, clean line art, vivid colors. An anime version of Manish with spiky black hair, wearing a white T-shirt, stands on a school rooftop at sunset with a city behind him, framed from the chest up, and talks to the camera. He says \"This is my anime look.\"",
+ "seconds": 27.1,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\20_styles__anime_s7_00001_.mp4"
+}

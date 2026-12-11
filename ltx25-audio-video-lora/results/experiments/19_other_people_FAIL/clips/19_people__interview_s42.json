@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "19_people__interview_s42",
+ "seed": 42,
+ "frames": 153,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. A news reporter interviews Manish on a sidewalk, daylight. The reporter is a young blonde woman in a red blazer holding a microphone toward him on the left. Manish, wearing a dark grey sweater, stands on the right, both framed from the waist up. Manish talks to the reporter. He says \"Thanks for having me. Happy to be here.\"",
+ "seconds": 51.4,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\19_people__interview_s42_00001_.mp4"
+}

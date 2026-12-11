@@ -1,0 +1,20 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "lora": "personal_lora.safetensors",
+ "lora_strength": 1.0,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "fps": 30,
+ "sampler": "euler_ancestral",
+ "name": "19_people__three_coworkers_s7",
+ "seed": 7,
+ "frames": 137,
+ "width": 1024,
+ "height": 576,
+ "prompt": "Video. Manish stands with two coworkers at a construction site office table with blueprints, daylight, framed from the waist up. On the left is a tall Black man with a shaved head and a short black beard in a blue shirt. On the right is an older East Asian man with grey hair and glasses in a green polo shirt. Manish, in the middle wearing an orange hi-vis vest, talks to the camera. He says \"Alright team, let's go over the plan.\"",
+ "seconds": 30.0,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\19_people__three_coworkers_s7_00001_.mp4"
+}
