@@ -1,0 +1,52 @@
+01_construction_safety_v1
+=========================
+
+Construction safety talk v1: narrator (LTX 2.5 + LoRA, same anchor at start and end of every clip) over slides.
+
+Edited with compose.py from the clips below.
+Edit plan: script/timeline_final.json
+
+Every generated clip used in this video (in play order), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  01_L01_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Hi everyone, I'm Manish, and today we're talking about staying safe on a construction site."
+
+02  02_L02_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Most site injuries are preventable, and it starts with a few simple habits."
+
+03  03_L03_25flf_s123.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "First, always wear your hard hat, safety boots and a high visibility vest."
+
+04  04_L04_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Add safety glasses and gloves whenever you cut, grind or handle materials."
+
+05  05_L05_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Falls are the leading cause of serious injuries on construction sites."
+
+06  06_L06_25flf_s42.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Above six feet, use guardrails or a harness that is properly tied off."
+
+07  07_L07_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Inspect every ladder before you climb, and keep three points of contact."
+
+08  08_L08_25flf_s42.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Never use a scaffold that hasn't been checked and tagged by a competent person."
+
+09  09_L09_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Check power tools and cords for damage, and never remove a safety guard."
+
+10  10_L10_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Stay well clear of overhead power lines and moving equipment at all times."
+
+11  11_L11_25flf_s123.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Keep walkways clear, because trips and slips can happen in seconds."
+
+12  12_L12_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "If you see a hazard, stop, report it, and make sure it gets fixed."
+
+13  13_L13_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Safety is everyone's job, so look out for yourself and your team."
+
+14  14_L14_25flf_s7.mp4
+    Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame, facing the camera, head and shoulders in view, sitting still. Manish says "Thanks for watching, and let's make sure everyone goes home safe today."
