@@ -548,3 +548,44 @@ of the next are the same image, so there is no visible cut. The anchors used are
 | Guider, Sampler, Sigmas, Seed | How strongly the prompt is followed, the sampler and the 8 distilled steps | CFG 1 / 1, 8 steps |
 | Sample, Split video / audio, Remove guide frames | Runs the generation, then separates picture and sound and drops the helper frames | |
 | Decode video (tiled), Decode audio, Create video, Save Video | Turns the result into an MP4 with sound | 30 fps, H.264 |
+
+### Step by step
+
+1. **Write the script and split it into lines.** One line becomes one clip. Lines of 10 to 16 words (4 to 7 seconds)
+   work best; up to 11 seconds still worked. Reword words his generated voice says unclearly (for example "cable"
+   instead of "cord").
+2. **Work out each clip's length.** Seconds = words / 2.6 + 0.9. LTX needs 8k+1 frames, so at 30 fps a 6-second line
+   becomes 185 frames.
+3. **Write one prompt per line.** A fixed pose description, then one action, then the words:
+
+   ```
+   Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles,
+   waves, then raises his eyebrows. He says "Hey everyone, I'm Manish. And here's the fun part: this isn't really me talking."
+   ```
+
+   Quiet pause clips use "pauses silently with his mouth closed, smiles slightly".
+4. **Render 3 takes per line**: seeds 42 and 7 with euler_ancestral, and seed 123 with euler.
+5. **Pick the best take.** Run Whisper speech-to-text on each take and keep the one with the fewest word errors. If
+   that is a tie, prefer more mouth motion, then less flicker.
+6. **Fix the colour.** LTX 2.5 makes the lips slightly magenta; a small colour pass pulls them back to a natural red
+   and adds a mild warm white balance.
+7. **Join the clips.** Put the picked clips back to back in script order, with no gap. Ease the first 4 frames of each
+   clip in from the last frame of the previous one, and give each clip's audio a very short fade in and out so the
+   joins do not click. Insert the pause clips between slides or before an answer.
+8. **Add the graphics.** Slides, captions, name bars and tickers were drawn in Python and laid over or around the
+   clips; the model cannot write readable text on screen.
+
+Every finished video in [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos/) has a `_prompts.txt` listing its clips in play order with
+their full prompts, and a `clips/` folder with every clip and its `.json` settings record (prompt, seed, size,
+frames, LoRA, anchor), for example [`03_safety_quiz/clips/`](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/clips). To render one clip again,
+open the workflow and enter the values from its `.json`. To join clips without the original editing scripts, any video
+editor works, or ffmpeg:
+
+```
+# list.txt
+file '01_L01_s123.mp4'
+file '02_L02_s42.mp4'
+file '03_P3_s42.mp4'
+
+ffmpeg -f concat -safe 0 -i list.txt -c:v libx264 -crf 18 -c:a aac out.mp4
+```
