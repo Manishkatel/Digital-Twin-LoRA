@@ -1,0 +1,112 @@
+03_safety_quiz
+==============
+
+Interactive safety quiz "Spot the Safe Choice": narrator over quiz and reveal slides.
+
+Edited with compose.py with the quiz deck from slides_quiz.py from the clips below.
+Edit plan: script/timeline_v3.json
+
+Every generated clip used in this video (in play order), with its full prompt
+(settings for each clip are in clips/<clip>.txt and clips/<clip>.json):
+
+01  01_L01_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles brightly and waves at the camera with one hand, then says "Hey everyone, I'm Manish. Welcome to a quick construction site safety quiz." Manish keeps smiling while talking.
+
+02  02_L02_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up one open hand showing five fingers, then points at the camera and says "I'll ask five questions with four options each. Pick your answer before I reveal it." Manish nods at the end.
+
+03  03_P3_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small nod and a slight smile. No speech, quiet room.
+
+04  04_L03_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish raises one finger, then tilts his head curiously and asks "Question one. What must you wear before you step onto a construction site?" Manish raises his eyebrows.
+
+05  05_L04_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish counts the options on his fingers one by one while asking "Is it A, sneakers and a cap? B, a hard hat, safety boots and a hi-vis vest? C, just gloves? Or D, whatever feels comfortable?" Manish moves his head slightly with each option.
+
+06  06_P1_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, raises his eyebrows and waits, looking at the camera with a slight smile. No speech, quiet room.
+
+07  07_L05_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles widely, points to the side with confidence and nods, saying "The answer is B. This one is the best one, and you should always choose this one." Manish gives a thumbs up.
+
+08  08_L06_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish looks sincere, gestures with both hands while explaining, and says "Your hard hat, boots and vest protect you from falling objects, nails and moving vehicles." Manish nods firmly.
+
+09  09_P3_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small nod and a slight smile. No speech, quiet room.
+
+10  10_L07_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds one hand flat and raises it upward to show height, asking "Question two. At what height do you need fall protection on a construction site?" Manish raises his eyebrows.
+
+11  11_L08_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish counts the options on his fingers one by one while asking "A, two feet? B, six feet? C, fifteen feet? Or D, only when you're on the roof?" Manish tilts his head at the end.
+
+12  12_P1_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, raises his eyebrows and waits, looking at the camera with a slight smile. No speech, quiet room.
+
+13  13_L09_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish nods and holds up his hand, then shakes his head firmly and waves one hand dismissively, saying "It's B, six feet. Not fifteen, and definitely not only on the roof." Manish smiles at the end.
+
+14  14_L10_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish looks serious and gestures with one hand while explaining, saying "Above six feet, use guardrails, safety nets, or a harness tied off to a rated anchor." Manish nods slowly.
+
+15  15_P3_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small nod and a slight smile. No speech, quiet room.
+
+16  16_L11_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish raises his eyebrows and holds up one open hand, asking "Question three. How many points of contact should you keep when climbing a ladder?" Manish leans in slightly.
+
+17  17_L12_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up one finger, then two fingers, then three fingers, then shrugs, asking "A, one? B, two? C, three? Or D, it doesn't matter if you're quick?" Manish smiles a little.
+
+18  18_P1_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, raises his eyebrows and waits, looking at the camera with a slight smile. No speech, quiet room.
+
+19  19_L13_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles, holds up three fingers and nods confidently, saying "The answer is C, three points of contact, every single time." Manish gives a thumbs up.
+
+20  20_L14_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish gestures with both hands, showing hands and feet, while explaining "That means two hands and one foot, or two feet and one hand, on the ladder at all times." Manish nods.
+
+21  21_P3_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small nod and a slight smile. No speech, quiet room.
+
+22  22_L15_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish frowns slightly, looking concerned, and asks "Question four. You notice a power tool with a damaged cord. What should you do?" Manish tilts his head.
+
+23  23_L16_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish counts the options on his fingers one by one while asking "A, tag it out and report it? B, wrap it in tape? C, use it carefully? Or D, hand it to someone else?" Manish raises his eyebrows at the end.
+
+24  24_P1_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, raises his eyebrows and waits, looking at the camera with a slight smile. No speech, quiet room.
+
+25  25_L17_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish nods firmly, then shakes his head on the word never and wags one finger, saying "It's A. Tag it out and report it. Never tape it and keep working." Manish looks serious.
+
+26  26_L18_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish looks serious and gestures with one hand while explaining, saying "A damaged cord can shock or burn you, so take the tool out of service and tell your supervisor." Manish nods slowly.
+
+27  27_P3_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small nod and a slight smile. No speech, quiet room.
+
+28  28_L19_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up one finger, then shrugs with both hands open, looking curious, and asks "Last question. You spot a loose cable across a walkway. What do you do?" Manish leans in slightly.
+
+29  29_L20_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish counts the options on his fingers one by one while asking "A, step over it? B, ignore it, it's not your job? C, mention it at lunch? Or D, stop, report it and get it fixed?" Manish moves his head slightly with each option.
+
+30  30_P1_s42.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, raises his eyebrows and waits, looking at the camera with a slight smile. No speech, quiet room.
+
+31  31_L21_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles, points to the side with confidence and nods, saying "The answer is D. Stop, report it, and get it fixed. This one is the best one." Manish gives a thumbs up.
+
+32  32_L22_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish looks sincere, places one hand on his chest, then gestures outward, saying "Trips and falls happen in seconds, and keeping the site safe is everyone's job." Manish nods firmly.
+
+33  33_P3_s7.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pauses silently with his mouth closed, gives a small nod and a slight smile. No speech, quiet room.
+
+34  34_L23_s123.mp4
+    Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles warmly, raises his eyebrows, then gives a thumbs up and says "How many did you get right? Stay sharp, look out for each other, and go home safe today." Manish waves goodbye with one hand at the end.

@@ -1,0 +1,194 @@
+[
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/01_L01_s123.mp4",
+  "slide": 0,
+  "line": "Hey everyone, I'm Manish. Welcome to a quick construction site safety quiz."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/02_L02_s42.mp4",
+  "slide": 0,
+  "line": "I'll ask five questions with four options each. Pick your answer before I reveal it."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/03_P3_s42.mp4",
+  "slide": 1,
+  "line": null,
+  "pause": true,
+  "max_frames": 24
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/04_L03_s7.mp4",
+  "slide": 1,
+  "line": "Question one. What must you wear before you step onto a construction site?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/05_L04_s123.mp4",
+  "slide": 1,
+  "line": "Is it A, sneakers and a cap? B, a hard hat, safety boots and a hi-vis vest? C, just gloves? Or D, whatever feels comfortable?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/06_P1_s42.mp4",
+  "slide": 2,
+  "line": null,
+  "pause": true,
+  "max_frames": 39
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/07_L05_s123.mp4",
+  "slide": 3,
+  "line": "The answer is B. This one is the best one, and you should always choose this one."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/08_L06_s123.mp4",
+  "slide": 3,
+  "line": "Your hard hat, boots and vest protect you from falling objects, nails and moving vehicles."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/09_P3_s7.mp4",
+  "slide": 4,
+  "line": null,
+  "pause": true,
+  "max_frames": 24
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/10_L07_s7.mp4",
+  "slide": 4,
+  "line": "Question two. At what height do you need fall protection on a construction site?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/11_L08_s123.mp4",
+  "slide": 4,
+  "line": "A, two feet? B, six feet? C, fifteen feet? Or D, only when you're on the roof?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/12_P1_s7.mp4",
+  "slide": 5,
+  "line": null,
+  "pause": true,
+  "max_frames": 39
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/13_L09_s42.mp4",
+  "slide": 6,
+  "line": "It's B, six feet. Not fifteen, and definitely not only on the roof."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/14_L10_s42.mp4",
+  "slide": 6,
+  "line": "Above six feet, use guardrails, safety nets, or a harness tied off to a rated anchor."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/15_P3_s42.mp4",
+  "slide": 7,
+  "line": null,
+  "pause": true,
+  "max_frames": 24
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/16_L11_s7.mp4",
+  "slide": 7,
+  "line": "Question three. How many points of contact should you keep when climbing a ladder?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/17_L12_s7.mp4",
+  "slide": 7,
+  "line": "A, one? B, two? C, three? Or D, it doesn't matter if you're quick?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/18_P1_s42.mp4",
+  "slide": 8,
+  "line": null,
+  "pause": true,
+  "max_frames": 39
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/19_L13_s42.mp4",
+  "slide": 9,
+  "line": "The answer is C, three points of contact, every single time."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/20_L14_s123.mp4",
+  "slide": 9,
+  "line": "That means two hands and one foot, or two feet and one hand, on the ladder at all times."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/21_P3_s7.mp4",
+  "slide": 10,
+  "line": null,
+  "pause": true,
+  "max_frames": 24
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/22_L15_s123.mp4",
+  "slide": 10,
+  "line": "Question four. You notice a power tool with a damaged cord. What should you do?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/23_L16_s7.mp4",
+  "slide": 10,
+  "line": "A, tag it out and report it? B, wrap it in tape? C, use it carefully? Or D, hand it to someone else?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/24_P1_s7.mp4",
+  "slide": 11,
+  "line": null,
+  "pause": true,
+  "max_frames": 39
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/25_L17_s123.mp4",
+  "slide": 12,
+  "line": "It's A. Tag it out and report it. Never tape it and keep working."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/26_L18_s42.mp4",
+  "slide": 12,
+  "line": "A damaged cord can shock or burn you, so take the tool out of service and tell your supervisor."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/27_P3_s42.mp4",
+  "slide": 13,
+  "line": null,
+  "pause": true,
+  "max_frames": 24
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/28_L19_s7.mp4",
+  "slide": 13,
+  "line": "Last question. You spot a loose cable across a walkway. What do you do?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/29_L20_s7.mp4",
+  "slide": 13,
+  "line": "A, step over it? B, ignore it, it's not your job? C, mention it at lunch? Or D, stop, report it and get it fixed?"
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/30_P1_s42.mp4",
+  "slide": 14,
+  "line": null,
+  "pause": true,
+  "max_frames": 39
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/31_L21_s123.mp4",
+  "slide": 15,
+  "line": "The answer is D. Stop, report it, and get it fixed. This one is the best one."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/32_L22_s7.mp4",
+  "slide": 15,
+  "line": "Trips and falls happen in seconds, and keeping the site safe is everyone's job."
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/33_P3_s7.mp4",
+  "slide": 16,
+  "line": null,
+  "pause": true,
+  "max_frames": 24
+ },
+ {
+  "clip": "videos/03_construction_safety_quiz/clips/34_L23_s123.mp4",
+  "slide": 16,
+  "line": "How many did you get right? Stay sharp, look out for each other, and go home safe today."
+ }
+]

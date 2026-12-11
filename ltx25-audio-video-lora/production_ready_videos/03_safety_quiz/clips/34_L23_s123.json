@@ -1,0 +1,23 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "lora": "personal_lora_000008750.safetensors",
+ "lora_strength": 1.0,
+ "flf": "ANCHOR_v4.png",
+ "flf_strength": 1.0,
+ "flf_end_strength": 1.0,
+ "name": "L23_s123",
+ "seed": 123,
+ "sampler": "euler",
+ "frames": 233,
+ "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles warmly, raises his eyebrows, then gives a thumbs up and says \"How many did you get right? Stay sharp, look out for each other, and go home safe today.\" Manish waves goodbye with one hand at the end.",
+ "seconds": 102.4,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\L23_s123_00001_.mp4"
+}

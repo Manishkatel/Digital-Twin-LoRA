@@ -1,0 +1,23 @@
+{
+ "version": "2.5",
+ "two_stage": false,
+ "dual_cfg": true,
+ "cfg": 1,
+ "audio_cfg": 1,
+ "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0",
+ "width": 1280,
+ "height": 704,
+ "fps": 30,
+ "lora": "personal_lora_000008750.safetensors",
+ "lora_strength": 1.0,
+ "flf": "ANCHOR_v4.png",
+ "flf_strength": 1.0,
+ "flf_end_strength": 1.0,
+ "name": "L22_s7",
+ "seed": 7,
+ "sampler": "euler_ancestral",
+ "frames": 185,
+ "prompt": "Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish looks sincere, places one hand on his chest, then gestures outward, saying \"Trips and falls happen in seconds, and keeping the site safe is everyone's job.\" Manish nods firmly.",
+ "seconds": 84.2,
+ "comfy_file": "C:\\Users\\Manish\\AppData\\Local\\Comfy-Desktop\\ComfyUI-Shared\\output\\ltxexp\\L22_s7_00001_.mp4"
+}
