@@ -1,20 +1,23 @@
-<div align="center">
+# Manish Digital-Twin LoRAs
 
-# Manish Digital-Twin-LoRAs
+Three character LoRAs, for LTX-Video 2.5, LTX-Video 2.3 and Wan 2.1, that turn a line of text into a video of Manish
+saying it. The LTX LoRAs make his voice together with the picture; the Wan LoRA makes silent video. The LTX 2.5 LoRA
+was used to make the ten finished videos below, each one built from many short generated clips joined together.
 
-**Three character LoRAs that turn a line of text into a video of Manish saying it.**
+## Finished videos
 
-LTX-Video 2.5 &nbsp;|&nbsp; LTX-Video 2.3 &nbsp;|&nbsp; Wan 2.1
+Ten finished videos made with the LTX 2.5 LoRA. Every shot of Manish in them is generated, voice included. Click a
+picture to open the video (with sound). Each video's folder in
+[`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) also has its script, the prompt of every
+clip and the clips themselves.
 
-![LTX 2.5](https://img.shields.io/badge/LTX_2.5-video_+_voice-2ea043)
-![LTX 2.3](https://img.shields.io/badge/LTX_2.3-video_+_voice-1f6feb)
-![Wan 2.1](https://img.shields.io/badge/Wan_2.1-video_only-6c757d)
-![ComfyUI](https://img.shields.io/badge/ComfyUI-core_nodes_only-f0883e)
-![ai-toolkit](https://img.shields.io/badge/trained_with-ai--toolkit-8250df)
-
-</div>
-
----
+| | |
+|:---:|:---:|
+| [<img src="ltx25-audio-video-lora/images/thumbnails/01_construction_safety_v1.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/01_construction_safety_v1/01_construction_safety_v1.mp4)<br>**01. Construction safety talk**, 1:25<br>Narrator over slides | [<img src="ltx25-audio-video-lora/images/thumbnails/02_construction_safety_v2.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/02_construction_safety_v2/02_construction_safety_v2.mp4)<br>**02. Construction safety talk, v2**, 1:35<br>The same talk with natural pauses between lines |
+| [<img src="ltx25-audio-video-lora/images/thumbnails/03_safety_quiz.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/03_safety_quiz.mp4)<br>**03. Safety quiz**, 3:01<br>Interactive quiz "Spot the Safe Choice" | [<img src="ltx25-audio-video-lora/images/thumbnails/04_what_is_a_lora.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/04_what_is_a_lora/04_what_is_a_lora.mp4)<br>**04. What is a LoRA?**, 3:10<br>Explainer |
+| [<img src="ltx25-audio-video-lora/images/thumbnails/05_hard_hat_talk_podcast.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/05_hard_hat_talk_podcast/05_hard_hat_talk_podcast.mp4)<br>**05. Hard Hat Talk podcast**, 1:41<br>Two of him on a split-screen call | [<img src="ltx25-audio-video-lora/images/thumbnails/06_hard_hat_talk_reacts.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/06_hard_hat_talk_reacts/06_hard_hat_talk_reacts.mp4)<br>**06. Hard Hat Talk reacts**, 1:16<br>The host reacts to generated safety "fail" scenes |
+| [<img src="ltx25-audio-video-lora/images/thumbnails/07_site_news_tonight.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/07_site_news_tonight/07_site_news_tonight.mp4)<br>**07. Site News Tonight**, 1:23<br>TV news bulletin with an anchor and a field reporter | [<img src="ltx25-audio-video-lora/images/thumbnails/08_safety_walk_vlog.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/08_safety_walk_vlog/08_safety_walk_vlog.mp4)<br>**08. Safety walk vlog**, 1:22<br>Walk-and-talk |
+| [<img src="ltx25-audio-video-lora/images/thumbnails/09_night_before_inspection.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/09_night_before_inspection/09_night_before_inspection.mp4)<br>**09. Night before inspection**, 1:18<br>3D cartoon story | [<img src="ltx25-audio-video-lora/images/thumbnails/10_wheres_my_helmet.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/10_wheres_my_helmet/10_wheres_my_helmet.mp4)<br>**10. Where's my helmet?**, 0:50<br>Kids cartoon with a baby voice |
 
 ## What this project is
 
@@ -260,14 +263,7 @@ Every spoken line was checked with Whisper speech-to-text. Full list: [experimen
 
 ### Results: finished videos
 
-These are 8 of the finished videos made with the LTX 2.5 LoRA; all 10 are in
-[`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos). Click a picture to open the video.
-Each folder also has the script, the prompt of every clip and the clips themselves.
-
-| | | | |
-|:---:|:---:|:---:|:---:|
-| [![](ltx25-audio-video-lora/images/thumbnails/03_safety_quiz.jpg)](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/03_safety_quiz.mp4)<br>**03. Safety quiz**<br>"Spot the Safe Choice" | [![](ltx25-audio-video-lora/images/thumbnails/04_what_is_a_lora.jpg)](ltx25-audio-video-lora/production_ready_videos/04_what_is_a_lora/04_what_is_a_lora.mp4)<br>**04. What is a LoRA?**<br>explainer | [![](ltx25-audio-video-lora/images/thumbnails/05_hard_hat_talk_podcast.jpg)](ltx25-audio-video-lora/production_ready_videos/05_hard_hat_talk_podcast/05_hard_hat_talk_podcast.mp4)<br>**05. Hard Hat Talk podcast**<br>two of him on a call | [![](ltx25-audio-video-lora/images/thumbnails/06_hard_hat_talk_reacts.jpg)](ltx25-audio-video-lora/production_ready_videos/06_hard_hat_talk_reacts/06_hard_hat_talk_reacts.mp4)<br>**06. Hard Hat Talk reacts**<br>reacting to safety fails |
-| [![](ltx25-audio-video-lora/images/thumbnails/07_site_news_tonight.jpg)](ltx25-audio-video-lora/production_ready_videos/07_site_news_tonight/07_site_news_tonight.mp4)<br>**07. Site News Tonight**<br>TV news bulletin | [![](ltx25-audio-video-lora/images/thumbnails/08_safety_walk_vlog.jpg)](ltx25-audio-video-lora/production_ready_videos/08_safety_walk_vlog/08_safety_walk_vlog.mp4)<br>**08. Safety walk vlog**<br>walk-and-talk | [![](ltx25-audio-video-lora/images/thumbnails/09_night_before_inspection.jpg)](ltx25-audio-video-lora/production_ready_videos/09_night_before_inspection/09_night_before_inspection.mp4)<br>**09. Night before inspection**<br>3D cartoon story | [![](ltx25-audio-video-lora/images/thumbnails/10_wheres_my_helmet.jpg)](ltx25-audio-video-lora/production_ready_videos/10_wheres_my_helmet/10_wheres_my_helmet.mp4)<br>**10. Where's my helmet?**<br>kids cartoon, baby voice |
+All 10 finished videos are shown at the [top of this page](#finished-videos).
 
 ---
 
