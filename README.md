@@ -137,6 +137,68 @@ file '03_P3_s42.mp4'
 ffmpeg -f concat -safe 0 -i list.txt -c:v libx264 -crf 18 -c:a aac out.mp4
 ```
 
+## Sample clips
+
+Four single clips from each LoRA, each made from one prompt in one render. The previews are short silent GIFs;
+click one to open the full clip (the LTX clips have sound). The caption is the line the prompt asked for.
+
+### LTX 2.5
+
+Video with voice, 8 sampling steps. Clips from the [33 experiments](ltx25-audio-video-lora/results/experiments/README.md).
+
+<table>
+<tr>
+<td width="25%"><a href="ltx25-audio-video-lora/results/experiments/09_backgrounds/clips/9_backgrounds__cafe_s42.mp4"><img src="previews/ltx25_cafe.gif" width="200"></a></td>
+<td width="25%"><a href="ltx25-audio-video-lora/results/experiments/03_facial_expressions/clips/3_faces__laugh_s42.mp4"><img src="previews/ltx25_laugh.gif" width="200"></a></td>
+<td width="25%"><a href="ltx25-audio-video-lora/results/experiments/13_props_and_actions/clips/13_props__coffee_s7.mp4"><img src="previews/ltx25_coffee.gif" width="200"></a></td>
+<td width="25%"><a href="ltx25-audio-video-lora/results/experiments/08_languages/clips/8_languages__spanish_s123.mp4"><img src="previews/ltx25_spanish.gif" width="200"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><sub>In a cafe: &quot;Hi, I'm Manish. Welcome to my channel.&quot;</sub></td>
+<td width="25%" align="center"><sub>A big laugh: &quot;Ha ha, no way! That's so funny.&quot;</sub></td>
+<td width="25%" align="center"><sub>Sips coffee: &quot;Okay, now I'm awake.&quot;</sub></td>
+<td width="25%" align="center"><sub>In Spanish: &quot;Hola, me llamo Manish. Mucho gusto.&quot;</sub></td>
+</tr>
+</table>
+
+### LTX 2.3
+
+Video with voice, 864x480, 30 steps.
+
+<table>
+<tr>
+<td width="25%"><a href="ltx23-audio-video-lora/results/result_1.mp4"><img src="previews/ltx23_result_1.gif" width="200"></a></td>
+<td width="25%"><a href="ltx23-audio-video-lora/results/result_3.mp4"><img src="previews/ltx23_result_3.gif" width="200"></a></td>
+<td width="25%"><a href="ltx23-audio-video-lora/results/result_4.mp4"><img src="previews/ltx23_result_4.gif" width="200"></a></td>
+<td width="25%"><a href="ltx23-audio-video-lora/results/result_5.mp4"><img src="previews/ltx23_result_5.gif" width="200"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><sub>&quot;I got lots of classes today, so I will see you all in the evening.&quot;</sub></td>
+<td width="25%" align="center"><sub>&quot;Welcome to my LinkedIn guys.&quot;</sub></td>
+<td width="25%" align="center"><sub>&quot;Hello guys, I am Manish Katel&quot;</sub></td>
+<td width="25%" align="center"><sub>&quot;Today I am going to show you my new project.&quot;</sub></td>
+</tr>
+</table>
+
+### Wan 2.1
+
+Silent video, 832x480, 30 steps.
+
+<table>
+<tr>
+<td width="25%"><a href="wan21-video-lora/results/result_1.mp4"><img src="previews/wan21_result_1.gif" width="200"></a></td>
+<td width="25%"><a href="wan21-video-lora/results/result_3.mp4"><img src="previews/wan21_result_3.gif" width="200"></a></td>
+<td width="25%"><a href="wan21-video-lora/results/result_4.mp4"><img src="previews/wan21_result_4.gif" width="200"></a></td>
+<td width="25%"><a href="wan21-video-lora/results/result_5.mp4"><img src="previews/wan21_result_5.gif" width="200"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><sub>&quot;Welcome to my portfolio website.&quot;</sub></td>
+<td width="25%" align="center"><sub>&quot;This is a beautiful world&quot;</sub></td>
+<td width="25%" align="center"><sub>&quot;I got a wonderful life.&quot;</sub></td>
+<td width="25%" align="center"><sub>&quot;Video model takes lots of resources.&quot;</sub></td>
+</tr>
+</table>
+
 ---
 
 ## What this project is
