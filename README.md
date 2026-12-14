@@ -19,6 +19,126 @@ clip and the clips themselves.
 | [<img src="ltx25-audio-video-lora/images/thumbnails/07_site_news_tonight.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/07_site_news_tonight/07_site_news_tonight.mp4)<br>**07. Site News Tonight**, 1:23<br>TV news bulletin with an anchor and a field reporter | [<img src="ltx25-audio-video-lora/images/thumbnails/08_safety_walk_vlog.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/08_safety_walk_vlog/08_safety_walk_vlog.mp4)<br>**08. Safety walk vlog**, 1:22<br>Walk-and-talk |
 | [<img src="ltx25-audio-video-lora/images/thumbnails/09_night_before_inspection.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/09_night_before_inspection/09_night_before_inspection.mp4)<br>**09. Night before inspection**, 1:18<br>3D cartoon story | [<img src="ltx25-audio-video-lora/images/thumbnails/10_wheres_my_helmet.jpg" width="400">](ltx25-audio-video-lora/production_ready_videos/10_wheres_my_helmet/10_wheres_my_helmet.mp4)<br>**10. Where's my helmet?**, 0:50<br>Kids cartoon with a baby voice |
 
+## How to use these LoRAs
+
+Everything runs in [ComfyUI](https://github.com/comfyanonymous/ComfyUI) with core nodes only, so there are no custom
+nodes to install. Everything here was tested on ComfyUI 0.42.5 with an NVIDIA RTX 4090 (24 GB).
+
+1. Install ComfyUI.
+2. Download the base model files for the LoRA you want (table below) and put them in the matching `ComfyUI/models/`
+   folders.
+3. Put the LoRA file in `ComfyUI/models/loras/`. The LoRA weights are not in this repository,
+   for privacy reasons.
+4. Open the workflow: drag its `.json` file from the LoRA's `comfyui/` folder into the ComfyUI window.
+5. Write the line Manish should say and press Run.
+
+| | LTX 2.5 | LTX 2.3 | Wan 2.1 |
+|---|---|---|---|
+| LoRA file | `personal_lora.safetensors` | `lip_sync_lora.safetensors` | `my_first_lora_v1.safetensors` |
+| Workflow | [`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json) (plus 3 others) | [`ltx23_lipsync_lora.json`](ltx23-audio-video-lora/comfyui/ltx23_lipsync_lora.json) | [`lip_sync_lora.json`](wan21-video-lora/comfyui/lip_sync_lora.json) |
+| Diffusion model | `ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors` | `ltx-2.3-22b-dev.safetensors` (fp8_e4m3fn) | `wan2.1_t2v_1.3B_fp16.safetensors` |
+| Text encoder | `gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors` | `gemma_3_12B_it_bf16.safetensors` | `umt5_xxl_fp8_e4m3fn_scaled.safetensors` |
+| VAE | `ltx-2.5-video-vae-bf16.safetensors`, `ltx-2.5-audio-vae-bf16.safetensors` | `ltx-2.3_video_vae_bf16.safetensors`, LTX audio VAE | `wan_2.1_vae.safetensors` |
+| LoRA strength | 1.0 | 1.0 | 1.3 |
+| Sampling | euler_ancestral, 8 distilled steps, CFG 1 / 1 | Euler, 30 steps, CFG 4 | uni_pc / simple, 30 steps, CFG 4.5, shift 8 |
+| Size | 1280x704, 30 fps | 864x480, 81 frames, 16 fps | 832x480, 33 frames, 16 fps |
+| Output | video with voice | video with voice | silent video |
+
+The full list of model paths for each LoRA is in its section further down:
+[LTX 2.5](#1-ltx-25-personal-lora), [LTX 2.3](#2-ltx-23-lip-sync-lora), [Wan 2.1](#3-wan-21-lip-sync-lora).
+
+### Prompt format
+
+Every LoRA was trained on captions written as `Manish says "<spoken line>"`. Keeping that form in the prompt gives the
+best likeness and lip sync. For LTX 2.5, describe the shot first, then the action, then the line:
+
+```
+Webcam video. Manish sits at home in front of a plain cream wall, facing the camera, framed from the chest up.
+He wears a plain white T-shirt. Soft natural indoor light. Manish smiles and talks to the camera.
+He says "Hi, I'm Manish. Welcome to my channel."
+```
+
+In the LTX 2.3 workflow, type only the words (no quotes) in the SPOKEN LINE box; the workflow wraps them as
+`Manish says "<your words>"`. In the LTX 2.5 workflows, edit the text of the positive prompt node.
+
+## Reproducing the videos
+
+The finished videos are 50 seconds to 3 minutes long, but the model can only make a few seconds at a time. So none of
+them is a single render. Each one is many short clips, one spoken line each (about 4 to 11 seconds), generated
+separately and then joined.
+
+The key to making the joins invisible is the **anchor image**: one still picture of Manish pinned to the **first and
+the last frame** of every clip. Every clip starts on that picture, talks and moves freely in the middle, and comes back
+to the same picture at the end. When the clips are placed back to back, the last frame of one clip and the first frame
+of the next are the same image, so there is no visible cut. The anchors used are in
+[`anchor_images/`](ltx25-audio-video-lora/anchor_images), with a table of which video used which.
+
+### What you need
+
+- ComfyUI with LTX 2.5 distilled (int8), the Gemma 4 12B text encoder and the LTX 2.5 video and audio VAEs, as in the
+  [LTX 2.5 section](#1-ltx-25-personal-lora).
+- The personal LoRA in `models/loras/` (not included in this repository).
+- The anchor image for the video, copied into `ComfyUI/input/`.
+- The workflow [`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json).
+
+### The workflow, part by part
+
+| Part | What it does | Setting used |
+|---|---|---|
+| Load LTX 2.5 + Personal LoRA | Loads the video model and adds Manish's face, movement and voice | LTX 2.5 22B distilled int8, LoRA 1.0 |
+| Text encoder, Prompt, Negative prompt | Turns the prompt into conditioning for the model | Gemma 4 12B |
+| Conditioning | Tells the model the frame rate so mouth and speech move at the right speed | 30 fps |
+| Video size / length, Audio latent | The empty video and soundtrack to be filled in; the voice is generated with the picture | 1280x704, 8k+1 frames |
+| Anchor image, Resize, Preprocess | Loads the anchor and prepares it like a video frame | lanczos, compression 18 |
+| Pin first frame, Pin last frame | Pins the anchor at frame 0 and at the last frame | strength 1.0 at both ends |
+| Join video + audio latents | Generates picture and sound together, which keeps the lips in sync | |
+| Guider, Sampler, Sigmas, Seed | How strongly the prompt is followed, the sampler and the 8 distilled steps | CFG 1 / 1, 8 steps |
+| Sample, Split video / audio, Remove guide frames | Runs the generation, then separates picture and sound and drops the helper frames | |
+| Decode video (tiled), Decode audio, Create video, Save Video | Turns the result into an MP4 with sound | 30 fps, H.264 |
+
+### Step by step
+
+1. **Write the script and split it into lines.** One line becomes one clip. Lines of 10 to 16 words (4 to 7 seconds)
+   work best; up to 11 seconds still worked. Reword words his generated voice says unclearly (for example "cable"
+   instead of "cord").
+2. **Work out each clip's length.** Seconds = words / 2.6 + 0.9. LTX needs 8k+1 frames, so at 30 fps a 6-second line
+   becomes 185 frames.
+3. **Write one prompt per line.** A fixed pose description, then one action, then the words:
+
+   ```
+   Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles,
+   waves, then raises his eyebrows. He says "Hey everyone, I'm Manish. And here's the fun part: this isn't really me talking."
+   ```
+
+   Quiet pause clips use "pauses silently with his mouth closed, smiles slightly".
+4. **Render 3 takes per line**: seeds 42 and 7 with euler_ancestral, and seed 123 with euler.
+5. **Pick the best take.** Run Whisper speech-to-text on each take and keep the one with the fewest word errors. If
+   that is a tie, prefer more mouth motion, then less flicker.
+6. **Fix the colour.** LTX 2.5 makes the lips slightly magenta; a small colour pass pulls them back to a natural red
+   and adds a mild warm white balance.
+7. **Join the clips.** Put the picked clips back to back in script order, with no gap. Ease the first 4 frames of each
+   clip in from the last frame of the previous one, and give each clip's audio a very short fade in and out so the
+   joins do not click. Insert the pause clips between slides or before an answer.
+8. **Add the graphics.** Slides, captions, name bars and tickers were drawn in Python and laid over or around the
+   clips; the model cannot write readable text on screen.
+
+Every finished video in [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos/) has a `_prompts.txt` listing its clips in play order with
+their full prompts, and a `clips/` folder with every clip and its `.json` settings record (prompt, seed, size,
+frames, LoRA, anchor), for example [`03_safety_quiz/clips/`](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/clips). To render one clip again,
+open the workflow and enter the values from its `.json`. To join clips without the original editing scripts, any video
+editor works, or ffmpeg:
+
+```
+# list.txt
+file '01_L01_s123.mp4'
+file '02_L02_s42.mp4'
+file '03_P3_s42.mp4'
+
+ffmpeg -f concat -safe 0 -i list.txt -c:v libx264 -crf 18 -c:a aac out.mp4
+```
+
+---
+
 ## What this project is
 
 A **LoRA** is a small add-on file that teaches a big video model something new without retraining the whole model.
@@ -67,7 +187,6 @@ LTX 2.5 was chosen for the finished videos.
 
 ## Contents
 
-- [How to use these LoRAs](#how-to-use-these-loras)
 - [Repository guide](#repository-guide)
 - [1. LTX 2.5 personal LoRA](#1-ltx-25-personal-lora)
 - [2. LTX 2.3 lip-sync LoRA](#2-ltx-23-lip-sync-lora)
@@ -75,21 +194,7 @@ LTX 2.5 was chosen for the finished videos.
 - [Comparison and evaluation](#comparison-and-evaluation)
 - [Known limitations](#known-limitations)
 - [Notes](#notes)
-- [Reproducing the long videos](#reproducing-the-long-videos)
 - [Citation](#citation)
-
-## How to use these LoRAs
-
-Everything runs in [ComfyUI](https://github.com/comfyanonymous/ComfyUI) with **core nodes only** (no custom nodes to install).
-
-1. **Install ComfyUI.** Everything here was tested on ComfyUI 0.42.5 with an NVIDIA RTX 4090 (24 GB).
-2. **Download the base model files** listed in the LoRA's section below and put them in ComfyUI's `models/` folders.
-3. **Put the LoRA file** in `models/loras/`. The LoRA weights are not in this repository (GitHub allows at most 100 MB per file).
-4. **Open the workflow**: drag the LoRA's `.json` file from its `comfyui/` folder into the ComfyUI window.
-5. **Write the line** Manish should say, in the form `Manish says "<your words>"`, and press **Run**.
-
-Note: every LoRA was trained on captions written as `Manish says "<spoken line>"`. Keeping that exact form in your prompt
-gives the best likeness and lip sync.
 
 ## Repository guide
 
@@ -548,84 +653,6 @@ The LoRAs work well for short talking-head clips, but they have clear limits. Ea
 - **Every generated video has its recipe next to it**: a `.txt` (and usually a `.json`) with the exact prompt, seed and settings.
 - **Hardware**: generation was done on an NVIDIA RTX 4090 (24 GB) with ComfyUI 0.42.5. The LTX 2.3 LoRA was trained on an NVIDIA A100 80 GB.
 - **Training tool**: [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit) for all three LoRAs.
-
----
-
-## Reproducing the long videos
-
-The finished videos are 50 seconds to 3 minutes long, but the model can only make a few seconds at a time. So none of
-them is a single render. Each one is many short clips, one spoken line each (about 4 to 11 seconds), generated
-separately and then joined.
-
-The key to making the joins invisible is the **anchor image**: one still picture of Manish pinned to the **first and
-the last frame** of every clip. Every clip starts on that picture, talks and moves freely in the middle, and comes back
-to the same picture at the end. When the clips are placed back to back, the last frame of one clip and the first frame
-of the next are the same image, so there is no visible cut. The anchors used are in
-[`anchor_images/`](ltx25-audio-video-lora/anchor_images), with a table of which video used which.
-
-### What you need
-
-- ComfyUI with LTX 2.5 distilled (int8), the Gemma 4 12B text encoder and the LTX 2.5 video and audio VAEs, as in the
-  [LTX 2.5 section](#1-ltx-25-personal-lora).
-- The personal LoRA in `models/loras/` (not included in this repository).
-- The anchor image for the video, copied into `ComfyUI/input/`.
-- The workflow [`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json).
-
-### The workflow, part by part
-
-| Part | What it does | Setting used |
-|---|---|---|
-| Load LTX 2.5 + Personal LoRA | Loads the video model and adds Manish's face, movement and voice | LTX 2.5 22B distilled int8, LoRA 1.0 |
-| Text encoder, Prompt, Negative prompt | Turns the prompt into conditioning for the model | Gemma 4 12B |
-| Conditioning | Tells the model the frame rate so mouth and speech move at the right speed | 30 fps |
-| Video size / length, Audio latent | The empty video and soundtrack to be filled in; the voice is generated with the picture | 1280x704, 8k+1 frames |
-| Anchor image, Resize, Preprocess | Loads the anchor and prepares it like a video frame | lanczos, compression 18 |
-| Pin first frame, Pin last frame | Pins the anchor at frame 0 and at the last frame | strength 1.0 at both ends |
-| Join video + audio latents | Generates picture and sound together, which keeps the lips in sync | |
-| Guider, Sampler, Sigmas, Seed | How strongly the prompt is followed, the sampler and the 8 distilled steps | CFG 1 / 1, 8 steps |
-| Sample, Split video / audio, Remove guide frames | Runs the generation, then separates picture and sound and drops the helper frames | |
-| Decode video (tiled), Decode audio, Create video, Save Video | Turns the result into an MP4 with sound | 30 fps, H.264 |
-
-### Step by step
-
-1. **Write the script and split it into lines.** One line becomes one clip. Lines of 10 to 16 words (4 to 7 seconds)
-   work best; up to 11 seconds still worked. Reword words his generated voice says unclearly (for example "cable"
-   instead of "cord").
-2. **Work out each clip's length.** Seconds = words / 2.6 + 0.9. LTX needs 8k+1 frames, so at 30 fps a 6-second line
-   becomes 185 frames.
-3. **Write one prompt per line.** A fixed pose description, then one action, then the words:
-
-   ```
-   Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles,
-   waves, then raises his eyebrows. He says "Hey everyone, I'm Manish. And here's the fun part: this isn't really me talking."
-   ```
-
-   Quiet pause clips use "pauses silently with his mouth closed, smiles slightly".
-4. **Render 3 takes per line**: seeds 42 and 7 with euler_ancestral, and seed 123 with euler.
-5. **Pick the best take.** Run Whisper speech-to-text on each take and keep the one with the fewest word errors. If
-   that is a tie, prefer more mouth motion, then less flicker.
-6. **Fix the colour.** LTX 2.5 makes the lips slightly magenta; a small colour pass pulls them back to a natural red
-   and adds a mild warm white balance.
-7. **Join the clips.** Put the picked clips back to back in script order, with no gap. Ease the first 4 frames of each
-   clip in from the last frame of the previous one, and give each clip's audio a very short fade in and out so the
-   joins do not click. Insert the pause clips between slides or before an answer.
-8. **Add the graphics.** Slides, captions, name bars and tickers were drawn in Python and laid over or around the
-   clips; the model cannot write readable text on screen.
-
-Every finished video in [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos/) has a `_prompts.txt` listing its clips in play order with
-their full prompts, and a `clips/` folder with every clip and its `.json` settings record (prompt, seed, size,
-frames, LoRA, anchor), for example [`03_safety_quiz/clips/`](ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/clips). To render one clip again,
-open the workflow and enter the values from its `.json`. To join clips without the original editing scripts, any video
-editor works, or ffmpeg:
-
-```
-# list.txt
-file '01_L01_s123.mp4'
-file '02_L02_s42.mp4'
-file '03_P3_s42.mp4'
-
-ffmpeg -f concat -safe 0 -i list.txt -c:v libx264 -crf 18 -c:a aac out.mp4
-```
 
 ---
 
