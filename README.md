@@ -249,6 +249,11 @@ LTX 2.5 was chosen for the finished videos.
 
 ## Contents
 
+- [Finished videos](#finished-videos)
+- [How to use these LoRAs](#how-to-use-these-loras)
+- [Reproducing the videos](#reproducing-the-videos)
+- [Sample clips](#sample-clips)
+- [What this project is](#what-this-project-is)
 - [Repository guide](#repository-guide)
 - [1. LTX 2.5 personal LoRA](#1-ltx-25-personal-lora)
 - [2. LTX 2.3 lip-sync LoRA](#2-ltx-23-lip-sync-lora)
@@ -281,7 +286,8 @@ Digital-Twin-LoRA/
 ├── ltx23-audio-video-lora/       # 2. LTX 2.3 LoRA (video + voice)
 ├── wan21-video-lora/             # 3. Wan 2.1 LoRA (video only)
 │
-└── comparison/                   LTX 2.3 vs LTX 2.5 measurements
+├── comparison/                   LTX 2.3 vs LTX 2.5 measurements
+└── previews/                     short GIF previews used in the Sample clips section
 ```
 
 | Folder | What you will find | Start with |
@@ -294,6 +300,7 @@ Digital-Twin-LoRA/
 | [`ltx25-audio-video-lora/production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos) | Finished videos with their script, prompts and every clip used | [its README](ltx25-audio-video-lora/production_ready_videos/README.md) |
 | [`ltx25-audio-video-lora/anchor_images/`](ltx25-audio-video-lora/anchor_images) | The 14 anchor pictures pinned to the first / last frame of clips, and what each was used for | [its README](ltx25-audio-video-lora/anchor_images/README.md) |
 | [`comparison/`](comparison) | Settings records, contact sheets and scores comparing LTX 2.3 and LTX 2.5 | [its README](comparison/README.md) |
+| [`previews/`](previews) | 320 px GIF previews of the sample clips, each linking to its MP4 | the [Sample clips](#sample-clips) section |
 
 ---
 
