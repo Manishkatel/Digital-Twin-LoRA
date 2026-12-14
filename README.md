@@ -27,6 +27,15 @@ You write the line he should say, and the model makes the video:
 Manish says "I am doing my assignment today."
 ```
 
+<div align="center">
+
+[![What is a LoRA? Watch the explainer](ltx25-audio-video-lora/images/thumbnails/04_what_is_a_lora.jpg)](ltx25-audio-video-lora/production_ready_videos/04_what_is_a_lora/04_what_is_a_lora.mp4)
+
+**See it first:** in this explainer, every word Manish says and every frame of him was made by the LTX 2.5 LoRA.
+Click the picture to watch it with sound.
+
+</div>
+
 The project has three LoRAs. LTX 2.5 is the main result. The project began with Wan 2.1 and moved on to LTX 2.3
 before reaching it:
 
@@ -61,6 +70,7 @@ LTX 2.5 was chosen for the finished videos.
 - [2. LTX 2.3 lip-sync LoRA](#2-ltx-23-lip-sync-lora)
 - [3. Wan 2.1 lip-sync LoRA](#3-wan-21-lip-sync-lora)
 - [Comparison and evaluation](#comparison-and-evaluation)
+- [Known limitations](#known-limitations)
 - [Notes](#notes)
 - [Reproducing the long videos](#reproducing-the-long-videos)
 - [Citation](#citation)
@@ -515,6 +525,24 @@ Details: [benchmarks README](ltx25-audio-video-lora/results/benchmarks/README.md
 the only one that keeps talking naturally when the first and last frames are pinned. That last point is what made the
 10 finished videos possible: every narrator clip starts and ends on the same pose, so the clips cut together into one
 smooth video.
+
+---
+
+## Known limitations
+
+The LoRAs work well for short talking-head clips, but they have clear limits. Each one is tracked as an open
+[GitHub issue](https://github.com/Manishkatel/Digital-Twin-LoRA/issues); comments and ideas are welcome there.
+
+| Limitation | In short | Issue |
+|---|---|:---:|
+| Long single takes | Speech breaks down past about 30 seconds in one prompt, so long videos are built from short clips | [#2](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/2) |
+| Joining clips | Lighting, head position or voice tone can jump where two clips meet | [#3](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/3) |
+| Hardware and speed | On an RTX 4090, long videos only fit at 640x352 and 16 fps, and training took about 38 hours | [#4](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/4) |
+| Lip sync | Good for normal English speech, but slips with fast speech, singing and other languages | [#5](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/5) |
+| Voice | Less stable for cartoon voices, strong emotions and other languages | [#6](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/6) |
+| Dataset | Trained on about 20 clips of one person; untested on other people or recording setups | [#7](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/7) |
+| Ethics and consent | A realistic digital twin of a real person can be misused; use it only with the subject's consent | [#8](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/8) |
+| Evaluation | A full, systematic evaluation is not finished yet | [#9](https://github.com/Manishkatel/Digital-Twin-LoRA/issues/9) |
 
 ---
 
