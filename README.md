@@ -98,6 +98,43 @@ Silent video, 832x480, 30 steps.
 </tr>
 </table>
 
+## What is in this repository
+
+```
+Digital-Twin-LoRA/
+├── README.md
+├── previews/                          # GIF previews used in this README
+├── ltx25-audio-video-lora/            # LTX-Video 2.5 LoRA: video + voice (the main one)
+│   ├── README.md                      # training settings, workflows and final recipe
+│   ├── dataset/                       # 19 talking clips + caption .txt files
+│   ├── training/                      # ai-toolkit config and training log
+│   ├── comfyui/                       # 5 ComfyUI workflows (UI + API format), each with a .txt on its use
+│   ├── images/                        # loss graph, workflow pictures, video thumbnails
+│   ├── anchor_images/                 # 14 first/last-frame anchor pictures and what each was used for
+│   ├── results/
+│   │   ├── experiments/               # 33 experiments (01_head_movement ... 33_lipsync_to_given_audio)
+│   │   ├── benchmarks/                # render time by resolution, fps and steps on an RTX 4090
+│   │   └── settings_sweeps/           # sweeps that picked the final settings (records + contact sheets)
+│   └── production_ready_videos/       # 10 finished videos, each with script, prompts and clips
+├── ltx23-audio-video-lora/            # LTX-Video 2.3 LoRA: video + voice
+│   ├── dataset/                       # character_lora_dataset.zip
+│   ├── training/                      # lip_sync_lora.yaml, training samples (zip)
+│   ├── comfyui/                       # ltx23_lipsync_lora.json
+│   ├── images/                        # workflow picture, training screenshot
+│   └── results/                       # 6 sample clips (.mp4 + .gif)
+├── wan21-video-lora/                  # Wan 2.1 LoRA: silent video
+│   ├── dataset/                       # resized_character_dataset.zip
+│   ├── training/                      # my_first_lora_v1.yaml, training samples (zip)
+│   ├── comfyui/                       # lip_sync_lora.json
+│   ├── images/                        # workflow picture, training screenshot
+│   └── results/                       # 6 sample clips (.mp4 + .gif)
+└── comparison/                        # LTX 2.3 vs LTX 2.5 with the same LoRA
+    ├── README.md
+    ├── comfyui/                       # LTX 2.3 text-to-video workflow
+    ├── ltx23_settings_sweeps/         # LTX 2.3 sweep rounds r1-r3 and the production test
+    └── ltx23_vs_ltx25_first_last_frame/  # first + last frame anchor test on both models
+```
+
 ## Reproducing the pipeline
 
 ### 1. Record the dataset
