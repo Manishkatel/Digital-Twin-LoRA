@@ -104,6 +104,7 @@ Silent video, 832x480, 30 steps.
 Digital-Twin-LoRA/
 ├── README.md
 ├── previews/                          # GIF previews used in this README
+├── presentations/                     # project slide decks, named by date (2026-11-17 to 2026-12-08)
 ├── ltx25-audio-video-lora/            # LTX-Video 2.5 LoRA: video + voice (the main one)
 │   ├── README.md                      # training settings, workflows and final recipe
 │   ├── dataset/                       # 19 talking clips + caption .txt files
