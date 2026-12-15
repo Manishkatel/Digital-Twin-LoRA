@@ -188,7 +188,8 @@ Digital-Twin-LoRA/
 
 - Put the LoRA in `ComfyUI/models/loras/` and the base model files in the matching `ComfyUI/models/` folders.
 - Drag the workflow `.json` into ComfyUI, write the line, press Run. Core nodes only, tested on ComfyUI 0.42.5 with
-  an RTX 4090.
+  an RTX 4090. For LTX 2.5 there are four workflows with different inputs: see step 5 for which one to use and
+  what to change.
 
   | | LTX 2.5 | LTX 2.3 | Wan 2.1 |
   |---|---|---|---|
@@ -208,18 +209,144 @@ Digital-Twin-LoRA/
   He says "Hi, I'm Manish. Welcome to my channel."
   ```
 
-### 5. Make a long video (LTX 2.5)
+### 5. Generate with LTX 2.5: which workflow, and what to change
+
+The four LTX 2.5 workflows are **not** used the same way. They share the same models, LoRA and 8-step sampling, but
+each one takes a different input and is good for a different job:
+
+| Workflow | Input you give it | What you get | Use it for |
+|---|---|---|---|
+| [`ltx25_text_to_video.json`](ltx25-audio-video-lora/comfyui/ltx25_text_to_video.json) | a prompt only | a clip with voice; the scene comes from the prompt | quick tests, new scenes, outfits, places, cartoon style |
+| [`ltx25_image_to_video.json`](ltx25-audio-video-lora/comfyui/ltx25_image_to_video.json) | a prompt + one anchor image on the **first** frame | a clip with voice that starts exactly on your image | a fixed starting look (same room, framing, light) |
+| [`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json) | a prompt + one anchor image on the **first and last** frame | a clip with voice that starts and ends on the same pose | every clip of a long video, so the clips join with no jump |
+| [`ltx25_lipsync_to_audio.json`](ltx25-audio-video-lora/comfyui/ltx25_lipsync_to_audio.json) | a prompt + an audio file (song or recorded voice) | a clip whose mouth follows your audio; the audio is kept as it is | lip sync to a song or to a real recording |
+
+Each workflow also has an `_api.json` copy (for scripts) and a `.txt` that lists every setting of a real take made with
+it. A picture of each graph is in [`images/`](ltx25-audio-video-lora/images).
+
+#### Set up once
+
+1. Install a recent ComfyUI (tested on 0.42.5, RTX 4090 24 GB). Only core nodes are used, so no custom nodes are
+   needed. If a node shows red, update ComfyUI.
+2. Put these files in `ComfyUI/models/` (the names must match, or re-pick them in the loader nodes):
+
+   | Folder | File |
+   |---|---|
+   | `diffusion_models/` | `ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors` |
+   | `text_encoders/` | `gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors` |
+   | `vae/` | `ltx-2.5-video-vae-bf16.safetensors` and `ltx-2.5-audio-vae-bf16.safetensors` |
+   | `loras/` | your trained LoRA (ours is `personal_lora.safetensors`) |
+
+3. Copy the anchor images you want to use into `ComfyUI/input/`. The workflows were saved with the images' old
+   names (`ANCHOR_v4.png`, `ANCHOR_web.png`), so after copying, click each anchor / start image node and pick the
+   new file. Do the same for the audio file in the lip sync workflow.
+
+#### Anchor images
+
+An anchor image is a still frame of you, in the room, outfit and framing you want. Use one of ours as a pattern, or
+take a frame from one of your own clips (or from a good generated clip) at the size you will render. All 14 are in
+[`anchor_images/`](ltx25-audio-video-lora/anchor_images), with what each was used for.
+
+<table>
+<tr>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/narrator_quiz_and_explainer.png" width="200"></td>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/webcam_room_experiments.png" width="200"></td>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/news_desk_anchor.png" width="200"></td>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/news_field_reporter.png" width="200"></td>
+</tr>
+<tr>
+<td width="25%" align="center"><sub><code>narrator_quiz_and_explainer.png</code>, 1280x704: the anchored workflow, videos 03 and 04</sub></td>
+<td width="25%" align="center"><sub><code>webcam_room_experiments.png</code>, 1024x576: the image-to-video workflow, experiments</sub></td>
+<td width="25%" align="center"><sub><code>news_desk_anchor.png</code>, 1024x576: studio anchor, video 07</sub></td>
+<td width="25%" align="center"><sub><code>news_field_reporter.png</code>, 1024x576: field reporter, video 07</sub></td>
+</tr>
+<tr>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/podcast_host.png" width="140"></td>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/podcast_site_guest.png" width="140"></td>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/narrator_construction_safety_v1.png" width="200"></td>
+<td width="25%"><img src="ltx25-audio-video-lora/anchor_images/cartoon_avatar_square.png" width="140"></td>
+</tr>
+<tr>
+<td width="25%" align="center"><sub><code>podcast_host.png</code>, 640x704: podcast host, videos 05 and 06</sub></td>
+<td width="25%" align="center"><sub><code>podcast_site_guest.png</code>, 640x704: on-site guest, video 05</sub></td>
+<td width="25%" align="center"><sub><code>narrator_construction_safety_v1.png</code>, 1280x704: video 01</sub></td>
+<td width="25%" align="center"><sub><code>cartoon_avatar_square.png</code>, 768x768: cartoon avatar loops</sub></td>
+</tr>
+</table>
+
+#### What to change in each run
+
+Node names below are the titles you see on the nodes when you open the workflow in ComfyUI.
+
+| What | Node | Rule |
+|---|---|---|
+| The line and the scene | **Prompt** | describe the shot, then the action, then `He says "<your line>"`. Keep the trigger name (`Manish`) |
+| Video size | **Video size / length**: width, height | multiples of 32, e.g. 1280x704 or 1024x576. With an anchor image, use the image's size and set the same size in its **Resize ...** node |
+| Clip length | **Video size / length**: length, **and** **Audio latent (same length)**: frames_number | both must be the same number, and it must be 8k+1 (97, 129, 153, 185, 241 ...). Seconds = frames / 30 |
+| Seed | **Seed** | we used 42 and 7 with euler_ancestral, and 123 with euler (set in **Sampler**) |
+| LoRA strength | **Personal LoRA** (also pick your LoRA file here) | 1.0 for realistic video; 0.5 for cartoon styles |
+| Anchor strength | **Pin first frame** / **Pin last frame**, or **Image to video (first frame)** | 1.0. Lower lets the first / last frame drift from the image |
+| Output name | **Save Video** | any prefix; files go to `ComfyUI/output/` |
+
+Leave the sampler, the 8 manual sigmas and the dual CFG (1 / 1) as they are: they belong to the distilled model.
+
+#### Workflow by workflow
+
+**Text to video** ([`ltx25_text_to_video.json`](ltx25-audio-video-lora/comfyui/ltx25_text_to_video.json))
+1. Open the workflow, write your prompt in **Prompt**, and set size, length (the same number in both length fields) and seed.
+2. Run. A 4.3 s clip at 1024x576 takes about 42 s on an RTX 4090.
+
+**Image to video** ([`ltx25_image_to_video.json`](ltx25-audio-video-lora/comfyui/ltx25_image_to_video.json))
+1. Pick your anchor in **Start image (first frame)**, for example `webcam_room_experiments.png`.
+2. Set the video size to the image's size in both **Video size / length** and **Resize start image**.
+3. Write a prompt that matches the image (same room, clothes and framing) and run. Only the first frame is fixed;
+   the clip can move freely after that.
+
+**Anchored talking head** ([`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json))
+1. Pick the **same** image in **Anchor image (first frame)** and **Anchor image (last frame)**, for example
+   `narrator_quiz_and_explainer.png`.
+2. Set the size to the image's size in **Video size / length**, **Resize first-frame anchor** and
+   **Resize last-frame anchor**.
+3. Write the prompt as a person sitting still in that same shot who talks, for example:
+
+   ```
+   Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles,
+   waves, then raises his eyebrows. He says "Hey everyone, I'm Manish."
+   ```
+
+4. Set the length from the line (see step 6) and run. A 6.2 s clip at 1280x704 takes about 84 s. The guide frames are
+   cut off again after sampling (**Remove guide frames**), so the output length is the one you set.
+
+**Lip sync to audio** ([`ltx25_lipsync_to_audio.json`](ltx25-audio-video-lora/comfyui/ltx25_lipsync_to_audio.json))
+1. Put your audio file (`.wav` or `.mp3`) in `ComfyUI/input/` and pick it in **Audio to lip-sync**.
+2. Set the length to match the audio: frames = seconds x 30, rounded up to the next 8k+1, in both length fields.
+   Longer audio is cut; trim it to the part you want first.
+3. Describe the look and the singing or talking in **Prompt**; you do not need a `He says` line, because the words come
+   from your audio. Our example is a cartoon song at LoRA 0.5 and video CFG 4 (in **Guider (video / audio CFG)**); for a realistic clip use
+   LoRA 1.0 and video CFG 1.
+4. Run. The audio is held fixed (**Mask 0** + **Keep audio fixed**), so it comes out unchanged and only the picture is generated.
+
+### 6. Make a long video (LTX 2.5)
 
 - Split the script into lines of 10 to 16 words. One line = one clip.
-- Clip length in seconds = words / 2.6 + 0.9. Frames must be 8k+1 (a 6 s line at 30 fps = 185 frames).
-- Use [`ltx25_anchored_talking_head.json`](ltx25-audio-video-lora/comfyui/ltx25_anchored_talking_head.json) with
-  one anchor image of you, from [`anchor_images/`](ltx25-audio-video-lora/anchor_images), pinned to the first and
-  last frame of every clip (strength 1.0). Every clip then starts and ends on the same pose, so the joins do not show.
+- Clip length in seconds = words / 2.6 + 0.9. Turn it into frames (seconds x 30) and round up to the next 8k+1
+  (a 6 s line at 30 fps = 185 frames).
+- Render every line with the **anchored talking head** workflow above and the **same anchor image** for every clip
+  (strength 1.0 on the first and last frame). Every clip then starts and ends on the same pose, so the joins do not
+  show. Use a different anchor only when the shot really changes, for example the news desk and the field reporter.
 - Render 3 takes per line: seeds 42 and 7 with euler_ancestral, seed 123 with euler.
 - Keep the take with the fewest Whisper speech-to-text word errors; on a tie, more mouth motion, then less flicker.
 - Pull the slightly magenta lips back to red with a small colour pass.
 - Join the clips in order with no gap, easing the first 4 frames of each clip in and fading each clip's audio in and
   out briefly. With ffmpeg:
+
+  `list.txt` names the clips in play order, one per line:
+
+  ```
+  file 'L01_s42.mp4'
+  file 'L02_s7.mp4'
+  file 'L03_s42.mp4'
+  ```
 
   ```
   ffmpeg -f concat -safe 0 -i list.txt -c:v libx264 -crf 18 -c:a aac out.mp4
