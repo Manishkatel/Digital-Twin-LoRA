@@ -1,4 +1,4 @@
-# 33 experiments with the LTX 2.5 personal LoRA
+# 34 experiments with the LTX 2.5 personal LoRA
 
 Each folder holds the showcase reel for that experiment and a `clips/` folder with every take shown in the reel.
 Next to every video there is:
@@ -44,3 +44,4 @@ Setup for experiments 1-29: LTX 2.5 distilled (int8), `personal_lora.safetensors
 | 31 | [`31_cartoon_voice/`](31_cartoon_voice) | Baby / boy / toddler voices by prompt and LoRA strength, plus pitch-shifted versions. |
 | 32 | [`32_portfolio_avatar_loops/`](32_portfolio_avatar_loops) | Seamless 768x768 website avatar loops (idle, wave, wink, tongue, talk). |
 | 33 | [`33_lipsync_to_given_audio/`](33_lipsync_to_given_audio) | Mouth follows a given song (audio_in): audio is kept, only the picture is generated. |
+| 34 | [`34_photo_anchor_lora_off_vs_on/`](34_photo_anchor_lora_off_vs_on) | A real photo on the first and last frame keeps his look even with the LoRA off (likeness 0.89-0.92 off vs 0.90-0.92 on, all words correct), but the voice is not his and the face moves less without the LoRA. |

@@ -43,7 +43,7 @@ click one to open the full clip (the LTX clips have sound). The caption is the l
 
 ### LTX 2.5
 
-Video with voice, 8 sampling steps. Clips from the [33 experiments](ltx25-audio-video-lora/results/experiments/README.md).
+Video with voice, 8 sampling steps. Clips from the [34 experiments](ltx25-audio-video-lora/results/experiments/README.md).
 
 <table>
 <tr>
@@ -113,7 +113,7 @@ Digital-Twin-LoRA/
 │   ├── images/                        # loss graph, workflow pictures, video thumbnails
 │   ├── anchor_images/                 # 14 first/last-frame anchor pictures and what each was used for
 │   ├── results/
-│   │   ├── experiments/               # 33 experiments (01_head_movement ... 33_lipsync_to_given_audio)
+│   │   ├── experiments/               # 34 experiments (01_head_movement ... 34_photo_anchor_lora_off_vs_on)
 │   │   ├── benchmarks/                # render time by resolution, fps and steps on an RTX 4090
 │   │   └── settings_sweeps/           # sweeps that picked the final settings (records + contact sheets)
 │   └── production_ready_videos/       # 10 finished videos, each with script, prompts and clips

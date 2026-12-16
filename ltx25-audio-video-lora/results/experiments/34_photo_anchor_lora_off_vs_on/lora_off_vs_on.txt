@@ -1,0 +1,5 @@
+Showcase reel: 6 takes of the same line played one after another, labelled: first the 3 takes with the LoRA OFF
+(seeds 42, 7, 123), then the 3 takes with the LoRA ON at 1.0 (seeds 42, 7, 123). Every take has the real photo
+anchor_real_photo.png pinned on the first and last frame. Sound is each take's own generated audio.
+The clips in this reel are in clips/, each with a .json (exact settings) and a .txt (prompt + settings).
+Workflows: workflow_lora_off_api.json (nolora takes) and workflow_lora_on_api.json (lora takes) in this folder.

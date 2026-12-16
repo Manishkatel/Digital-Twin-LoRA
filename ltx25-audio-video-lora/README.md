@@ -15,7 +15,7 @@ Manish sits in the middle of the webcam frame, facing the camera, head and shoul
 | `training/training_log.txt` | Training run: checkpoints and loss every 250 steps |
 | `comfyui/` | The 4 LTX 2.5 ComfyUI workflows used (API format), each with a `.txt` saying what it was used for |
 | `images/` | Training loss graph and a picture of each ComfyUI workflow graph |
-| `results/experiments/` | 33 experiments: what the LoRA can and cannot do, every clip with its prompt and settings |
+| `results/experiments/` | 34 experiments: what the LoRA can and cannot do, every clip with its prompt and settings |
 | `results/benchmarks/` | Render time by resolution, frame rate and steps on an RTX 4090 |
 | `results/settings_sweeps/` | The sweeps that chose the final settings (records and contact sheets) |
 | `production_ready_videos/` | 10 finished videos, each with its script, prompts and the clips it was cut from |
@@ -67,8 +67,9 @@ sharpness / mouth-motion scores.
 
 ## Results
 
-- [`results/experiments/`](results/experiments): 33 experiments (head movement, hands, emotions, languages, scenes,
-  clothing, two of me, singing, failure cases, cartoon style, cartoon voices, website avatar loops, lip sync to a song)
+- [`results/experiments/`](results/experiments): 34 experiments (head movement, hands, emotions, languages, scenes,
+  clothing, two of me, singing, failure cases, cartoon style, cartoon voices, website avatar loops, lip sync to a song,
+  a real photo as the anchor with the LoRA off)
 - [`results/benchmarks/`](results/benchmarks): 480p in 17 s to 1440p in 7 min for a 5 s clip
 - [`production_ready_videos/`](production_ready_videos): 10 finished videos
 
