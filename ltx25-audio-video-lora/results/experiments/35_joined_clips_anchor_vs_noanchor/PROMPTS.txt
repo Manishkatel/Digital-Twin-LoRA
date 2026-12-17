@@ -1,0 +1,47 @@
+PROMPTS for joined_with_anchor.mp4 and joined_without_anchor.mp4
+Same prompt per clip in both versions (seed 42). Only difference: the anchor version pins ANCHOR_v4.png as first and last frame.
+
+L01 (305 frames, 10.2 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles and gives a small wave with one hand. He says "Hi everyone, I'm Manish. Today we're talking about one of the biggest dangers on any building site: working at height."
+
+L02 (345 frames, 11.5 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish nods slowly and gestures with one open hand. He says "Ladders, scaffolds, roofs and open edges. Most falls happen from less than three metres, so even a short climb deserves your full attention."
+
+L03 (409 frames, 13.6 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish smiles warmly and tilts his head slightly. He says "Whether you're new on site or you've done this for years, these are worth hearing again. Let's go through five simple habits that keep you safe up there."
+
+L04 (265 frames, 8.8 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up one finger. He says "Number one: check your ladder before you climb. Look for bent rails, missing feet and loose steps."
+
+L05 (241 frames, 8.0 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish gestures downward with a flat hand, then nods. He says "Set it on firm, level ground, about one metre out for every four metres up."
+
+L06 (385 frames, 12.8 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up two fingers. He says "Number two: keep three points of contact. That means two hands and one foot, or two feet and one hand, on the ladder at all times."
+
+L07 (177 frames, 5.9 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish pats his hip, then shakes his head. He says "Carry your tools in a belt, never in your hands."
+
+L08 (249 frames, 8.3 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up three fingers. He says "Number three: never use a scaffold that has not been inspected. Look for the green tag."
+
+L09 (97 frames, 3.2 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish shakes his head firmly. He says "No tag, no climb."
+
+L10 (329 frames, 11.0 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up four fingers. He says "Number four: guard every open edge and every hole in the floor. Use guardrails or a solid cover that is clearly marked."
+
+L11 (409 frames, 13.6 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish raises his eyebrows and points at the camera. He says "If you lift a cover to do your job, put it back before you walk away. A hole you forget about is a trap for the next person."
+
+L12 (425 frames, 14.2 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish holds up five fingers. He says "Number five: when there is no guardrail, wear a harness and clip it to a proper anchor point. A harness that is not clipped on does nothing for you."
+
+L13 (265 frames, 8.8 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish tilts his head and opens both hands. He says "And finally, if the weather turns windy or wet, come down and wait. The job can wait."
+
+L14 (241 frames, 8.0 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish puts a hand on his chest and smiles. He says "You can't be replaced. Share this with someone on your crew who works up high."
+
+L15 (177 frames, 5.9 s)
+Manish sits in the middle of the webcam frame, facing the camera, head and shoulders in view. Manish gives a thumbs up and smiles. He says "Stay safe up there, and I'll see you next time."
