@@ -45,3 +45,5 @@ Setup for experiments 1-29: LTX 2.5 distilled (int8), `personal_lora.safetensors
 | 32 | [`32_portfolio_avatar_loops/`](32_portfolio_avatar_loops) | Seamless 768x768 website avatar loops (idle, wave, wink, tongue, talk). |
 | 33 | [`33_lipsync_to_given_audio/`](33_lipsync_to_given_audio) | Mouth follows a given song (audio_in): audio is kept, only the picture is generated. |
 | 34 | [`34_photo_anchor_lora_off_vs_on/`](34_photo_anchor_lora_off_vs_on) | A real photo on the first and last frame keeps his look even with the LoRA off (likeness 0.89-0.92 off vs 0.90-0.92 on, all words correct), but the voice is not his and the face moves less without the LoRA. |
+| 36 | [`36_seedvr2_upscaler/`](36_seedvr2_upscaler) | SeedVR2 7B video upscaler: lips, teeth and beard clearly sharper (x1.5 on 1280x704 clips, x3 on the 60 s video), but the mouth movement does not change. |
+| 37 | [`37_latentsync_lipsync/`](37_latentsync_lipsync) | LatentSync 1.6 redraws the mouth from the audio, so it follows the words; the new mouth is a little softer than SeedVR2 alone. |
