@@ -33,6 +33,10 @@ Judged by eye on sample frames. Lip sync was not measured.
 - The lips come out a little pinker, and fast mouth movement is still slightly soft.
 - The redo took about 9 min for 60 s on an RTX 4090, not counting LatentSync and SeedVR2.
 
+## Full workflow
+
+Every step from the prompt to this video, with the ComfyUI files: [`workflow/`](workflow).
+
 ## Scripts
 
 - `face_redo.py` - the crop, re-render and paste-back, through the ComfyUI API. The ComfyUI folder path is set at the top.
