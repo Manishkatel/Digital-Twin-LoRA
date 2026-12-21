@@ -113,7 +113,7 @@ Digital-Twin-LoRA/
 │   ├── images/                        # loss graph, workflow pictures, video thumbnails
 │   ├── anchor_images/                 # 14 first/last-frame anchor pictures and what each was used for
 │   ├── results/
-│   │   ├── experiments/               # 37 experiments (01_head_movement ... 37_latentsync_lipsync)
+│   │   ├── experiments/               # 38 experiments (01_head_movement ... 38_face_crop_and_redo)
 │   │   ├── benchmarks/                # render time by resolution, fps and steps on an RTX 4090
 │   │   └── settings_sweeps/           # sweeps that picked the final settings (records + contact sheets)
 │   └── production_ready_videos/       # 10 finished videos, each with script, prompts and clips
