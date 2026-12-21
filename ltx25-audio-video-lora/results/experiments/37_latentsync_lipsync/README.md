@@ -25,6 +25,7 @@ LatentSync 1.6, with mouth close-ups underneath. Made with `side_by_side_3way.py
 
 ## Results
 
-- The mouth now follows the audio, including through the section where the speech loops.
+- The mouth is redrawn from the audio, so its shapes change with the words. This was judged by eye on sample frames; lip
+  sync was not measured.
 - The redrawn mouth is cleaner and steadier, but a little softer than SeedVR2 alone and shows fewer teeth.
 - 60 s at 1920x1056 took about 9 min on an RTX 4090 (94 chunks of 16 frames).
