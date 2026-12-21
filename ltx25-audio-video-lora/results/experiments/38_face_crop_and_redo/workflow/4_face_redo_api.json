@@ -1,0 +1,271 @@
+{
+  "lv": {
+    "class_type": "LoadVideo",
+    "inputs": {
+      "file": "input_piece.mp4"
+    },
+    "is_changed": [
+      1797716187.8504508
+    ]
+  },
+  "gv": {
+    "class_type": "GetVideoComponents",
+    "inputs": {
+      "video": [
+        "lv",
+        0
+      ]
+    }
+  },
+  "unet": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "lora": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "unet",
+        0
+      ],
+      "lora_name": "personal_lora.safetensors",
+      "strength_model": 1.0
+    }
+  },
+  "clip": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    }
+  },
+  "vae": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+    }
+  },
+  "avae": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+    }
+  },
+  "pos": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "clip",
+        0
+      ],
+      "text": "Close-up of Manish's face as he talks to the camera, sharp detailed lips and teeth."
+    }
+  },
+  "neg": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "clip",
+        0
+      ],
+      "text": "blurry face, blurry mouth, smeared lips, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, flickering, morphing face, different person, cartoon, cgi, low quality"
+    }
+  },
+  "cond": {
+    "class_type": "LTXVConditioning",
+    "inputs": {
+      "positive": [
+        "pos",
+        0
+      ],
+      "negative": [
+        "neg",
+        0
+      ],
+      "frame_rate": 25.0
+    }
+  },
+  "venc": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": [
+        "gv",
+        0
+      ],
+      "vae": [
+        "vae",
+        0
+      ]
+    }
+  },
+  "ain": {
+    "class_type": "LoadAudio",
+    "inputs": {
+      "audio": "input_piece.wav"
+    },
+    "is_changed": [
+      "3be023891f7abd5c2c576c43973d889a4d970f15d84547abdfd014546e87aa99"
+    ]
+  },
+  "aenc": {
+    "class_type": "LTXVAudioVAEEncode",
+    "inputs": {
+      "audio": [
+        "ain",
+        0
+      ],
+      "audio_vae": [
+        "avae",
+        0
+      ]
+    }
+  },
+  "amask": {
+    "class_type": "SolidMask",
+    "inputs": {
+      "value": 0.0,
+      "width": 8,
+      "height": 8
+    }
+  },
+  "aset": {
+    "class_type": "SetLatentNoiseMask",
+    "inputs": {
+      "samples": [
+        "aenc",
+        0
+      ],
+      "mask": [
+        "amask",
+        0
+      ]
+    }
+  },
+  "av": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "venc",
+        0
+      ],
+      "audio_latent": [
+        "aset",
+        0
+      ]
+    }
+  },
+  "guider": {
+    "class_type": "LTXVDualCFGGuider",
+    "inputs": {
+      "model": [
+        "lora",
+        0
+      ],
+      "positive": [
+        "cond",
+        0
+      ],
+      "negative": [
+        "cond",
+        1
+      ],
+      "video_cfg": 1.0,
+      "audio_cfg": 1.0
+    }
+  },
+  "sampler": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler"
+    }
+  },
+  "sig": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "0.725, 0.4219, 0.0"
+    }
+  },
+  "noise": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 42
+    }
+  },
+  "s1": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "noise",
+        0
+      ],
+      "guider": [
+        "guider",
+        0
+      ],
+      "sampler": [
+        "sampler",
+        0
+      ],
+      "sigmas": [
+        "sig",
+        0
+      ],
+      "latent_image": [
+        "av",
+        0
+      ]
+    }
+  },
+  "sep": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "s1",
+        0
+      ]
+    }
+  },
+  "dec": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "samples": [
+        "sep",
+        0
+      ],
+      "vae": [
+        "vae",
+        0
+      ],
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 16
+    }
+  },
+  "vid": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "dec",
+        0
+      ],
+      "fps": 25.0
+    }
+  },
+  "save": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "vid",
+        0
+      ],
+      "filename_prefix": "video/face_redo",
+      "format": "auto",
+      "format.codec": "auto"
+    }
+  }
+}

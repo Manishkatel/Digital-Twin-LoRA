@@ -1,0 +1,370 @@
+{
+  "unet": {
+    "class_type": "UNETLoader",
+    "inputs": {
+      "unet_name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "weight_dtype": "default"
+    }
+  },
+  "clip": {
+    "class_type": "CLIPLoader",
+    "inputs": {
+      "clip_name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "type": "ltxv",
+      "device": "default"
+    }
+  },
+  "vae": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ltx-2.5-video-vae-bf16.safetensors"
+    }
+  },
+  "avae": {
+    "class_type": "VAELoader",
+    "inputs": {
+      "vae_name": "ltx-2.5-audio-vae-bf16.safetensors"
+    }
+  },
+  "lora": {
+    "class_type": "LoraLoaderModelOnly",
+    "inputs": {
+      "model": [
+        "unet",
+        0
+      ],
+      "lora_name": "personal_lora.safetensors",
+      "strength_model": 1.0
+    }
+  },
+  "pos": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "clip",
+        0
+      ],
+      "text": "Manish, bareheaded in a plain white t-shirt, sits in the middle of the webcam frame against a plain cream wall, facing the camera, head and shoulders in view. He wears no safety gear and holds nothing. This is one continuous shot with no cuts, and he stays in the same seat the whole time. He talks calmly and clearly, with small natural head movements, and pauses for a moment between topics. Manish smiles and gives a small wave with one hand. He says \"Hi everyone, I'm Manish. Today we're talking about one of the biggest dangers on any building site: working at height. Ladders, scaffolds, roofs and open edges. Most falls happen from less than three metres, so even a short climb deserves your full attention. Whether you're new on site or you've done this for years, these are worth hearing again. Let's go through five simple habits that keep you safe up there.\" Manish pauses briefly, then holds up one finger. He says \"Number one: check your ladder before you climb. Look for bent rails, missing feet and loose steps. Set it on firm, level ground, about one metre out for every four metres up.\" Manish holds up two fingers. He says \"Number two: keep three points of contact. That means two hands and one foot, or two feet and one hand, on the ladder at all times. Carry your tools in a belt, never in your hands.\""
+    }
+  },
+  "neg": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "clip": [
+        "clip",
+        0
+      ],
+      "text": "blurry face, distorted mouth, warped lips, extra teeth, deformed teeth, fused teeth, asymmetrical mouth, flickering, frozen mouth, out of sync lips, morphing face, different person, cartoon, cgi, low quality, watermark, text, subtitles"
+    }
+  },
+  "cond": {
+    "class_type": "LTXVConditioning",
+    "inputs": {
+      "positive": [
+        "pos",
+        0
+      ],
+      "negative": [
+        "neg",
+        0
+      ],
+      "frame_rate": 16.0
+    }
+  },
+  "vlat": {
+    "class_type": "EmptyLTXVLatentVideo",
+    "inputs": {
+      "width": 640,
+      "height": 352,
+      "length": 961,
+      "batch_size": 1
+    }
+  },
+  "gAimg": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "ANCHOR_v4.png"
+    },
+    "is_changed": [
+      "359c42a034b1fa4c7e2f988e9d9172c5e6c5a55cd4c7df37ada4dc66737f281f"
+    ]
+  },
+  "gAsc": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "gAimg",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 352,
+      "crop": "center"
+    }
+  },
+  "gApre": {
+    "class_type": "LTXVPreprocess",
+    "inputs": {
+      "image": [
+        "gAsc",
+        0
+      ],
+      "img_compression": 18
+    }
+  },
+  "gA": {
+    "class_type": "LTXVAddGuide",
+    "inputs": {
+      "positive": [
+        "cond",
+        0
+      ],
+      "negative": [
+        "cond",
+        1
+      ],
+      "vae": [
+        "vae",
+        0
+      ],
+      "latent": [
+        "vlat",
+        0
+      ],
+      "image": [
+        "gApre",
+        0
+      ],
+      "frame_idx": 0,
+      "strength": 1.0
+    }
+  },
+  "gBimg": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "ANCHOR_v4.png"
+    },
+    "is_changed": [
+      "359c42a034b1fa4c7e2f988e9d9172c5e6c5a55cd4c7df37ada4dc66737f281f"
+    ]
+  },
+  "gBsc": {
+    "class_type": "ImageScale",
+    "inputs": {
+      "image": [
+        "gBimg",
+        0
+      ],
+      "upscale_method": "lanczos",
+      "width": 640,
+      "height": 352,
+      "crop": "center"
+    }
+  },
+  "gBpre": {
+    "class_type": "LTXVPreprocess",
+    "inputs": {
+      "image": [
+        "gBsc",
+        0
+      ],
+      "img_compression": 18
+    }
+  },
+  "gB": {
+    "class_type": "LTXVAddGuide",
+    "inputs": {
+      "positive": [
+        "gA",
+        0
+      ],
+      "negative": [
+        "gA",
+        1
+      ],
+      "vae": [
+        "vae",
+        0
+      ],
+      "latent": [
+        "gA",
+        2
+      ],
+      "image": [
+        "gBpre",
+        0
+      ],
+      "frame_idx": -1,
+      "strength": 1.0
+    }
+  },
+  "alat": {
+    "class_type": "LTXVEmptyLatentAudio",
+    "inputs": {
+      "frames_number": 961,
+      "frame_rate": 16,
+      "batch_size": 1,
+      "audio_vae": [
+        "avae",
+        0
+      ]
+    }
+  },
+  "av": {
+    "class_type": "LTXVConcatAVLatent",
+    "inputs": {
+      "video_latent": [
+        "gB",
+        2
+      ],
+      "audio_latent": [
+        "alat",
+        0
+      ]
+    }
+  },
+  "guider": {
+    "class_type": "LTXVDualCFGGuider",
+    "inputs": {
+      "model": [
+        "lora",
+        0
+      ],
+      "positive": [
+        "gB",
+        0
+      ],
+      "negative": [
+        "gB",
+        1
+      ],
+      "video_cfg": 1.0,
+      "audio_cfg": 1.0
+    }
+  },
+  "sampler": {
+    "class_type": "KSamplerSelect",
+    "inputs": {
+      "sampler_name": "euler_ancestral"
+    }
+  },
+  "sig": {
+    "class_type": "ManualSigmas",
+    "inputs": {
+      "sigmas": "1.0, 0.99375, 0.9875, 0.98125, 0.975, 0.909375, 0.725, 0.421875, 0.0"
+    }
+  },
+  "noise": {
+    "class_type": "RandomNoise",
+    "inputs": {
+      "noise_seed": 42
+    }
+  },
+  "s1": {
+    "class_type": "SamplerCustomAdvanced",
+    "inputs": {
+      "noise": [
+        "noise",
+        0
+      ],
+      "guider": [
+        "guider",
+        0
+      ],
+      "sampler": [
+        "sampler",
+        0
+      ],
+      "sigmas": [
+        "sig",
+        0
+      ],
+      "latent_image": [
+        "av",
+        0
+      ]
+    }
+  },
+  "sep": {
+    "class_type": "LTXVSeparateAVLatent",
+    "inputs": {
+      "av_latent": [
+        "s1",
+        0
+      ]
+    }
+  },
+  "crop": {
+    "class_type": "LTXVCropGuides",
+    "inputs": {
+      "positive": [
+        "gB",
+        0
+      ],
+      "negative": [
+        "gB",
+        1
+      ],
+      "latent": [
+        "sep",
+        0
+      ]
+    }
+  },
+  "dec": {
+    "class_type": "VAEDecodeTiled",
+    "inputs": {
+      "samples": [
+        "crop",
+        2
+      ],
+      "vae": [
+        "vae",
+        0
+      ],
+      "tile_size": 512,
+      "overlap": 64,
+      "temporal_size": 64,
+      "temporal_overlap": 16
+    }
+  },
+  "adec": {
+    "class_type": "LTXVAudioVAEDecode",
+    "inputs": {
+      "samples": [
+        "sep",
+        1
+      ],
+      "audio_vae": [
+        "avae",
+        0
+      ]
+    }
+  },
+  "vid": {
+    "class_type": "CreateVideo",
+    "inputs": {
+      "images": [
+        "dec",
+        0
+      ],
+      "audio": [
+        "adec",
+        0
+      ],
+      "fps": 16.0
+    }
+  },
+  "save": {
+    "class_type": "SaveVideo",
+    "inputs": {
+      "video": [
+        "vid",
+        0
+      ],
+      "filename_prefix": "video/generate_60s",
+      "format": "mp4",
+      "codec": "h264"
+    }
+  }
+}
