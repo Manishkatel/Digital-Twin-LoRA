@@ -98,6 +98,20 @@ Silent video, 832x480, 30 steps.
 </tr>
 </table>
 
+## Overall workflow
+
+The paper (Figure 1 in [`Digital_Instructor_LoRA_Figures_v6.pptx`](presentations_documents/Digital_Instructor_LoRA_Figures_v6.pptx))
+splits the work into four stages:
+
+1. **Training.** The LoRA is trained on LTX-2.5 22B dev with 19 captioned phone clips (104 s in total), and the
+   final 10,000-step checkpoint is kept. A look test with the LoRA gives the anchor image.
+2. **Experiments.** Eight experiments set the limits of the LoRA: settings, render time, capability, clip length,
+   joining clips, takes per line, hard construction words and video formats.
+3. **Best settings.** The results fix one set of settings for the final videos (see [Final settings](#final-settings)).
+4. **Long video generation.** A lecture video and a quiz video are made line by line. Each line is rendered once with
+   the anchor pinned to its first and last frame, checked automatically and rendered again only if it fails. The
+   passing clips are joined and combined with slides and captions.
+
 ## Experiment results
 
 All eight experiments ran on one RTX 4090 (24 GB). The numbers are from the paper.
