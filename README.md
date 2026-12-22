@@ -98,6 +98,33 @@ Silent video, 832x480, 30 steps.
 </tr>
 </table>
 
+## Experiment results
+
+All eight experiments ran on one RTX 4090 (24 GB). The numbers are from the paper.
+
+| # | Experiment | What was tested | Key result |
+|---|---|---|---|
+| 1 | Settings | model, LoRA strength, anchor, prompt style | Distilled model, LoRA 1.0 (0.8 loses the likeness, 1.2 turns the lips pink), anchor on the first and last frame |
+| 2 | Render time | one ~5 s clip by resolution | 54.5 s at 720p, 166.8 s at 1080p, 432.0 s at 1440p |
+| 3 | Capability | 29 tests, 2 takes each | 22 worked, 5 partly, 2 failed (other people take his face; art styles come out as real video) |
+| 4 | Clip length | one render from 10 s to 4 min | Clean up to 30 s (WER 0-3%), loops at 60 s (21%), babble from 2 min |
+| 5 | Joining clips | 15-clip talk with and without the anchor | Join jump 15.08 ± 2.61 without the anchor, 1.46 ± 0.22 with it |
+| 6 | Takes per line | 112 lines, 3 takes each | 1 take: 23-24 lines fail (WER 1.4%). Best of 3: 10 fail (WER 0.7%) in 6.3 h. 1 take + re-render of failures: 10 fail (WER 0.7%) in 2.9 h |
+| 7 | Hard construction words | 30 sentences, 110 terms, 120 checks | 108 of 120 terms said correctly (90%) |
+| 8 | Format test | 6 finished videos, 84 lines | WER 0.8%; LSE-C 5.91 against 5.17 on the real clips; mouth sharpness 74 against 108 |
+
+Format test per video (Table 3 of the paper):
+
+| Format | Lines | WER (%) | LSE-C | LSE-D | Mouth sharpness | Join jump |
+|---|---|---|---|---|---|---|
+| Lesson | 14 | 2.8 | 6.35 | 8.31 | 83 | 0.63 |
+| Quiz | 23 | 1.3 | 6.06 | 7.78 | 69 | 0.72 |
+| Podcast | 16 | 0.5 | 6.02 | 7.74 | 58 | 1.85 |
+| Reaction | 8 | 0.0 | 5.98 | 7.89 | 70 | 2.36 |
+| News | 14 | 0.0 | 5.91 | 8.29 | 69 | 2.39 |
+| Vlog | 9 | 0.0 | 5.15 | 8.83 | 92 | - |
+| Real clips | 19 | 5.1 | 5.17 | 8.44 | 108 | - |
+
 ## What is in this repository
 
 ```
