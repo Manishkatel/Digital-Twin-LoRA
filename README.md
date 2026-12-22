@@ -125,6 +125,29 @@ Format test per video (Table 3 of the paper):
 | Vlog | 9 | 0.0 | 5.15 | 8.83 | 92 | - |
 | Real clips | 19 | 5.1 | 5.17 | 8.44 | 108 | - |
 
+## Final settings
+
+The settings fixed by the experiments, for making the final videos (last slide of
+[`3_Experiment_Results_2026-12-21_with_recipe.pptx`](presentations_documents/3_Experiment_Results_2026-12-21_with_recipe.pptx)):
+
+| Area | Use this | Why |
+|---|---|---|
+| Model and steps | LTX-2.5 distilled, 8 steps, CFG 1 / 1 | On 2.5 dev the mouth barely moves |
+| LoRA | Final 10,000-step LoRA at strength 1.0 | 0.8 loses the likeness; 1.2 makes the lips pink |
+| Resolution | 1280x704 (720p), 30 fps | 54.5 s per 5 s clip; 1080p is 3 times slower |
+| Anchor | Same anchor frame on the first and last frame, strength 1.0 | Join jump 15.08 to 1.46 |
+| Clip length | One script line per clip, 4-11 s, never over 30 s | Clean up to 30 s; loops at 60 s |
+| Prompt | `Manish says "..."` plus one pose or action line | Same style as the training captions |
+| Takes | Render 1 take, check, re-render only the failures (up to 3) | Same quality as best of 3: 2.9 h against 6.3 h |
+| Fail check | WER above 5%, a wrong number or safety word, mouth motion below 1.9 | Catches the few bad lines automatically |
+| Words | Say "cable", not "cord"; reword or check by ear: acetylene, toeboard, goggles, asbestos, benching, mezzanine | Misheard in the word tests |
+| Capabilities | Gestures, expressions, props, hard hat and hi-vis, backgrounds. Avoid other people in the shot, art styles, fast motion, profiles, reflections | 22 work, 5 partly, 2 fail |
+| Format | Lesson and quiz work best (sharpest mouth, smoothest joins); podcast, reaction and news are also fine; the vlog has the weakest lip sync | WER 2.8% or less in all six formats |
+| Edit | Add slides, captions and on-screen text in the edit, not in the prompt | The model cannot write reliable text |
+
+Cost: about 10-14 GPU minutes per finished minute with 1 take and re-renders of the failures (about 40 with 3 takes
+of every line).
+
 ## What is in this repository
 
 ```
