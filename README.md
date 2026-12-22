@@ -104,7 +104,7 @@ Silent video, 832x480, 30 steps.
 Digital-Twin-LoRA/
 ├── README.md
 ├── previews/                          # GIF previews used in this README
-├── presentations_documents/           # slide decks and paper documents, named by date (2026-11-17 to 2026-12-15)
+├── presentations_documents/           # slide decks, paper figures and documents (see Presentations and documents)
 ├── ltx25-audio-video-lora/            # LTX-Video 2.5 LoRA: video + voice (the main one)
 │   ├── README.md                      # training settings, workflows and final recipe
 │   ├── dataset/                       # 19 talking clips + caption .txt files
@@ -135,6 +135,18 @@ Digital-Twin-LoRA/
     ├── ltx23_settings_sweeps/         # LTX 2.3 sweep rounds r1-r3 and the production test
     └── ltx23_vs_ltx25_first_last_frame/  # first + last frame anchor test on both models
 ```
+
+## Presentations and documents
+
+| File | What it is |
+|---|---|
+| [`2026-11-17_LoRA_Training_Results.pptx`](presentations_documents/2026-11-17_LoRA_Training_Results.pptx), [`_v2`](presentations_documents/2026-11-17_LoRA_Training_Results_v2.pptx) | Training results of the first LoRAs |
+| [`2026-12-08_1_LoRA_Experiments_and_Evaluation.pptx`](presentations_documents/2026-12-08_1_LoRA_Experiments_and_Evaluation.pptx) | Experiments and evaluation |
+| [`2026-12-08_2_LoRA_Applications_and_Conclusions.pptx`](presentations_documents/2026-12-08_2_LoRA_Applications_and_Conclusions.pptx) | Applications and conclusions |
+| [`2026-12-15_Weekly_Progress.pptx`](presentations_documents/2026-12-15_Weekly_Progress.pptx) | Weekly progress |
+| [`3_Experiment_Results_2026-12-21_with_recipe.pptx`](presentations_documents/3_Experiment_Results_2026-12-21_with_recipe.pptx) | All experiment results with editable graphs and tables, ending with the final settings |
+| [`Digital_Instructor_LoRA_Figures_v6.pptx`](presentations_documents/Digital_Instructor_LoRA_Figures_v6.pptx) | The six paper figures as editable slides; Figure 1 is the overall workflow |
+| [`DigiInstructor_LoRA_Abstract_Katel_Kamari.docx`](presentations_documents/DigiInstructor_LoRA_Abstract_Katel_Kamari.docx) | Paper abstract |
 
 ## Reproducing the pipeline
 
