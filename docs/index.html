@@ -101,6 +101,227 @@
     </div>
   </section>
 
+<!-- Teaser video -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <video poster="static/images/poster_lesson.jpg" id="tree" autoplay controls muted loop playsinline height="100%" preload="metadata">
+        <source src="static/videos/teaser.mp4" type="video/mp4">
+      </video>
+      <h2 class="subtitle has-text-centered">
+        Every frame and every word above was generated. One LoRA, trained on 19 short phone clips, delivers new construction safety scripts in a real instructor's face and voice, across six video formats, without filming.
+      </h2>
+    </div>
+  </div>
+</section>
+
+<!-- Abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Construction safety training relies on instructor-led videos, but filming a new video for every topic takes time and money, and current avatar and narration tools often look and sound artificial. Audio-video diffusion models such as LTX-2.5 can generate realistic talking people with their voices, but on their own they produce random identities, and retraining a 22-billion-parameter model for one instructor is too costly. We trained a low-rank adapter (LoRA) on LTX-2.5 with 19 short, captioned phone clips of one instructor, and built a production pipeline that pins one anchor image to the first and last frame of every clip, renders each script line separately and joins the lines into a finished video. Eight experiments on one consumer GPU covered settings, render time, capability, clip length, joining, takes per line, hard construction vocabulary and six video formats (lesson, quiz, podcast, reaction, news and vlog). Across the six finished videos, the word error rate measured by Whisper was 0.8% on average, and SyncNet lip-sync confidence (LSE-C 5.91) was higher than on the instructor's real clips (5.17). The anchor reduced the picture jump at joins about tenfold (15.08 to 1.46), and re-rendering only failed lines gave the best-of-three result in less than half the time. The instructor said 90% of 120 hard construction terms correctly. The main remaining gap is fine detail: generated mouths had about one third less sharpness than real video at the same size. The results show that a single adapter can deliver new safety scripts in a real instructor's face and voice, across formats, without filming.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Key numbers -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-multiline is-mobile">
+      <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat"><div class="num">0.8%</div><div class="lbl">mean word error across six finished videos</div></div></div>
+      <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat"><div class="num">5.91</div><div class="lbl">lip-sync confidence (LSE-C), vs 5.17 on real clips</div></div></div>
+      <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat"><div class="num">10&times;</div><div class="lbl">smaller jump at joins with the anchor (15.08 &rarr; 1.46)</div></div></div>
+      <div class="column is-half-mobile is-one-fifth-tablet"><div class="stat"><div class="num">90%</div><div class="lbl">of 120 hard construction terms said correctly</div></div></div>
+      <div class="column is-full-mobile is-one-fifth-tablet"><div class="stat"><div class="num">1 GPU</div><div class="lbl">everything on one RTX 4090 (24 GB)</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Method -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Method</h2>
+    <div class="content has-text-justified">
+      <p>
+        The adapter is trained with ai-toolkit on LTX-2.5 22B (rank 32, 10,000 steps, 33.5 h) from 19 phone clips of the first author, 104 s in total. Each caption starts with the trigger name, followed by the exact spoken words in quotes. To make a video, the script is split into lines and each line is rendered as its own clip with the distilled model and the LoRA at strength 1.0. One anchor image is pinned to the first and last frame of every clip, so each clip starts and ends on the same picture. Every take is checked automatically (word error, safety words, mouth motion) and only failed lines are rendered again, up to three takes. The passing clips are graded, joined and combined with slides, captions or backgrounds for the chosen format.
+      </p>
+    </div>
+    <div class="fig">
+      <img src="static/images/fig1.png" alt="Overall workflow: training, eight experiments, best settings and line-by-line video generation" loading="lazy">
+      <p class="caption"><b>Figure 1.</b> Overall workflow. (a) The LoRA is trained on LTX-2.5 with 19 captioned phone clips, and the final checkpoint is kept. (b) Eight experiments set the limits of the adapter; orange marks the setting kept. (c) The best settings fixed from these results. (d) A video is made line by line: each line is rendered once with the anchor pinned to its first and last frame, checked automatically and rendered again only if it fails.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Six formats -->
+<section class="section" id="formats">
+  <div class="container">
+    <h2 class="title is-3 has-text-centered">Six finished videos, six formats</h2>
+    <p class="has-text-centered mb-5" style="color:#4b5563">All made with the same LoRA at strength 1.0. Click a video to play it with sound.</p>
+    <div class="columns is-multiline format-grid">
+      <div class="column is-one-third-desktop is-half-tablet format-card">
+        <video controls preload="none" poster="static/images/poster_lesson.jpg"><source src="static/videos/lesson.mp4" type="video/mp4"></video>
+        <h3>Lesson</h3><p>Slides and narration &middot; 14 lines &middot; WER 2.8% &middot; 1:35</p>
+      </div>
+      <div class="column is-one-third-desktop is-half-tablet format-card">
+        <video controls preload="none" poster="static/images/poster_quiz.jpg"><source src="static/videos/quiz.mp4" type="video/mp4"></video>
+        <h3>Quiz</h3><p>Questions and answers &middot; 23 lines &middot; WER 1.3% &middot; 3:01</p>
+      </div>
+      <div class="column is-one-third-desktop is-half-tablet format-card">
+        <video controls preload="none" poster="static/images/poster_podcast.jpg"><source src="static/videos/podcast.mp4" type="video/mp4"></video>
+        <h3>Podcast</h3><p>Two copies of the instructor &middot; 16 lines &middot; WER 0.5% &middot; 1:41</p>
+      </div>
+      <div class="column is-one-third-desktop is-half-tablet format-card">
+        <video controls preload="none" poster="static/images/poster_reaction.jpg"><source src="static/videos/reaction.mp4" type="video/mp4"></video>
+        <h3>Reaction</h3><p>Reacting to site clips &middot; 8 lines &middot; WER 0.0% &middot; 1:16</p>
+      </div>
+      <div class="column is-one-third-desktop is-half-tablet format-card">
+        <video controls preload="none" poster="static/images/poster_news.jpg"><source src="static/videos/news.mp4" type="video/mp4"></video>
+        <h3>News</h3><p>Studio anchor and field reporter &middot; 14 lines &middot; WER 0.0% &middot; 1:23</p>
+      </div>
+      <div class="column is-one-third-desktop is-half-tablet format-card">
+        <video controls preload="none" poster="static/images/poster_vlog.jpg"><source src="static/videos/vlog.mp4" type="video/mp4"></video>
+        <h3>Vlog</h3><p>Selfie walk on site, camera cuts &middot; 9 lines &middot; WER 0.0% &middot; 1:22</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Capability carousel -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">Beyond the training clips</h2>
+      <p class="has-text-centered mb-5" style="color:#4b5563">The training set is one seated talking head. Of 29 capability tests, 22 worked, 5 worked partly and 2 failed. A few of the working cases, each from one prompt in one render:</p>
+      <div id="capability-carousel" class="carousel results-carousel cap-carousel">
+        <div class="item"><video poster="static/images/t_2_hands.jpg" controls muted loop playsinline preload="metadata"><source src="static/videos/t_2_hands.mp4" type="video/mp4"></video><h2 class="subtitle has-text-centered">Hand gesture: waving hello</h2></div>
+        <div class="item"><video poster="static/images/t_3_faces.jpg" controls muted loop playsinline preload="metadata"><source src="static/videos/t_3_faces.mp4" type="video/mp4"></video><h2 class="subtitle has-text-centered">Facial expression: a big laugh</h2></div>
+        <div class="item"><video poster="static/images/t_6_emotion.jpg" controls muted loop playsinline preload="metadata"><source src="static/videos/t_6_emotion.mp4" type="video/mp4"></video><h2 class="subtitle has-text-centered">Emotion: confident</h2></div>
+        <div class="item"><video poster="static/images/t_9_backgrounds.jpg" controls muted loop playsinline preload="metadata"><source src="static/videos/t_9_backgrounds.mp4" type="video/mp4"></video><h2 class="subtitle has-text-centered">New background: a cafe</h2></div>
+        <div class="item"><video poster="static/images/t_10_clothing.jpg" controls muted loop playsinline preload="metadata"><source src="static/videos/t_10_clothing.mp4" type="video/mp4"></video><h2 class="subtitle has-text-centered">Hard hat and high-visibility vest</h2></div>
+        <div class="item"><video poster="static/images/t_15_twins.jpg" controls muted loop playsinline preload="metadata"><source src="static/videos/t_15_twins.mp4" type="video/mp4"></video><h2 class="subtitle has-text-centered">Two copies of the instructor side by side</h2></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Joins -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Why the anchor matters</h2>
+    <div class="content has-text-justified">
+      <p>A 15-clip safety talk was rendered twice with the same seed, with and without the anchor. Without it, hair, face and head position changed at every cut (mean join jump 15.08 &plusmn; 2.61). With the anchor on the first and last frame, both sides of each cut show the same picture and the jump fell to 1.46 &plusmn; 0.22, below normal frame-to-frame change while talking. Below is join 8, the largest jump without the anchor.</p>
+    </div>
+    <div class="columns join-pair">
+      <div class="column">
+        <p class="has-text-centered has-text-weight-bold mb-2">Without anchor (jump 20.62)</p>
+        <div class="columns is-mobile is-gapless">
+          <div class="column mr-1"><img src="static/images/j8_noanchor_before.jpg" alt="Last frame before join 8, no anchor"><div class="tag">end of clip 8</div></div>
+          <div class="column ml-1"><img src="static/images/j8_noanchor_after.jpg" alt="First frame after join 8, no anchor"><div class="tag">start of clip 9</div></div>
+        </div>
+      </div>
+      <div class="column">
+        <p class="has-text-centered has-text-weight-bold mb-2">With anchor (jump 1.90)</p>
+        <div class="columns is-mobile is-gapless">
+          <div class="column mr-1"><img src="static/images/j8_anchor_before.jpg" alt="Last frame before join 8, with anchor"><div class="tag">end of clip 8</div></div>
+          <div class="column ml-1"><img src="static/images/j8_anchor_after.jpg" alt="First frame after join 8, with anchor"><div class="tag">start of clip 9</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Results figures carousel -->
+<section class="hero is-small is-light" id="results">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3 has-text-centered">Results</h2>
+      <div id="results-carousel" class="carousel results-carousel">
+        <div class="item">
+          <img src="static/images/fig6.png" alt="Format test results against real clips" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">Format test: the six finished videos (navy) against the 19 real training clips (grey): word error, lip-sync confidence, mouth motion and mouth sharpness.</h2>
+        </div>
+        <div class="item">
+          <img src="static/images/fig3.png" alt="Clip length and render speed" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">Length and speed of a single render. Speech is clean up to about 30 s and breaks down past 60 s, so long videos are built line by line.</h2>
+        </div>
+        <div class="item">
+          <img src="static/images/fig4.png" alt="Measures and joins" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">The six measures, join 8 with and without the anchor, and the jump at all 14 joins.</h2>
+        </div>
+        <div class="item">
+          <img src="static/images/fig5.png" alt="Takes per line" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">Takes per line: re-rendering only failed lines matches best-of-three quality in 2.9 GPU hours instead of 6.3.</h2>
+        </div>
+        <div class="item">
+          <img src="static/images/fig2.png" alt="The six finished videos" loading="lazy"/>
+          <h2 class="subtitle has-text-centered">The six finished videos of the format test, all made with the same LoRA at strength 1.0.</h2>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Table -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Format test against real recordings</h2>
+    <div class="table-container">
+      <table class="table is-fullwidth is-striped is-hoverable res">
+        <thead>
+          <tr><th>Format</th><th>Lines</th><th>WER (%)</th><th>LSE-C &uarr;</th><th>LSE-D &darr;</th><th>Mouth motion</th><th>Mouth sharpness</th><th>Join jump</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lesson</td><td>14</td><td>2.8</td><td>6.35 &plusmn; 0.55</td><td>8.31 &plusmn; 0.48</td><td>2.74 &plusmn; 0.30</td><td>83 &plusmn; 6</td><td>0.63</td></tr>
+          <tr><td>Quiz</td><td>23</td><td>1.3</td><td>6.06 &plusmn; 0.98</td><td>7.78 &plusmn; 0.59</td><td>2.67 &plusmn; 0.43</td><td>69 &plusmn; 6</td><td>0.72</td></tr>
+          <tr><td>Podcast</td><td>16</td><td>0.5</td><td>6.02 &plusmn; 0.68</td><td>7.74 &plusmn; 0.31</td><td>2.45 &plusmn; 0.59</td><td>58 &plusmn; 16</td><td>1.85</td></tr>
+          <tr><td>Reaction</td><td>8</td><td>0.0</td><td>5.98 &plusmn; 0.56</td><td>7.89 &plusmn; 0.52</td><td>2.79 &plusmn; 0.67</td><td>70 &plusmn; 5</td><td>2.36</td></tr>
+          <tr><td>News</td><td>14</td><td>0.0</td><td>5.91 &plusmn; 0.92</td><td>8.29 &plusmn; 0.59</td><td>2.70 &plusmn; 0.60</td><td>69 &plusmn; 12</td><td>2.39</td></tr>
+          <tr><td>Vlog</td><td>9</td><td>0.0</td><td>5.15 &plusmn; 0.59</td><td>8.83 &plusmn; 0.49</td><td>5.71 &plusmn; 0.81</td><td>92 &plusmn; 40</td><td>&ndash;</td></tr>
+          <tr class="mean"><td>Mean of 6</td><td>84</td><td>0.8 &plusmn; 1.1</td><td>5.91 &plusmn; 0.40</td><td>8.14 &plusmn; 0.42</td><td>3.18 &plusmn; 1.25</td><td>74 &plusmn; 12</td><td>1.59 &plusmn; 0.86</td></tr>
+          <tr class="real"><td>Real clips</td><td>19</td><td>5.1</td><td>5.17 &plusmn; 1.10</td><td>8.44 &plusmn; 0.55</td><td>3.72 &plusmn; 1.02</td><td>108 &plusmn; 16</td><td>&ndash;</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:#4b5563;font-size:.9rem">Mean &plusmn; SD over the lines of each video. Mouth sharpness is measured after scaling every face to 160 px (mouth box 80 px). The vlog uses camera cuts instead of anchored joins. The real clips score 5.1% WER because natural speech, measured against the captions, has false starts and fillers.</p>
+  </div>
+</section>
+
+<!-- Paper PDF -->
+<section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title">Paper</h2>
+      <iframe src="static/pdfs/paper.pdf" width="100%" height="800"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- BibTeX -->
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <div class="bibtex-header">
+      <h2 class="title">BibTeX</h2>
+      <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+        <i class="fas fa-copy"></i>
+        <span class="copy-text">Copy</span>
+      </button>
+    </div>
+    <pre id="bibtex-code"><code>@article{Katel2026DigitalInstructor,
+  title={Digital Instructor LoRA: An Audio-Video Diffusion Adapter for Multi-Format Construction Safety Training Videos},
+  author={Katel, Manish and Kamari, Mirsalar},
+  year={2026},
+  url={https://github.com/Manishkatel/Digital-Twin-LoRA}
+}</code></pre>
+  </div>
+</section>
   </main>
 
   <footer class="footer">
