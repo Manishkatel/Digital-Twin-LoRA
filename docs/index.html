@@ -101,6 +101,36 @@
     </div>
   </section>
 
+<!-- Teaser video -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <video poster="static/images/poster_lesson.jpg" id="tree" autoplay controls muted loop playsinline height="100%" preload="metadata">
+        <source src="static/videos/teaser.mp4" type="video/mp4">
+      </video>
+      <h2 class="subtitle has-text-centered">
+        Every frame and every word above was generated. One LoRA, trained on 19 short phone clips, delivers new construction safety scripts in a real instructor's face and voice, across six video formats, without filming.
+      </h2>
+    </div>
+  </div>
+</section>
+
+<!-- Abstract -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Construction safety training relies on instructor-led videos, but filming a new video for every topic takes time and money, and current avatar and narration tools often look and sound artificial. Audio-video diffusion models such as LTX-2.5 can generate realistic talking people with their voices, but on their own they produce random identities, and retraining a 22-billion-parameter model for one instructor is too costly. We trained a low-rank adapter (LoRA) on LTX-2.5 with 19 short, captioned phone clips of one instructor, and built a production pipeline that pins one anchor image to the first and last frame of every clip, renders each script line separately and joins the lines into a finished video. Eight experiments on one consumer GPU covered settings, render time, capability, clip length, joining, takes per line, hard construction vocabulary and six video formats (lesson, quiz, podcast, reaction, news and vlog). Across the six finished videos, the word error rate measured by Whisper was 0.8% on average, and SyncNet lip-sync confidence (LSE-C 5.91) was higher than on the instructor's real clips (5.17). The anchor reduced the picture jump at joins about tenfold (15.08 to 1.46), and re-rendering only failed lines gave the best-of-three result in less than half the time. The instructor said 90% of 120 hard construction terms correctly. The main remaining gap is fine detail: generated mouths had about one third less sharpness than real video at the same size. The results show that a single adapter can deliver new safety scripts in a real instructor's face and voice, across formats, without filming.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
   </main>
 
   <footer class="footer">
