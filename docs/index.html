@@ -144,6 +144,22 @@
   </div>
 </section>
 
+<!-- Method -->
+<section class="section hero is-light">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Method</h2>
+    <div class="content has-text-justified">
+      <p>
+        The adapter is trained with ai-toolkit on LTX-2.5 22B (rank 32, 10,000 steps, 33.5 h) from 19 phone clips of the first author, 104 s in total. Each caption starts with the trigger name, followed by the exact spoken words in quotes. To make a video, the script is split into lines and each line is rendered as its own clip with the distilled model and the LoRA at strength 1.0. One anchor image is pinned to the first and last frame of every clip, so each clip starts and ends on the same picture. Every take is checked automatically (word error, safety words, mouth motion) and only failed lines are rendered again, up to three takes. The passing clips are graded, joined and combined with slides, captions or backgrounds for the chosen format.
+      </p>
+    </div>
+    <div class="fig">
+      <img src="static/images/fig1.png" alt="Overall workflow: training, eight experiments, best settings and line-by-line video generation" loading="lazy">
+      <p class="caption"><b>Figure 1.</b> Overall workflow. (a) The LoRA is trained on LTX-2.5 with 19 captioned phone clips, and the final checkpoint is kept. (b) Eight experiments set the limits of the adapter; orange marks the setting kept. (c) The best settings fixed from these results. (d) A video is made line by line: each line is rendered once with the anchor pinned to its first and last frame, checked automatically and rendered again only if it fails.</p>
+    </div>
+  </div>
+</section>
+
   </main>
 
   <footer class="footer">
