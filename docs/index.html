@@ -269,6 +269,31 @@
   </div>
 </section>
 
+<!-- Table -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Format test against real recordings</h2>
+    <div class="table-container">
+      <table class="table is-fullwidth is-striped is-hoverable res">
+        <thead>
+          <tr><th>Format</th><th>Lines</th><th>WER (%)</th><th>LSE-C &uarr;</th><th>LSE-D &darr;</th><th>Mouth motion</th><th>Mouth sharpness</th><th>Join jump</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Lesson</td><td>14</td><td>2.8</td><td>6.35 &plusmn; 0.55</td><td>8.31 &plusmn; 0.48</td><td>2.74 &plusmn; 0.30</td><td>83 &plusmn; 6</td><td>0.63</td></tr>
+          <tr><td>Quiz</td><td>23</td><td>1.3</td><td>6.06 &plusmn; 0.98</td><td>7.78 &plusmn; 0.59</td><td>2.67 &plusmn; 0.43</td><td>69 &plusmn; 6</td><td>0.72</td></tr>
+          <tr><td>Podcast</td><td>16</td><td>0.5</td><td>6.02 &plusmn; 0.68</td><td>7.74 &plusmn; 0.31</td><td>2.45 &plusmn; 0.59</td><td>58 &plusmn; 16</td><td>1.85</td></tr>
+          <tr><td>Reaction</td><td>8</td><td>0.0</td><td>5.98 &plusmn; 0.56</td><td>7.89 &plusmn; 0.52</td><td>2.79 &plusmn; 0.67</td><td>70 &plusmn; 5</td><td>2.36</td></tr>
+          <tr><td>News</td><td>14</td><td>0.0</td><td>5.91 &plusmn; 0.92</td><td>8.29 &plusmn; 0.59</td><td>2.70 &plusmn; 0.60</td><td>69 &plusmn; 12</td><td>2.39</td></tr>
+          <tr><td>Vlog</td><td>9</td><td>0.0</td><td>5.15 &plusmn; 0.59</td><td>8.83 &plusmn; 0.49</td><td>5.71 &plusmn; 0.81</td><td>92 &plusmn; 40</td><td>&ndash;</td></tr>
+          <tr class="mean"><td>Mean of 6</td><td>84</td><td>0.8 &plusmn; 1.1</td><td>5.91 &plusmn; 0.40</td><td>8.14 &plusmn; 0.42</td><td>3.18 &plusmn; 1.25</td><td>74 &plusmn; 12</td><td>1.59 &plusmn; 0.86</td></tr>
+          <tr class="real"><td>Real clips</td><td>19</td><td>5.1</td><td>5.17 &plusmn; 1.10</td><td>8.44 &plusmn; 0.55</td><td>3.72 &plusmn; 1.02</td><td>108 &plusmn; 16</td><td>&ndash;</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:#4b5563;font-size:.9rem">Mean &plusmn; SD over the lines of each video. Mouth sharpness is measured after scaling every face to 160 px (mouth box 80 px). The vlog uses camera cuts instead of anchored joins. The real clips score 5.1% WER because natural speech, measured against the captions, has false starts and fillers.</p>
+  </div>
+</section>
+
   </main>
 
   <footer class="footer">
