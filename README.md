@@ -15,8 +15,6 @@ All 10 production-ready videos, including their scripts, generation prompts, and
 
 **Full Videos:** Watch all 10 complete videos on [YouTube](https://youtube.com/playlist?list=PLTmgwfQrJg7o&si=MEvJQEw_0_j6AApO).
 
-**Experimental Videos:** All experimental results, intermediate generations, and testing clips are available in the [Experiments YouTube Playlist](https://youtube.com/playlist?list=PLcaADP9uc7qc&si=W4qRS2vuT475Q45G).
-
 <table>
 <tr>
 <td width="25%"><a href="ltx25-audio-video-lora/production_ready_videos/03_safety_quiz/03_safety_quiz.mp4"><img src="ltx25-audio-video-lora/images/thumbnails/03_safety_quiz.jpg" width="200"></a></td>
@@ -123,6 +121,7 @@ splits the work into four stages:
 ## Experiment results
 
 All eight experiments ran on one RTX 4090 (24 GB). The numbers are from the paper.
+**Experimental Videos:** All experimental results, intermediate generations, and testing clips are available in the [Experiments YouTube Playlist](https://youtube.com/playlist?list=PLcaADP9uc7qc&si=W4qRS2vuT475Q45G).
 
 | # | Experiment | What was tested | Key result |
 |---|---|---|---|
