@@ -7,7 +7,7 @@ with the LTX 2.5 LoRA by generating many short clips and joining them.
 **Note: All the experiments are finished as of December 28, and we are in the paper writing process now.**
 **Each star on the project would help us motivate further improve our work.**
 
-### Video Gallery
+## Full Videos
 
 Click on any thumbnail to watch the corresponding video with sound.
 
