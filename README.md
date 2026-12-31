@@ -4,10 +4,9 @@ Character LoRAs for LTX-Video 2.5, LTX-Video 2.3 and Wan 2.1 that turn a line of
 it. The LTX LoRAs generate his voice together with the picture; Wan 2.1 is silent. The finished videos below were made
 with the LTX 2.5 LoRA by generating many short clips and joining them.
 
-# Note: All the experiments are finished as of December 28, and we are in the paper writing process now. 
+<td> Note: All the experiments are finished as of December 28, and we are in the paper writing process now. </td> 
 
 ## Finished videos
-
 Click a picture to watch with sound. All 10 videos, with their scripts, prompts and clips, are in
 [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos).
 
