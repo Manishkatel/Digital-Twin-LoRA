@@ -7,9 +7,15 @@ with the LTX 2.5 LoRA by generating many short clips and joining them.
 **Note: All the experiments are finished as of December 28, and we are in the paper writing process now.**
 **Each star on the project would help us motivate further improve our work.**
 
-## Finished videos
-Click a picture to watch with sound. All 10 videos, with their scripts, prompts and clips, are in
-[`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos).
+### Video Gallery
+
+Click on any thumbnail to watch the corresponding video with sound.
+
+All 10 production-ready videos, including their scripts, generation prompts, and individual clips, are available in [`production_ready_videos/`](ltx25-audio-video-lora/production_ready_videos).
+
+**Full Videos:** Watch all 10 complete videos on [YouTube](https://youtube.com/playlist?list=PLTmgwfQrJg7o&si=MEvJQEw_0_j6AApO).
+
+**Experimental Videos:** All experimental results, intermediate generations, and testing clips are available in the [Experiments YouTube Playlist](https://youtube.com/playlist?list=PLcaADP9uc7qc&si=W4qRS2vuT475Q45G).
 
 <table>
 <tr>
