@@ -5,6 +5,7 @@ it. The LTX LoRAs generate his voice together with the picture; Wan 2.1 is silen
 with the LTX 2.5 LoRA by generating many short clips and joining them.
 
 **Note: All the experiments are finished as of December 28, and we are in the paper writing process now.**
+**Each star on the project would help us motivate further improve our work.**
 
 ## Finished videos
 Click a picture to watch with sound. All 10 videos, with their scripts, prompts and clips, are in
